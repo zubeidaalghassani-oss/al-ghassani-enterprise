@@ -23,58 +23,17 @@
   $$('#drawer a').forEach(a => a.addEventListener('click', () => setMenu(false)));
   addEventListener('keydown', e => { if (e.key === 'Escape') setMenu(false); });
 
-  /* =========================================================
-     HERO — the Dubai skyline
-     Four stacked SVG layers share one coordinate system (the
-     waterline is y = 700, landmarks sit between x = 0 and 1600).
-     fit() picks the viewBox so the waterline and the landmarks
-     land in the right place for the current screen shape.
-     ========================================================= */
-  const sky = $('#sky'), hero = $('.hero'), layers = $$('.sk', sky), caps = $('.sk-cap', sky);
-  const GROUND = 700;
-  function fit() {
-    const w = sky.offsetWidth, h = sky.offsetHeight;
-    if (!w || !h) return;
-    const ar = w / h, phone = innerWidth < 760;
-    let vw, cx, groundPx;
-    if (phone) {                       // portrait: Burj Khalifa to Burj Al Arab
-      vw = 940; cx = 1110;
-      groundPx = Math.min(h * .47, innerHeight * .46);
-    } else if (ar < 1.15) {            // tablet portrait: skyline above the copy
-      vw = 1250; cx = 1020;
-      groundPx = h * .5;
-    } else {                           // landscape: the whole waterfront
-      let gf = ar > 2 ? .66 : .6;
-      vw = Math.min(2760, Math.max(1500, (560 / (gf - .13)) * ar));  // Burj Khalifa always clears the nav
-      gf = Math.min(.86, Math.max(gf, 532 / (vw / ar) + .15));       // extreme ultrawide: lower the waterline instead
-      cx = 880 - vw * .094;            // Burj Khalifa sits right of the headline, at about 60% across
-      cx = Math.max(-600 + vw / 2, Math.min(2200 - vw / 2, cx));
-      groundPx = h * gf;
-    }
-    const scale = w / vw, vh = h / scale;
-    const box = `${(cx - vw / 2).toFixed(1)} ${(GROUND - groundPx / scale).toFixed(1)} ${vw.toFixed(1)} ${vh.toFixed(1)}`;
-    layers.forEach(l => l.setAttribute('viewBox', box));
-    if (caps) {                        // captions keep a constant on-screen size
-      caps.style.fontSize = ((phone ? 8.5 : 10.5) / scale).toFixed(2) + 'px';
-      caps.classList.toggle('few', phone);
-      caps.classList.toggle('wide', cx + vw * .47 > 1790);   // Atlantis only labels on ultrawide screens
-    }
-  }
-  fit();
-  addEventListener('resize', fit);
-
-  /* pointer + scroll parallax: nearer layers travel further */
+  /* ---- hero: pointer + scroll parallax on the skyline photograph ---- */
+  const sky = $('#sky'), hero = $('.hero');
   let tx = 0, ty = 0, cx = 0, cy = 0, heroOn = true;
   if (!reduce) {
     hero.addEventListener('pointermove', e => { if (e.pointerType === 'touch') return; tx = e.clientX / innerWidth - .5; ty = e.clientY / innerHeight - .5; });
     hero.addEventListener('pointerleave', () => { tx = ty = 0; });
     new IntersectionObserver(([e]) => { heroOn = e.isIntersecting; if (heroOn) requestAnimationFrame(heroLoop); }).observe(hero);
-    const depth = layers.map(l => +l.dataset.depth || 0);
     function heroLoop() {
       if (!heroOn || document.hidden) return;
       cx += (tx - cx) * .05; cy += (ty - cy) * .05;
-      sky.style.transform = `translate3d(0, ${(scrollY * .2).toFixed(2)}px, 0)`;
-      layers.forEach((l, i) => { l.style.transform = `translate3d(${(-cx * depth[i]).toFixed(2)}px, ${(-cy * depth[i] * .45).toFixed(2)}px, 0)`; });
+      sky.style.transform = `translate3d(${(-cx * 18).toFixed(2)}px, ${(-cy * 12 + scrollY * .22).toFixed(2)}px, 0)`;
       requestAnimationFrame(heroLoop);
     }
     document.addEventListener('visibilitychange', () => !document.hidden && heroOn && requestAnimationFrame(heroLoop));
