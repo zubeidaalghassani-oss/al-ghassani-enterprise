@@ -1,916 +1,439 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="light">
+<html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" id="viewport-meta" content="width=device-width, initial-scale=1.0">
-    <script>
-        (function() {
-            const savedMode = localStorage.getItem('viewport-mode');
-            const isDesktopScreen = window.innerWidth > 1024;
-            if (isDesktopScreen && savedMode === 'mobile') {
-                document.documentElement.classList.add('simulated-mobile-mode');
-            }
-        })();
-    </script>
-    <title>Al Ghassani Enterprises | Strategic Growth & Corporate Advisory</title>
-    <meta name="description" content="Al Ghassani Enterprises helps businesses grow in the GCC through strategic partnerships, market entry, executive advisory, and government relations.">
-    <!-- Google Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    <!-- CSS Link -->
-    <link rel="stylesheet" href="index.css?v=2.0.0">
-    <!-- Lucide Icons -->
-    <script src="https://unpkg.com/lucide@latest"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Al Ghassani Enterprises | Strategic Growth &amp; Corporate Advisory</title>
+<meta name="description" content="Al Ghassani Enterprises helps businesses grow in the GCC through strategic partnerships, market entry, executive advisory, and government relations.">
+<meta name="theme-color" content="#081729">
+<link rel="canonical" href="https://alghassani.com/">
+<link rel="icon" type="image/png" href="logo-240.png">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://alghassani.com/">
+<meta property="og:title" content="Al Ghassani Enterprises | Strategic Growth &amp; Corporate Advisory">
+<meta property="og:description" content="Opening doors. Creating opportunity. Accelerating growth. Strategic partnerships, executive advisory and market access across the GCC.">
+<meta property="og:image" content="https://alghassani.com/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,500;1,600&family=IBM+Plex+Mono:wght@400;500&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="home.css?v=3.0.0">
 </head>
 <body>
+<div class="grain" aria-hidden="true"></div>
 
-    <!-- Space Background Canvas / Glow Elements -->
-    <div class="bg-glows">
-        <div class="glow-orb glow-1"></div>
-        <div class="glow-orb glow-2"></div>
-        <div class="glow-orb glow-3"></div>
+<!-- ======================= NAV ======================= -->
+<nav class="nav" id="nav" aria-label="Main">
+  <div class="nav-in">
+    <a href="#top" class="logo" aria-label="Al Ghassani Enterprises home">
+      <img src="age-mark.png" alt="" width="188" height="112">
+      Al Ghassani <span>Enterprises</span>
+    </a>
+    <div class="links"><a href="#approach">Approach</a><a href="#objectives">Objectives</a><a href="#solutions">Solutions</a><a href="#founder">Founder</a><a href="#insights">Insights</a></div>
+    <a href="#contact" class="btn btn-gold">Request a session</a>
+    <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="drawer"><span></span><span></span></button>
+    <div class="drawer" id="drawer"><a href="#approach">Approach</a><a href="#objectives">Objectives</a><a href="#solutions">Solutions</a><a href="#founder">Founder</a><a href="#insights">Insights</a><a href="#contact">Request a session</a></div>
+  </div>
+</nav>
+
+<!-- ======================= HERO ======================= -->
+<header class="hero" id="top">
+  <!-- Dubai at golden hour: Cayan Tower, Emirates Towers, Burj Khalifa, Museum of the Future,
+       Dubai Frame, Burj Al Arab, Ain Dubai and Atlantis, drawn as four parallax layers. -->
+  <div class="sky" id="sky" role="img" aria-label="The Dubai skyline at golden hour across the water, with the Burj Khalifa, Museum of the Future, Dubai Frame, Burj Al Arab and Ain Dubai">
+    <div class="sky-kb">
+<svg class="sk sk-sky" data-depth="5" viewBox="0 20 1600 1000" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+<defs>
+<linearGradient id="skyg" gradientUnits="userSpaceOnUse" x1="0" y1="-260" x2="0" y2="700">
+<stop offset="0" stop-color="#081729"/><stop offset=".3" stop-color="#0f2547"/><stop offset=".5" stop-color="#2c3364"/>
+<stop offset=".65" stop-color="#6f5073"/><stop offset=".79" stop-color="#c47a5a"/><stop offset=".91" stop-color="#f0b06c"/><stop offset="1" stop-color="#fbdcaa"/>
+</linearGradient>
+<radialGradient id="sung" cx="1262" cy="572" r="520" gradientUnits="userSpaceOnUse">
+<stop offset="0" stop-color="#fff3cf" stop-opacity=".95"/><stop offset=".1" stop-color="#ffd98c" stop-opacity=".72"/>
+<stop offset=".38" stop-color="#f2a75c" stop-opacity=".3"/><stop offset="1" stop-color="#f2a75c" stop-opacity="0"/>
+</radialGradient>
+<linearGradient id="cl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3b3a66"/><stop offset="1" stop-color="#f1a765"/></linearGradient>
+<filter id="soft" x="-20%" y="-80%" width="140%" height="260%"><feGaussianBlur stdDeviation="7"/></filter>
+</defs>
+<rect x="-600" y="-2600" width="2800" height="3300" fill="url(#skyg)"/>
+<g filter="url(#soft)" fill="url(#cl)">
+<ellipse cx="300" cy="330" rx="250" ry="13" opacity=".55"/><ellipse cx="470" cy="362" rx="170" ry="9" opacity=".45"/>
+<ellipse cx="760" cy="270" rx="210" ry="11" opacity=".4"/><ellipse cx="1180" cy="392" rx="270" ry="14" opacity=".62"/>
+<ellipse cx="1420" cy="318" rx="210" ry="11" opacity=".5"/><ellipse cx="1330" cy="468" rx="190" ry="9" opacity=".6"/>
+<ellipse cx="80" cy="440" rx="220" ry="10" opacity=".45"/><ellipse cx="1760" cy="420" rx="260" ry="12" opacity=".5"/>
+<ellipse cx="-260" cy="350" rx="240" ry="12" opacity=".45"/><ellipse cx="620" cy="470" rx="150" ry="7" opacity=".4"/>
+</g>
+<circle cx="1262" cy="572" r="520" fill="url(#sung)"/>
+<circle cx="1262" cy="572" r="38" fill="#fff6d9"/>
+</svg>
+<svg class="sk sk-far" data-depth="10" viewBox="0 20 1600 1000" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+<defs><linearGradient id="hz" gradientUnits="userSpaceOnUse" x1="0" y1="470" x2="0" y2="700">
+<stop offset="0" stop-color="#f6c58c" stop-opacity="0"/><stop offset="1" stop-color="#f6c58c" stop-opacity=".5"/></linearGradient></defs>
+<g fill="#6b5672" opacity=".62"><path d="M-600 700V589.4H-594.9V581.4H-589.2V573.4H-579V581.4H-573.3V589.4H-568.2V700ZM-563.2 700V656.2L-542.1 626.7L-521 656.2V700ZM-515.5 700V643.2H-509.7V635.2H-503.2V627.2H-491.7V635.2H-485.2V643.2H-479.5V700ZM-477.4 700V537.4H-455.1V700ZM-447.2 700V604.8H-439.9V588.8H-424.1V604.8H-416.9V700ZM-407.9 700V534.2H-371.7V700ZM-374.5 700V619.2H-349.5V700ZM-338 700V598.9L-325.3 578.9V548.9H-322.1V578.9L-309.5 598.9V700ZM-303.1 700V582H-266.4V700ZM-261.3 700V510.3H-234.1V700ZM-223.9 700V636.4L-195.7 620.9V700ZM-199.1 700V638.5H-164.5V700ZM-151.5 700V516H-121.5V700ZM-121.2 700V668.5A22.1 22.1 0 0 1 -77.1 668.5V700ZM-61.5 700V673.5L-47.9 653.5V623.5H-44.7V653.5L-31.2 673.5V700ZM-19.6 700V641.5L7.4 656.3V700ZM3.7 700V537.1H11.1V521.1H27V537.1H34.4V700ZM35.3 700V661.4H38.9V653.4H43V645.4H50.2V653.4H54.3V661.4H57.9V700ZM57.5 700V619.6L73.1 599.6V569.6H76.3V599.6L92 619.6V700ZM107.7 700V613.6A20 20 0 0 1 147.7 613.6V700ZM146.1 700V640.4L177 623.3V700ZM190.3 700V568.6H235.6V700ZM235.8 700V547H243.1V531H258.8V547H266.1V700ZM264.1 700V648.4L309.8 623.3V700ZM306 700V552.4A17.9 17.9 0 0 1 341.9 552.4V700ZM339.4 700V600.1L348.9 580.1V550.1H352.1V580.1L361.7 600.1V700ZM358 700V580.4H365.1V564.4H380.5V580.4H387.6V700ZM402.8 700V587.6A16.3 16.3 0 0 1 435.4 587.6V700ZM435 700V539.2H440.8V523.2H453.3V539.2H459V700ZM460 700V565L472.5 547.5L484.9 565V700ZM484.9 700V543H495.6V527H518.9V543H529.6V700ZM527.1 700V653.2L537.8 638.3L548.4 653.2V700ZM563.6 700V566.9L589.8 552.5V700ZM594.3 700V613.8L616 583.3L637.8 613.8V700ZM637.3 700V674.1L655 654.1V624.1H658.2V654.1L676 674.1V700ZM681.6 700V565.3H718.6V700ZM720.2 700V624.6H764V700ZM761.4 700V618.1H792.1V700ZM791.7 700V587.6H798.8V571.6H814.1V587.6H821.2V700ZM819.1 700V589.2L842.7 602.1V700ZM851.8 700V585.8H860.9V569.8H880.7V585.8H889.8V700ZM897.6 700V585.6L941.6 609.8V700ZM951.6 700V650.9H996.7V700ZM1002.3 700V608.1H1041.3V700ZM1038.8 700V563.9H1047V547.9H1064.8V563.9H1073V700ZM1084.9 700V619.3H1091.9V611.3H1099.8V603.3H1113.8V611.3H1121.6V619.3H1128.7V700ZM1142.7 700V593.9H1185.3V700ZM1198.6 700V581.5A17.4 17.4 0 0 1 1233.5 581.5V700ZM1237.1 700V643.6H1257.4V700ZM1266.2 700V527.3L1312 552.5V700ZM1315.8 700V586.3H1322V578.3H1329.1V570.3H1341.6V578.3H1348.6V586.3H1354.9V700ZM1360.1 700V603.2L1377.2 579.3L1394.2 603.2V700ZM1390.8 700V670L1407 650V620H1410.2V650L1426.4 670V700ZM1441.6 700V656H1445.3V648H1449.4V640H1456.7V648H1460.8V656H1464.5V700ZM1465.6 700V656H1470.5V640H1481.1V656H1485.9V700ZM1486 700V656H1489.9V648H1494.3V640H1502.1V648H1506.5V656H1510.4V700ZM1516.4 700V654.5L1542.6 640V700ZM1542.6 700V670L1556.6 650V620H1559.8V650L1573.8 670V700ZM1587.4 700V570L1617.4 586.5V700ZM1617.6 700V660H1641.1V700ZM1651.3 700V676H1662.1V660H1685.3V676H1696V700ZM1694.3 700V676.1A16.1 16.1 0 0 1 1726.5 676.1V700ZM1730.2 700V676H1738.2V660H1755.7V676H1763.7V700ZM1768.8 700V676H1774V660H1785.4V676H1790.7V700ZM1787.5 700V681.1L1826 660V700ZM1834.9 700V579A17.3 17.3 0 0 1 1869.6 579V700ZM1874.7 700V564.5L1883.4 544.5V514.5H1886.6V544.5L1895.3 564.5V700ZM1906.9 700V512.3H1947.7V700ZM1952.6 700V559.7L1989 579.7V700ZM2004.1 700V641.3H2010.2V633.3H2017V625.3H2029.1V633.3H2035.9V641.3H2041.9V700ZM2043 700V572.3L2062.3 545.3L2081.6 572.3V700ZM2091.9 700V614.8L2116.6 628.3V700ZM2123.3 700V597.9H2134.1V581.9H2157.3V597.9H2168V700ZM2171.8 700V523.5H2212.4V700Z"/></g>
+<path d="M1624 700V642H1650V612Q1669 594 1688 612V626H1704V612Q1723 594 1742 612V642H1768V700ZM1688 700V656Q1696 636 1704 656V700Z" fill="#5d4c6b" fill-rule="evenodd"/>
+<g><circle cx="1478" cy="616" r="78" fill="none" stroke="#5d4c6b" stroke-width="3.5"/><circle cx="1478" cy="616" r="82.5" fill="none" stroke="#5d4c6b" stroke-width="5" stroke-dasharray="3.2 8.1"/><path d="M1478 616L1556 616M1478 616L1550.1 645.8M1478 616L1533.2 671.2M1478 616L1507.8 688.1M1478 616L1478 694M1478 616L1448.2 688.1M1478 616L1422.8 671.2M1478 616L1405.9 645.8M1478 616L1400 616M1478 616L1405.9 586.2M1478 616L1422.8 560.8M1478 616L1448.2 543.9M1478 616L1478 538M1478 616L1507.8 543.9M1478 616L1533.2 560.8M1478 616L1550.1 586.2" stroke="#5d4c6b" stroke-width=".9" fill="none"/><path d="M1478 616L1445 700M1478 616L1511 700" stroke="#5d4c6b" stroke-width="5" fill="none" stroke-linecap="round"/><circle cx="1478" cy="616" r="6.5" fill="#5d4c6b"/></g>
+<rect x="-600" y="470" width="2800" height="232" fill="url(#hz)"/>
+</svg>
+<svg class="sk sk-mid" data-depth="16" viewBox="0 20 1600 1000" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+<defs>
+<linearGradient id="mg" gradientUnits="userSpaceOnUse" x1="0" y1="380" x2="0" y2="700"><stop offset="0" stop-color="#101d3a"/><stop offset="1" stop-color="#3b3353"/></linearGradient>
+<linearGradient id="bkg" gradientUnits="userSpaceOnUse" x1="834" y1="0" x2="926" y2="0"><stop offset="0" stop-color="#0c1830"/><stop offset=".55" stop-color="#1d2748"/><stop offset="1" stop-color="#4b3d58"/></linearGradient>
+<linearGradient id="bkl" gradientUnits="userSpaceOnUse" x1="0" y1="170" x2="0" y2="700"><stop offset="0" stop-color="#ffe2a6" stop-opacity=".75"/><stop offset="1" stop-color="#f0a561" stop-opacity=".2"/></linearGradient>
+<linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f0d27a"/><stop offset=".5" stop-color="#C9A227"/><stop offset="1" stop-color="#7d6216"/></linearGradient>
+<linearGradient id="steel" gradientUnits="userSpaceOnUse" x1="140" y1="0" x2="490" y2="0"><stop offset="0" stop-color="#172446"/><stop offset="1" stop-color="#5a4a64"/></linearGradient>
+<pattern id="win" width="17" height="23" patternUnits="userSpaceOnUse"><rect x="2" y="3" width="2.2" height="3.4" fill="#ffd98c"/><rect x="10.5" y="9" width="2.2" height="3.4" fill="#ffe9b8" opacity=".8"/><rect x="5.5" y="16.5" width="2.2" height="3.4" fill="#ffd98c" opacity=".6"/><rect x="13.5" y="1" width="2" height="3" fill="#ffd98c" opacity=".45"/></pattern>
+</defs>
+<g fill="url(#mg)"><path d="M-600 700V582.6H-593.3V574.6H-585.8V566.6H-572.5V574.6H-565V582.6H-558.4V700Z"/><path d="M-556.2 700V514.9A17.9 17.9 0 0 1 -520.4 514.9V700Z"/><path d="M-516.5 700V551.3L-480.2 571.3V700Z"/><path d="M-477.8 700V591H-441.5V700Z"/><path d="M-443.7 700V510.6L-401.9 487.6V700Z"/><path d="M-398.2 700V575.6H-358.8V700Z"/><path d="M-358.5 700V576.2L-346.6 559.5L-334.7 576.2V700Z"/><path d="M-333.1 700V525.7L-320.7 505.7V475.7H-317.5V505.7L-305.1 525.7V700Z"/><path d="M-296.5 700V527.7H-290.9V511.7H-278.7V527.7H-273.1V700Z"/><path d="M-269.5 700V512.2H-263.6V504.2H-256.9V496.2H-245V504.2H-238.3V512.2H-232.4V700Z"/><path d="M-235.7 700V537.8H-230.4V529.8H-224.4V521.8H-213.7V529.8H-207.7V537.8H-202.3V700Z"/><path d="M-191.3 700V491.8H-158.5V700Z"/><path d="M-150.8 700V566L-135 543.8L-119.2 566V700Z"/><path d="M-113.7 700V529.3L-96.9 505.8L-80.2 529.3V700Z"/><path d="M-81.6 700V507H-72.7V491H-53.6V507H-44.8V700Z"/><path d="M-47 700V517.7L-26.7 489.2L-6.3 517.7V700Z"/><path d="M-7.4 700V563.5H25.5V700Z"/><path d="M28.6 700V614.6H63.9V700Z"/><path d="M67.2 700V527.5H74.6V511.5H90.6V527.5H98V700Z"/><path d="M94.2 700V612.9L106.2 596.1L118.3 612.9V700Z"/><path d="M120.5 700V616A21.1 21.1 0 0 1 162.8 616V700Z"/><path d="M161.6 700V661.2A16.2 16.2 0 0 1 194 661.2V700Z"/><path d="M204.2 700V525.5L225.5 495.7L246.8 525.5V700Z"/><path d="M246.5 700V550.4L272.7 535.9V700Z"/><path d="M269.1 700V645.3L287.1 625.3V595.3H290.3V625.3L308.2 645.3V700Z"/><path d="M305 700V580.4L327.3 592.7V700Z"/><path d="M325.7 700V567.7H333.6V551.7H350.7V567.7H358.7V700Z"/><path d="M354.9 700V649.7L369.9 629.7V599.7H373.1V629.7L388.1 649.7V700Z"/><path d="M394.7 700V661.5A20.7 20.7 0 0 1 436.1 661.5V700Z"/><path d="M444.9 700V617.8L462.7 592.9L480.5 617.8V700Z"/><path d="M485.9 700V579.8H494V563.8H511.5V579.8H519.6V700Z"/><path d="M524.2 700V496.4L549.2 510.1V700Z"/><path d="M559.4 700V557.4L572.3 537.4V507.4H575.5V537.4L588.4 557.4V700Z"/><path d="M586.3 700V436.9H596.8V420.9H619.7V436.9H630.2V700Z"/><path d="M640.2 700V582.1A12.5 12.5 0 0 1 665.2 582.1V700Z"/><path d="M660.9 700V523.6H670.6V507.6H691.5V523.6H701.2V700Z"/><path d="M698.8 700V437.4H734.6V700Z"/><path d="M732.3 700V416.5L769.3 436.8V700Z"/><path d="M765.4 700V468.2L781.9 445L798.5 468.2V700Z"/><path d="M810.5 700V593.1H816.9V585.1H824.2V577.1H837.1V585.1H844.3V593.1H850.8V700Z"/><path d="M846.7 700V614.9L858.1 598.9L869.5 614.9V700Z"/><path d="M879.8 700V630.3H912.4V700Z"/><path d="M910.1 700V560.8H950.5V700Z"/><path d="M955 700V579.7H979.9V700Z"/><path d="M987.7 700V620L1002.3 599.6L1016.9 620V700Z"/><path d="M1017.3 700V608.3H1043.9V700Z"/><path d="M1053.1 700V600.8L1079.1 615.1V700Z"/><path d="M1080.4 700V646.1L1093.5 627.6L1106.7 646.1V700Z"/><path d="M1114.9 700V672.9A14.6 14.6 0 0 1 1144.1 672.9V700Z"/><path d="M1148.3 700V648.3L1174.5 662.7V700Z"/><path d="M1183 700V657.8H1189.6V641.8H1204V657.8H1210.7V700Z"/><path d="M1219.3 700V663.7L1234.8 642.1L1250.3 663.7V700Z"/><path d="M1256.8 700V639.6A19.4 19.4 0 0 1 1295.7 639.6V700Z"/><path d="M1293.4 700V632.9L1319.4 618.5V700Z"/><path d="M1321.9 700V657.5H1327.2V641.5H1338.8V657.5H1344.1V700Z"/><path d="M1339 700V625.4L1367 610V700Z"/><path d="M1367.1 700V655.9L1385.4 630.4L1403.6 655.9V700Z"/><path d="M1399 700V677.1L1414.1 657.1V627.1H1417.3V657.1L1432.3 677.1V700Z"/><path d="M1438.9 700V634.5H1477.7V700Z"/><path d="M1473.8 700V669.8H1477.7V661.8H1482.1V653.8H1489.9V661.8H1494.2V669.8H1498.1V700Z"/><path d="M1499.4 700V666.5A11.6 11.6 0 0 1 1522.5 666.5V700Z"/><path d="M1516.7 700V652.8L1544.4 668.1V700Z"/><path d="M1548.3 700V650.9H1556.2V634.9H1573.5V650.9H1581.4V700Z"/><path d="M1590.7 700V559.1H1614.9V700Z"/><path d="M1618.7 700V509.3A18.4 18.4 0 0 1 1655.5 509.3V700Z"/><path d="M1666.2 700V571.4H1672.3V555.4H1685.6V571.4H1691.7V700Z"/><path d="M1701.1 700V555.7A17 17 0 0 1 1735 555.7V700Z"/><path d="M1746.1 700V564.1H1753.6V548.1H1769.8V564.1H1777.3V700Z"/><path d="M1776.9 700V572.4L1810.6 553.9V700Z"/><path d="M1814.7 700V538.3L1842.9 522.8V700Z"/><path d="M1837.4 700V556.2H1846.8V540.2H1867.1V556.2H1876.4V700Z"/><path d="M1877.8 700V611.3L1914.8 631.6V700Z"/><path d="M1922.3 700V486.5L1945.4 499.2V700Z"/><path d="M1940.7 700V577H1947.4V569H1955V561H1968.4V569H1975.9V577H1982.6V700Z"/><path d="M1981.2 700V612.2H2019.8V700Z"/><path d="M2030.7 700V585.9L2048 565.9V535.9H2051.2V565.9L2068.6 585.9V700Z"/><path d="M2073.4 700V551.1H2077.3V543.1H2081.8V535.1H2089.6V543.1H2094V551.1H2098V700Z"/><path d="M2094.1 700V586.8H2103.9V570.8H2125.2V586.8H2135V700Z"/><path d="M2131.3 700V545.3H2136.3V537.3H2142V529.3H2152.2V537.3H2157.9V545.3H2163V700Z"/><path d="M2167.8 700V527.4L2203.9 547.2V700Z"/></g>
+<g><path d="M-600 700V582.6H-593.3V574.6H-585.8V566.6H-572.5V574.6H-565V582.6H-558.4V700Z" fill="url(#win)" opacity="0.7"/><path d="M-516.5 700V551.3L-480.2 571.3V700Z" fill="url(#win)" opacity="0.4"/><path d="M-477.8 700V591H-441.5V700Z" fill="url(#win)" opacity="0.7"/><path d="M-443.7 700V510.6L-401.9 487.6V700Z" fill="url(#win)" opacity="0.5"/><path d="M-398.2 700V575.6H-358.8V700Z" fill="url(#win)" opacity="0.4"/><path d="M-358.5 700V576.2L-346.6 559.5L-334.7 576.2V700Z" fill="url(#win)" opacity="0.5"/><path d="M-333.1 700V525.7L-320.7 505.7V475.7H-317.5V505.7L-305.1 525.7V700Z" fill="url(#win)" opacity="0.5"/><path d="M-296.5 700V527.7H-290.9V511.7H-278.7V527.7H-273.1V700Z" fill="url(#win)" opacity="0.3"/><path d="M-269.5 700V512.2H-263.6V504.2H-256.9V496.2H-245V504.2H-238.3V512.2H-232.4V700Z" fill="url(#win)" opacity="0.7"/><path d="M-150.8 700V566L-135 543.8L-119.2 566V700Z" fill="url(#win)" opacity="0.3"/><path d="M-113.7 700V529.3L-96.9 505.8L-80.2 529.3V700Z" fill="url(#win)" opacity="0.4"/><path d="M-81.6 700V507H-72.7V491H-53.6V507H-44.8V700Z" fill="url(#win)" opacity="0.3"/><path d="M-47 700V517.7L-26.7 489.2L-6.3 517.7V700Z" fill="url(#win)" opacity="0.3"/><path d="M-7.4 700V563.5H25.5V700Z" fill="url(#win)" opacity="0.6"/><path d="M28.6 700V614.6H63.9V700Z" fill="url(#win)" opacity="0.5"/><path d="M67.2 700V527.5H74.6V511.5H90.6V527.5H98V700Z" fill="url(#win)" opacity="0.5"/><path d="M94.2 700V612.9L106.2 596.1L118.3 612.9V700Z" fill="url(#win)" opacity="0.4"/><path d="M120.5 700V616A21.1 21.1 0 0 1 162.8 616V700Z" fill="url(#win)" opacity="0.6"/><path d="M161.6 700V661.2A16.2 16.2 0 0 1 194 661.2V700Z" fill="url(#win)" opacity="0.3"/><path d="M204.2 700V525.5L225.5 495.7L246.8 525.5V700Z" fill="url(#win)" opacity="0.5"/><path d="M246.5 700V550.4L272.7 535.9V700Z" fill="url(#win)" opacity="0.3"/><path d="M269.1 700V645.3L287.1 625.3V595.3H290.3V625.3L308.2 645.3V700Z" fill="url(#win)" opacity="0.4"/><path d="M305 700V580.4L327.3 592.7V700Z" fill="url(#win)" opacity="0.4"/><path d="M325.7 700V567.7H333.6V551.7H350.7V567.7H358.7V700Z" fill="url(#win)" opacity="0.7"/><path d="M354.9 700V649.7L369.9 629.7V599.7H373.1V629.7L388.1 649.7V700Z" fill="url(#win)" opacity="0.5"/><path d="M394.7 700V661.5A20.7 20.7 0 0 1 436.1 661.5V700Z" fill="url(#win)" opacity="0.7"/><path d="M444.9 700V617.8L462.7 592.9L480.5 617.8V700Z" fill="url(#win)" opacity="0.4"/><path d="M485.9 700V579.8H494V563.8H511.5V579.8H519.6V700Z" fill="url(#win)" opacity="0.6"/><path d="M524.2 700V496.4L549.2 510.1V700Z" fill="url(#win)" opacity="0.3"/><path d="M559.4 700V557.4L572.3 537.4V507.4H575.5V537.4L588.4 557.4V700Z" fill="url(#win)" opacity="0.5"/><path d="M586.3 700V436.9H596.8V420.9H619.7V436.9H630.2V700Z" fill="url(#win)" opacity="0.4"/><path d="M640.2 700V582.1A12.5 12.5 0 0 1 665.2 582.1V700Z" fill="url(#win)" opacity="0.3"/><path d="M660.9 700V523.6H670.6V507.6H691.5V523.6H701.2V700Z" fill="url(#win)" opacity="0.5"/><path d="M698.8 700V437.4H734.6V700Z" fill="url(#win)" opacity="0.4"/><path d="M732.3 700V416.5L769.3 436.8V700Z" fill="url(#win)" opacity="0.6"/><path d="M765.4 700V468.2L781.9 445L798.5 468.2V700Z" fill="url(#win)" opacity="0.3"/><path d="M810.5 700V593.1H816.9V585.1H824.2V577.1H837.1V585.1H844.3V593.1H850.8V700Z" fill="url(#win)" opacity="0.6"/><path d="M846.7 700V614.9L858.1 598.9L869.5 614.9V700Z" fill="url(#win)" opacity="0.3"/><path d="M879.8 700V630.3H912.4V700Z" fill="url(#win)" opacity="0.5"/><path d="M1017.3 700V608.3H1043.9V700Z" fill="url(#win)" opacity="0.6"/><path d="M1053.1 700V600.8L1079.1 615.1V700Z" fill="url(#win)" opacity="0.4"/><path d="M1080.4 700V646.1L1093.5 627.6L1106.7 646.1V700Z" fill="url(#win)" opacity="0.7"/><path d="M1148.3 700V648.3L1174.5 662.7V700Z" fill="url(#win)" opacity="0.4"/><path d="M1183 700V657.8H1189.6V641.8H1204V657.8H1210.7V700Z" fill="url(#win)" opacity="0.4"/><path d="M1219.3 700V663.7L1234.8 642.1L1250.3 663.7V700Z" fill="url(#win)" opacity="0.4"/><path d="M1256.8 700V639.6A19.4 19.4 0 0 1 1295.7 639.6V700Z" fill="url(#win)" opacity="0.5"/><path d="M1293.4 700V632.9L1319.4 618.5V700Z" fill="url(#win)" opacity="0.5"/><path d="M1321.9 700V657.5H1327.2V641.5H1338.8V657.5H1344.1V700Z" fill="url(#win)" opacity="0.5"/><path d="M1339 700V625.4L1367 610V700Z" fill="url(#win)" opacity="0.6"/><path d="M1399 700V677.1L1414.1 657.1V627.1H1417.3V657.1L1432.3 677.1V700Z" fill="url(#win)" opacity="0.3"/><path d="M1438.9 700V634.5H1477.7V700Z" fill="url(#win)" opacity="0.5"/><path d="M1473.8 700V669.8H1477.7V661.8H1482.1V653.8H1489.9V661.8H1494.2V669.8H1498.1V700Z" fill="url(#win)" opacity="0.7"/><path d="M1499.4 700V666.5A11.6 11.6 0 0 1 1522.5 666.5V700Z" fill="url(#win)" opacity="0.6"/><path d="M1516.7 700V652.8L1544.4 668.1V700Z" fill="url(#win)" opacity="0.5"/><path d="M1548.3 700V650.9H1556.2V634.9H1573.5V650.9H1581.4V700Z" fill="url(#win)" opacity="0.3"/><path d="M1590.7 700V559.1H1614.9V700Z" fill="url(#win)" opacity="0.6"/><path d="M1666.2 700V571.4H1672.3V555.4H1685.6V571.4H1691.7V700Z" fill="url(#win)" opacity="0.5"/><path d="M1701.1 700V555.7A17 17 0 0 1 1735 555.7V700Z" fill="url(#win)" opacity="0.6"/><path d="M1746.1 700V564.1H1753.6V548.1H1769.8V564.1H1777.3V700Z" fill="url(#win)" opacity="0.4"/><path d="M1776.9 700V572.4L1810.6 553.9V700Z" fill="url(#win)" opacity="0.6"/><path d="M1814.7 700V538.3L1842.9 522.8V700Z" fill="url(#win)" opacity="0.6"/><path d="M1837.4 700V556.2H1846.8V540.2H1867.1V556.2H1876.4V700Z" fill="url(#win)" opacity="0.4"/><path d="M1922.3 700V486.5L1945.4 499.2V700Z" fill="url(#win)" opacity="0.5"/><path d="M1940.7 700V577H1947.4V569H1955V561H1968.4V569H1975.9V577H1982.6V700Z" fill="url(#win)" opacity="0.6"/><path d="M1981.2 700V612.2H2019.8V700Z" fill="url(#win)" opacity="0.7"/><path d="M2030.7 700V585.9L2048 565.9V535.9H2051.2V565.9L2068.6 585.9V700Z" fill="url(#win)" opacity="0.6"/><path d="M2073.4 700V551.1H2077.3V543.1H2081.8V535.1H2089.6V543.1H2094V551.1H2098V700Z" fill="url(#win)" opacity="0.6"/><path d="M2094.1 700V586.8H2103.9V570.8H2125.2V586.8H2135V700Z" fill="url(#win)" opacity="0.6"/></g>
+<g fill="#f6c27a" opacity=".3"><rect x="-560.6" y="582.6" width="2.2" height="117.4"/><rect x="-522.6" y="514.9" width="2.2" height="185.1"/><rect x="-482.4" y="571.3" width="2.2" height="128.7"/><rect x="-443.7" y="591" width="2.2" height="109"/><rect x="-404.1" y="487.6" width="2.2" height="212.4"/><rect x="-361" y="575.6" width="2.2" height="124.4"/><rect x="-336.9" y="576.2" width="2.2" height="123.8"/><rect x="-307.3" y="525.7" width="2.2" height="174.3"/><rect x="-275.3" y="527.7" width="2.2" height="172.3"/><rect x="-234.6" y="512.2" width="2.2" height="187.8"/><rect x="-204.5" y="537.8" width="2.2" height="162.2"/><rect x="-160.7" y="491.8" width="2.2" height="208.2"/><rect x="-121.4" y="566" width="2.2" height="134"/><rect x="-82.4" y="529.3" width="2.2" height="170.7"/><rect x="-47" y="507" width="2.2" height="193"/><rect x="-8.5" y="517.7" width="2.2" height="182.3"/><rect x="23.3" y="563.5" width="2.2" height="136.5"/><rect x="61.7" y="614.6" width="2.2" height="85.4"/><rect x="95.8" y="527.5" width="2.2" height="172.5"/><rect x="116.1" y="612.9" width="2.2" height="87.1"/><rect x="160.6" y="616" width="2.2" height="84"/><rect x="191.8" y="661.2" width="2.2" height="38.8"/><rect x="244.6" y="525.5" width="2.2" height="174.5"/><rect x="270.5" y="535.9" width="2.2" height="164.1"/><rect x="306" y="645.3" width="2.2" height="54.7"/><rect x="325.1" y="592.7" width="2.2" height="107.3"/><rect x="356.5" y="567.7" width="2.2" height="132.3"/><rect x="385.9" y="649.7" width="2.2" height="50.3"/><rect x="433.9" y="661.5" width="2.2" height="38.5"/><rect x="478.3" y="617.8" width="2.2" height="82.2"/><rect x="517.4" y="579.8" width="2.2" height="120.2"/><rect x="547" y="510.1" width="2.2" height="189.9"/><rect x="586.2" y="557.4" width="2.2" height="142.6"/><rect x="628" y="436.9" width="2.2" height="263.1"/><rect x="663" y="582.1" width="2.2" height="117.9"/><rect x="699" y="523.6" width="2.2" height="176.4"/><rect x="732.4" y="437.4" width="2.2" height="262.6"/><rect x="767.1" y="436.8" width="2.2" height="263.2"/><rect x="796.3" y="468.2" width="2.2" height="231.8"/><rect x="848.6" y="593.1" width="2.2" height="106.9"/><rect x="867.3" y="614.9" width="2.2" height="85.1"/><rect x="910.2" y="630.3" width="2.2" height="69.7"/><rect x="948.3" y="560.8" width="2.2" height="139.2"/><rect x="977.7" y="579.7" width="2.2" height="120.3"/><rect x="1014.7" y="620" width="2.2" height="80"/><rect x="1041.7" y="608.3" width="2.2" height="91.7"/><rect x="1076.9" y="615.1" width="2.2" height="84.9"/><rect x="1104.5" y="646.1" width="2.2" height="53.9"/><rect x="1141.9" y="672.9" width="2.2" height="27.1"/><rect x="1172.3" y="662.7" width="2.2" height="37.3"/><rect x="1208.5" y="657.8" width="2.2" height="42.2"/><rect x="1248.1" y="663.7" width="2.2" height="36.3"/><rect x="1293.5" y="639.6" width="2.2" height="60.4"/><rect x="1317.2" y="618.5" width="2.2" height="81.5"/><rect x="1341.9" y="657.5" width="2.2" height="42.5"/><rect x="1364.8" y="610" width="2.2" height="90"/><rect x="1401.4" y="655.9" width="2.2" height="44.1"/><rect x="1430.1" y="677.1" width="2.2" height="22.9"/><rect x="1475.5" y="634.5" width="2.2" height="65.5"/><rect x="1495.9" y="669.8" width="2.2" height="30.2"/><rect x="1520.3" y="666.5" width="2.2" height="33.5"/><rect x="1542.2" y="668.1" width="2.2" height="31.9"/><rect x="1579.2" y="650.9" width="2.2" height="49.1"/><rect x="1612.7" y="559.1" width="2.2" height="140.9"/><rect x="1653.3" y="509.3" width="2.2" height="190.7"/><rect x="1689.5" y="571.4" width="2.2" height="128.6"/><rect x="1732.8" y="555.7" width="2.2" height="144.3"/><rect x="1775.1" y="564.1" width="2.2" height="135.9"/><rect x="1808.4" y="553.9" width="2.2" height="146.1"/><rect x="1840.7" y="522.8" width="2.2" height="177.2"/><rect x="1874.2" y="556.2" width="2.2" height="143.8"/><rect x="1912.6" y="631.6" width="2.2" height="68.4"/><rect x="1943.2" y="499.2" width="2.2" height="200.8"/><rect x="1980.4" y="577" width="2.2" height="123"/><rect x="2017.6" y="612.2" width="2.2" height="87.8"/><rect x="2066.4" y="585.9" width="2.2" height="114.1"/><rect x="2095.8" y="551.1" width="2.2" height="148.9"/><rect x="2132.8" y="586.8" width="2.2" height="113.2"/><rect x="2160.8" y="545.3" width="2.2" height="154.7"/><rect x="2201.7" y="547.2" width="2.2" height="152.8"/></g>
+<path d="M1120 700V548H1220V700ZM1137 700V566H1203V700Z" fill="url(#gold)" fill-rule="evenodd"/><path d="M1203 700V566H1198V700ZM1220 700V548H1216V700Z" fill="#fff0c0" opacity=".35"/>
+<path d="M150 700C144 620 159 540 152 452L190 445C196 540 183 620 189 700Z" fill="url(#steel)"/><path d="M151 481Q170 466 188 475M151 505Q170 490 188 499M151 529Q170 514 188 523M151 553Q170 538 188 547M151 577Q170 562 188 571M151 601Q170 586 188 595M151 625Q170 610 188 619M151 649Q170 634 188 643M151 673Q170 658 188 667M151 697Q170 682 188 691" stroke="#f6c27a" stroke-opacity=".3" stroke-width="1" fill="none"/>
+<path d="M400 700V452L434 394V700Z" fill="url(#steel)"/><path d="M452 700V438L484 488V700Z" fill="url(#steel)"/>
+<path d="M432 396V350M454 440V398" stroke="#33395c" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M430.5 700V402L434 394V700ZM480.5 700V482L484 488V700Z" fill="#ffd98c" opacity=".5"/>
+<path d="M400 700V452L434 394V700Z" fill="url(#win)" opacity="0.2"/><path d="M452 700V438L484 488V700Z" fill="url(#win)" opacity="0.2"/>
+<path d="M800 700L808 688L834 680H926L952 688L960 700Z" fill="#0c1830"/>
+<path d="M834 700L835.5 602L840.5 600L842 522L847 520L848.5 442L853 440L854.5 367L859 365L860.4 307L864.4 305L865.4 260L869.4 258L870.4 227L873.8 225L874.6 205L877.7 203L878.9 176L880 168L881.1 176L882.3 203L884.8 205L885.4 212L889 214L890 240L894 242L895 280L899.1 282L900.5 335L905 337L906.5 400L911 402L912.5 480L917.5 482L919 560L924 562L926 700Z" fill="url(#bkg)"/>
+<path d="M899.3 700L898.5 562L896.4 560L895.8 482L893.6 480L893 402L891.1 400L890.5 337L888.6 335L888 282L886.3 280L885.9 242L884.2 240L883.8 214L882.3 212L882 205L881 203L880.5 176L880.4 176L881.1 176L882.3 203L884.8 205L885.4 212L889 214L890 240L894 242L895 280L899.1 282L900.5 335L905 337L906.5 400L911 402L912.5 480L917.5 482L919 560L924 562L926 700Z" fill="url(#bkl)" opacity=".5"/>
+<path d="M834 700L835.5 602L840.5 600L842 522L847 520L848.5 442L853 440L854.5 367L859 365L860.4 307L864.4 305L865.4 260L869.4 258L870.4 227L873.8 225L874.6 205L877.7 203L878.9 176L880 168L881.1 176L882.3 203L884.8 205L885.4 212L889 214L890 240L894 242L895 280L899.1 282L900.5 335L905 337L906.5 400L911 402L912.5 480L917.5 482L919 560L924 562L926 700Z" fill="url(#win)" opacity="0.1"/>
+<path d="M880 176V700" stroke="#0a1428" stroke-opacity=".5" stroke-width="1"/>
+<circle class="beacon" cx="880" cy="168" r="2.6" fill="#ff8f6b"/>
+</svg>
+<svg class="sk sk-front" data-depth="24" viewBox="0 20 1600 1000" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+<defs>
+<linearGradient id="wg" gradientUnits="userSpaceOnUse" x1="0" y1="700" x2="0" y2="1010">
+<stop offset="0" stop-color="#d49556"/><stop offset=".07" stop-color="#9a6456"/><stop offset=".24" stop-color="#383560"/><stop offset=".5" stop-color="#0f2242"/><stop offset="1" stop-color="#081729"/></linearGradient>
+<linearGradient id="col" gradientUnits="userSpaceOnUse" x1="0" y1="700" x2="0" y2="930"><stop offset="0" stop-color="#ffe1a0" stop-opacity=".6"/><stop offset="1" stop-color="#ffe1a0" stop-opacity="0"/></linearGradient>
+<linearGradient id="rf" gradientUnits="userSpaceOnUse" x1="0" y1="700" x2="0" y2="900"><stop offset="0" stop-color="#0a1830" stop-opacity=".55"/><stop offset="1" stop-color="#0a1830" stop-opacity="0"/></linearGradient>
+<linearGradient id="ring" gradientUnits="userSpaceOnUse" x1="966" y1="690" x2="1096" y2="590"><stop offset="0" stop-color="#55537a"/><stop offset=".55" stop-color="#b7a59a"/><stop offset="1" stop-color="#f7e6bf"/></linearGradient>
+<linearGradient id="sailg" gradientUnits="userSpaceOnUse" x1="0" y1="432" x2="0" y2="706"><stop offset="0" stop-color="#fbeccb"/><stop offset=".45" stop-color="#c9ab98"/><stop offset="1" stop-color="#4a4268"/></linearGradient>
+</defs>
+<rect x="-600" y="700" width="2800" height="2600" fill="url(#wg)"/>
+<g transform="matrix(1 0 0 -.5 0 1050)" fill="url(#rf)"><path d="M-600 700V582.6H-593.3V574.6H-585.8V566.6H-572.5V574.6H-565V582.6H-558.4V700ZM-556.2 700V514.9A17.9 17.9 0 0 1 -520.4 514.9V700ZM-516.5 700V551.3L-480.2 571.3V700ZM-477.8 700V591H-441.5V700ZM-443.7 700V510.6L-401.9 487.6V700ZM-398.2 700V575.6H-358.8V700ZM-358.5 700V576.2L-346.6 559.5L-334.7 576.2V700ZM-333.1 700V525.7L-320.7 505.7V475.7H-317.5V505.7L-305.1 525.7V700ZM-296.5 700V527.7H-290.9V511.7H-278.7V527.7H-273.1V700ZM-269.5 700V512.2H-263.6V504.2H-256.9V496.2H-245V504.2H-238.3V512.2H-232.4V700ZM-235.7 700V537.8H-230.4V529.8H-224.4V521.8H-213.7V529.8H-207.7V537.8H-202.3V700ZM-191.3 700V491.8H-158.5V700ZM-150.8 700V566L-135 543.8L-119.2 566V700ZM-113.7 700V529.3L-96.9 505.8L-80.2 529.3V700ZM-81.6 700V507H-72.7V491H-53.6V507H-44.8V700ZM-47 700V517.7L-26.7 489.2L-6.3 517.7V700ZM-7.4 700V563.5H25.5V700ZM28.6 700V614.6H63.9V700ZM67.2 700V527.5H74.6V511.5H90.6V527.5H98V700ZM94.2 700V612.9L106.2 596.1L118.3 612.9V700ZM120.5 700V616A21.1 21.1 0 0 1 162.8 616V700ZM161.6 700V661.2A16.2 16.2 0 0 1 194 661.2V700ZM204.2 700V525.5L225.5 495.7L246.8 525.5V700ZM246.5 700V550.4L272.7 535.9V700ZM269.1 700V645.3L287.1 625.3V595.3H290.3V625.3L308.2 645.3V700ZM305 700V580.4L327.3 592.7V700ZM325.7 700V567.7H333.6V551.7H350.7V567.7H358.7V700ZM354.9 700V649.7L369.9 629.7V599.7H373.1V629.7L388.1 649.7V700ZM394.7 700V661.5A20.7 20.7 0 0 1 436.1 661.5V700ZM444.9 700V617.8L462.7 592.9L480.5 617.8V700ZM485.9 700V579.8H494V563.8H511.5V579.8H519.6V700ZM524.2 700V496.4L549.2 510.1V700ZM559.4 700V557.4L572.3 537.4V507.4H575.5V537.4L588.4 557.4V700ZM586.3 700V436.9H596.8V420.9H619.7V436.9H630.2V700ZM640.2 700V582.1A12.5 12.5 0 0 1 665.2 582.1V700ZM660.9 700V523.6H670.6V507.6H691.5V523.6H701.2V700ZM698.8 700V437.4H734.6V700ZM732.3 700V416.5L769.3 436.8V700ZM765.4 700V468.2L781.9 445L798.5 468.2V700ZM810.5 700V593.1H816.9V585.1H824.2V577.1H837.1V585.1H844.3V593.1H850.8V700ZM846.7 700V614.9L858.1 598.9L869.5 614.9V700ZM879.8 700V630.3H912.4V700ZM910.1 700V560.8H950.5V700ZM955 700V579.7H979.9V700ZM987.7 700V620L1002.3 599.6L1016.9 620V700ZM1017.3 700V608.3H1043.9V700ZM1053.1 700V600.8L1079.1 615.1V700ZM1080.4 700V646.1L1093.5 627.6L1106.7 646.1V700ZM1114.9 700V672.9A14.6 14.6 0 0 1 1144.1 672.9V700ZM1148.3 700V648.3L1174.5 662.7V700ZM1183 700V657.8H1189.6V641.8H1204V657.8H1210.7V700ZM1219.3 700V663.7L1234.8 642.1L1250.3 663.7V700ZM1256.8 700V639.6A19.4 19.4 0 0 1 1295.7 639.6V700ZM1293.4 700V632.9L1319.4 618.5V700ZM1321.9 700V657.5H1327.2V641.5H1338.8V657.5H1344.1V700ZM1339 700V625.4L1367 610V700ZM1367.1 700V655.9L1385.4 630.4L1403.6 655.9V700ZM1399 700V677.1L1414.1 657.1V627.1H1417.3V657.1L1432.3 677.1V700ZM1438.9 700V634.5H1477.7V700ZM1473.8 700V669.8H1477.7V661.8H1482.1V653.8H1489.9V661.8H1494.2V669.8H1498.1V700ZM1499.4 700V666.5A11.6 11.6 0 0 1 1522.5 666.5V700ZM1516.7 700V652.8L1544.4 668.1V700ZM1548.3 700V650.9H1556.2V634.9H1573.5V650.9H1581.4V700ZM1590.7 700V559.1H1614.9V700ZM1618.7 700V509.3A18.4 18.4 0 0 1 1655.5 509.3V700ZM1666.2 700V571.4H1672.3V555.4H1685.6V571.4H1691.7V700ZM1701.1 700V555.7A17 17 0 0 1 1735 555.7V700ZM1746.1 700V564.1H1753.6V548.1H1769.8V564.1H1777.3V700ZM1776.9 700V572.4L1810.6 553.9V700ZM1814.7 700V538.3L1842.9 522.8V700ZM1837.4 700V556.2H1846.8V540.2H1867.1V556.2H1876.4V700ZM1877.8 700V611.3L1914.8 631.6V700ZM1922.3 700V486.5L1945.4 499.2V700ZM1940.7 700V577H1947.4V569H1955V561H1968.4V569H1975.9V577H1982.6V700ZM1981.2 700V612.2H2019.8V700ZM2030.7 700V585.9L2048 565.9V535.9H2051.2V565.9L2068.6 585.9V700ZM2073.4 700V551.1H2077.3V543.1H2081.8V535.1H2089.6V543.1H2094V551.1H2098V700ZM2094.1 700V586.8H2103.9V570.8H2125.2V586.8H2135V700ZM2131.3 700V545.3H2136.3V537.3H2142V529.3H2152.2V537.3H2157.9V545.3H2163V700ZM2167.8 700V527.4L2203.9 547.2V700ZM834 700L835.5 602L840.5 600L842 522L847 520L848.5 442L853 440L854.5 367L859 365L860.4 307L864.4 305L865.4 260L869.4 258L870.4 227L873.8 225L874.6 205L877.7 203L878.9 176L880 168L881.1 176L882.3 203L884.8 205L885.4 212L889 214L890 240L894 242L895 280L899.1 282L900.5 335L905 337L906.5 400L911 402L912.5 480L917.5 482L919 560L924 562L926 700ZM400 700V452L434 394V700ZM452 700V438L484 488V700ZM150 700C144 620 159 540 152 452L190 445C196 540 183 620 189 700ZM1120 700V548H1220V700ZM1137 700V566H1203V700Z" fill="#0a1830" opacity=".4" fill-rule="evenodd"/></g>
+<path d="M1250 700H1274L1322 930H1202Z" fill="url(#col)" opacity=".6"/>
+<g fill="#ffe3a8"><rect x="1254.4" y="705" width="16" height="1.7" rx=".8" opacity="0.8"/><rect x="1257" y="707.8" width="22.2" height="1.7" rx=".8" opacity="0.8"/><rect x="1247.3" y="711" width="25.8" height="1.7" rx=".8" opacity="0.8"/><rect x="1254.4" y="714.6" width="27" height="1.7" rx=".8" opacity="0.8"/><rect x="1235.8" y="718.6" width="45.8" height="1.7" rx=".8" opacity="0.7"/><rect x="1236.1" y="723" width="34.8" height="1.7" rx=".8" opacity="0.7"/><rect x="1232.8" y="727.8" width="45.5" height="1.7" rx=".8" opacity="0.7"/><rect x="1213.6" y="733" width="67.5" height="1.7" rx=".8" opacity="0.7"/><rect x="1222.9" y="738.6" width="51.1" height="1.7" rx=".8" opacity="0.6"/><rect x="1237.7" y="744.6" width="69.2" height="1.7" rx=".8" opacity="0.6"/><rect x="1217.6" y="751" width="54.1" height="1.7" rx=".8" opacity="0.6"/><rect x="1229.7" y="757.8" width="71.7" height="1.7" rx=".8" opacity="0.5"/><rect x="1191.1" y="765" width="101.1" height="1.7" rx=".8" opacity="0.5"/><rect x="1216.8" y="772.6" width="61.4" height="1.7" rx=".8" opacity="0.5"/><rect x="1213.4" y="780.6" width="71.7" height="1.7" rx=".8" opacity="0.5"/><rect x="1212.1" y="789" width="109.4" height="1.7" rx=".8" opacity="0.4"/><rect x="1205.4" y="797.8" width="80.1" height="1.7" rx=".8" opacity="0.4"/><rect x="1199.8" y="807" width="88.5" height="1.7" rx=".8" opacity="0.4"/><rect x="1185.6" y="816.6" width="131.4" height="1.7" rx=".8" opacity="0.3"/><rect x="1220.8" y="826.6" width="119.9" height="1.7" rx=".8" opacity="0.3"/><rect x="1187.8" y="837" width="119.2" height="1.7" rx=".8" opacity="0.3"/><rect x="1206.8" y="847.8" width="162.9" height="1.7" rx=".8" opacity="0.3"/><rect x="1207.2" y="859" width="115.9" height="1.7" rx=".8" opacity="0.2"/><rect x="1168.8" y="870.6" width="184.1" height="1.7" rx=".8" opacity="0.2"/><rect x="1174.6" y="882.6" width="111.9" height="1.7" rx=".8" opacity="0.2"/><rect x="1184.9" y="895" width="197.6" height="1.7" rx=".8" opacity="0.1"/><rect x="1194.5" y="907.8" width="139" height="1.7" rx=".8" opacity="0.1"/><rect x="1165" y="921" width="159.7" height="1.7" rx=".8" opacity="0.1"/><rect x="1162" y="934.6" width="224.8" height="1.7" rx=".8" opacity="0.1"/><rect x="1155.6" y="948.6" width="134" height="1.7" rx=".8" opacity="0.1"/></g>
+<g fill="#ffd9a0"><rect x="1631" y="827.1" width="81.2" height="1.1" opacity="0.1"/><rect x="-160.7" y="860.7" width="59.5" height="1.1" opacity="0.1"/><rect x="845.2" y="773.4" width="118.5" height="1.1" opacity="0.1"/><rect x="896.8" y="958.3" width="98.8" height="1.1" opacity="0.1"/><rect x="1700" y="902.1" width="41.5" height="1.1" opacity="0.1"/><rect x="155.8" y="915.2" width="56.9" height="1.1" opacity="0.1"/><rect x="712.3" y="732.5" width="63.5" height="1.1" opacity="0.2"/><rect x="250.1" y="855.8" width="159.4" height="1.1" opacity="0.1"/><rect x="-345.4" y="813.1" width="144.9" height="1.1" opacity="0.1"/><rect x="871.9" y="760.5" width="79.3" height="1.1" opacity="0.1"/><rect x="270.1" y="917.7" width="96.8" height="1.1" opacity="0.1"/><rect x="1402.4" y="785" width="79.8" height="1.1" opacity="0.1"/><rect x="503.9" y="881.1" width="55.4" height="1.1" opacity="0.1"/><rect x="1231" y="951.7" width="203.2" height="1.1" opacity="0.1"/><rect x="64.9" y="803" width="114.8" height="1.1" opacity="0.1"/><rect x="2176.5" y="823.4" width="33.6" height="1.1" opacity="0.1"/><rect x="213.1" y="760.1" width="86.4" height="1.1" opacity="0.1"/><rect x="344.7" y="844" width="75.9" height="1.1" opacity="0.1"/><rect x="-40.2" y="876" width="77.6" height="1.1" opacity="0.1"/><rect x="975.9" y="791" width="136.2" height="1.1" opacity="0.1"/><rect x="-341.6" y="791.6" width="123.1" height="1.1" opacity="0.1"/><rect x="1383.2" y="731.8" width="80.4" height="1.1" opacity="0.1"/><rect x="1059.7" y="809.4" width="133.1" height="1.1" opacity="0.1"/><rect x="-252.5" y="765.1" width="41.5" height="1.1" opacity="0.1"/><rect x="595.6" y="726.3" width="98.5" height="1.1" opacity="0.1"/><rect x="1699.1" y="871.1" width="153.5" height="1.1" opacity="0.1"/><rect x="-556.8" y="791.5" width="75.6" height="1.1" opacity="0.1"/><rect x="1611.1" y="884.4" width="193.5" height="1.1" opacity="0.1"/><rect x="326.8" y="861.4" width="39.3" height="1.1" opacity="0.1"/><rect x="457.3" y="872" width="53.9" height="1.1" opacity="0.1"/><rect x="1112" y="906.7" width="180" height="1.1" opacity="0.1"/><rect x="935.1" y="901.2" width="190.1" height="1.1" opacity="0.1"/><rect x="1397.6" y="834.1" width="52.5" height="1.1" opacity="0.2"/><rect x="1739.5" y="838" width="131" height="1.1" opacity="0.1"/><rect x="-45.9" y="946.1" width="162.8" height="1.1" opacity="0.1"/><rect x="1351.9" y="769.6" width="86.1" height="1.1" opacity="0.1"/><rect x="696.5" y="942.1" width="112.3" height="1.1" opacity="0.1"/><rect x="1931.4" y="953.3" width="72.9" height="1.1" opacity="0.1"/><rect x="140.2" y="849.3" width="114.2" height="1.1" opacity="0.2"/><rect x="1084.2" y="958" width="204" height="1.1" opacity="0.1"/><rect x="1911.6" y="915.8" width="92.4" height="1.1" opacity="0.1"/><rect x="-80.4" y="852.5" width="153.9" height="1.1" opacity="0.1"/><rect x="-95.8" y="727.2" width="23.8" height="1.1" opacity="0.2"/><rect x="261.4" y="944.7" width="168" height="1.1" opacity="0.1"/><rect x="1057.3" y="893.9" width="102" height="1.1" opacity="0.1"/><rect x="710.5" y="712.1" width="34.9" height="1.1" opacity="0.1"/><rect x="-113.7" y="805.4" width="98.9" height="1.1" opacity="0.1"/><rect x="329.9" y="774.4" width="87" height="1.1" opacity="0.1"/><rect x="-194.7" y="717.5" width="73.8" height="1.1" opacity="0.2"/><rect x="552" y="859.2" width="104.7" height="1.1" opacity="0.1"/><rect x="1504.8" y="881.7" width="157.1" height="1.1" opacity="0.1"/><rect x="1794.1" y="958.6" width="208.3" height="1.1" opacity="0.1"/><rect x="1934.7" y="817.4" width="102.9" height="1.1" opacity="0.1"/><rect x="1932" y="840.3" width="93.3" height="1.1" opacity="0.1"/><rect x="1920.4" y="721.8" width="80" height="1.1" opacity="0.1"/><rect x="253.3" y="858.6" width="145.5" height="1.1" opacity="0.1"/><rect x="651.5" y="725.6" width="31.4" height="1.1" opacity="0.1"/><rect x="1345.7" y="808" width="36.8" height="1.1" opacity="0.1"/><rect x="507.5" y="768.3" width="57.6" height="1.1" opacity="0.1"/><rect x="2106.1" y="725.2" width="97.1" height="1.1" opacity="0.1"/><rect x="1654.7" y="926.4" width="118.5" height="1.1" opacity="0.1"/><rect x="1929.6" y="896.1" width="132.8" height="1.1" opacity="0.1"/><rect x="905.3" y="907.7" width="62.7" height="1.1" opacity="0.2"/><rect x="237.9" y="708.1" width="37.4" height="1.1" opacity="0.1"/><rect x="1683.2" y="723.8" width="95" height="1.1" opacity="0.1"/><rect x="-471.5" y="797.8" width="97.9" height="1.1" opacity="0.1"/><rect x="795.6" y="934.4" width="100.5" height="1.1" opacity="0.2"/><rect x="-21.8" y="954.3" width="136.8" height="1.1" opacity="0.1"/><rect x="-52.6" y="940.5" width="209.9" height="1.1" opacity="0.1"/><rect x="-118.7" y="797.2" width="84.4" height="1.1" opacity="0.1"/></g>
+<rect x="-600" y="696.5" width="2800" height="6.5" fill="#0a1628"/>
+<g fill="#ffd98c"><circle cx="-600" cy="699.4" r="1.15" opacity="0.9"/><circle cx="-587.6" cy="699.4" r="1.15" opacity="0.8"/><circle cx="-575.3" cy="699.4" r="1.15" opacity="0.9"/><circle cx="-565.5" cy="699.4" r="1.15" opacity="0.5"/><circle cx="-544.1" cy="699.4" r="1.15" opacity="0.6"/><circle cx="-519.8" cy="699.4" r="1.15" opacity="0.9"/><circle cx="-498.7" cy="699.4" r="1.15" opacity="0.6"/><circle cx="-477.9" cy="699.4" r="1.15" opacity="0.9"/><circle cx="-461.3" cy="699.4" r="1.15" opacity="0.5"/><circle cx="-448.5" cy="699.4" r="1.15" opacity="0.6"/><circle cx="-427.4" cy="699.4" r="1.15" opacity="0.6"/><circle cx="-415.3" cy="699.4" r="1.15" opacity="0.6"/><circle cx="-395" cy="699.4" r="1.15" opacity="0.9"/><circle cx="-379.7" cy="699.4" r="1.15" opacity="0.8"/><circle cx="-355.7" cy="699.4" r="1.15" opacity="0.8"/><circle cx="-342.8" cy="699.4" r="1.15" opacity="0.6"/><circle cx="-318" cy="699.4" r="1.15" opacity="0.8"/><circle cx="-304.3" cy="699.4" r="1.15" opacity="0.8"/><circle cx="-293.8" cy="699.4" r="1.15" opacity="0.9"/><circle cx="-277.3" cy="699.4" r="1.15" opacity="0.7"/><circle cx="-259.3" cy="699.4" r="1.15" opacity="0.5"/><circle cx="-240.1" cy="699.4" r="1.15" opacity="0.6"/><circle cx="-226.8" cy="699.4" r="1.15" opacity="0.9"/><circle cx="-216.3" cy="699.4" r="1.15" opacity="0.6"/><circle cx="-194.5" cy="699.4" r="1.15" opacity="0.6"/><circle cx="-180.8" cy="699.4" r="1.15" opacity="0.7"/><circle cx="-168.6" cy="699.4" r="1.15" opacity="0.9"/><circle cx="-142.8" cy="699.4" r="1.15" opacity="0.5"/><circle cx="-125.9" cy="699.4" r="1.15" opacity="0.8"/><circle cx="-110.4" cy="699.4" r="1.15" opacity="0.9"/><circle cx="-92.9" cy="699.4" r="1.15" opacity="0.6"/><circle cx="-74.5" cy="699.4" r="1.15" opacity="0.8"/><circle cx="-59.3" cy="699.4" r="1.15" opacity="0.8"/><circle cx="-37" cy="699.4" r="1.15" opacity="0.7"/><circle cx="-19.4" cy="699.4" r="1.15" opacity="0.9"/><circle cx="1.2" cy="699.4" r="1.15" opacity="0.7"/><circle cx="26.4" cy="699.4" r="1.15" opacity="0.6"/><circle cx="48.6" cy="699.4" r="1.15" opacity="0.6"/><circle cx="68" cy="699.4" r="1.15" opacity="0.6"/><circle cx="84.5" cy="699.4" r="1.15" opacity="0.8"/><circle cx="106.8" cy="699.4" r="1.15" opacity="0.9"/><circle cx="119.8" cy="699.4" r="1.15" opacity="0.7"/><circle cx="132.6" cy="699.4" r="1.15" opacity="0.8"/><circle cx="150.1" cy="699.4" r="1.15" opacity="0.5"/><circle cx="169.2" cy="699.4" r="1.15" opacity="0.8"/><circle cx="188" cy="699.4" r="1.15" opacity="0.9"/><circle cx="200" cy="699.4" r="1.15" opacity="0.6"/><circle cx="209.3" cy="699.4" r="1.15" opacity="0.7"/><circle cx="225.7" cy="699.4" r="1.15" opacity="0.7"/><circle cx="239.2" cy="699.4" r="1.15" opacity="0.9"/><circle cx="249.4" cy="699.4" r="1.15" opacity="0.9"/><circle cx="268.1" cy="699.4" r="1.15" opacity="0.7"/><circle cx="290.5" cy="699.4" r="1.15" opacity="0.6"/><circle cx="302" cy="699.4" r="1.15" opacity="0.6"/><circle cx="311.8" cy="699.4" r="1.15" opacity="0.6"/><circle cx="331.3" cy="699.4" r="1.15" opacity="0.7"/><circle cx="344.8" cy="699.4" r="1.15" opacity="0.8"/><circle cx="355.3" cy="699.4" r="1.15" opacity="0.9"/><circle cx="367.2" cy="699.4" r="1.15" opacity="0.6"/><circle cx="378.9" cy="699.4" r="1.15" opacity="0.8"/><circle cx="402.1" cy="699.4" r="1.15" opacity="0.9"/><circle cx="412.1" cy="699.4" r="1.15" opacity="0.7"/><circle cx="427.3" cy="699.4" r="1.15" opacity="0.6"/><circle cx="452.8" cy="699.4" r="1.15" opacity="0.5"/><circle cx="470.1" cy="699.4" r="1.15" opacity="0.8"/><circle cx="495.9" cy="699.4" r="1.15" opacity="0.6"/><circle cx="512.6" cy="699.4" r="1.15" opacity="0.8"/><circle cx="522.3" cy="699.4" r="1.15" opacity="0.6"/><circle cx="546.4" cy="699.4" r="1.15" opacity="0.6"/><circle cx="562.1" cy="699.4" r="1.15" opacity="0.6"/><circle cx="578.3" cy="699.4" r="1.15" opacity="0.5"/><circle cx="587.9" cy="699.4" r="1.15" opacity="0.9"/><circle cx="609.9" cy="699.4" r="1.15" opacity="0.8"/><circle cx="622.8" cy="699.4" r="1.15" opacity="0.6"/><circle cx="641.2" cy="699.4" r="1.15" opacity="0.6"/><circle cx="658" cy="699.4" r="1.15" opacity="0.9"/><circle cx="673.2" cy="699.4" r="1.15" opacity="0.7"/><circle cx="698.9" cy="699.4" r="1.15" opacity="0.8"/><circle cx="708.6" cy="699.4" r="1.15" opacity="0.7"/><circle cx="728.6" cy="699.4" r="1.15" opacity="0.5"/><circle cx="743.4" cy="699.4" r="1.15" opacity="0.8"/><circle cx="767.1" cy="699.4" r="1.15" opacity="0.8"/><circle cx="791.2" cy="699.4" r="1.15" opacity="0.7"/><circle cx="806.9" cy="699.4" r="1.15" opacity="0.9"/><circle cx="822.4" cy="699.4" r="1.15" opacity="0.9"/><circle cx="835" cy="699.4" r="1.15" opacity="0.7"/><circle cx="847.2" cy="699.4" r="1.15" opacity="0.7"/><circle cx="858.9" cy="699.4" r="1.15" opacity="0.6"/><circle cx="871.6" cy="699.4" r="1.15" opacity="0.7"/><circle cx="885.8" cy="699.4" r="1.15" opacity="0.7"/><circle cx="911.7" cy="699.4" r="1.15" opacity="0.8"/><circle cx="935.4" cy="699.4" r="1.15" opacity="0.6"/><circle cx="1120.7" cy="699.4" r="1.15" opacity="0.7"/><circle cx="1132.3" cy="699.4" r="1.15" opacity="0.9"/><circle cx="1147.4" cy="699.4" r="1.15" opacity="0.8"/><circle cx="1168.7" cy="699.4" r="1.15" opacity="0.9"/><circle cx="1178.1" cy="699.4" r="1.15" opacity="0.6"/><circle cx="1193.6" cy="699.4" r="1.15" opacity="0.5"/><circle cx="1217.6" cy="699.4" r="1.15" opacity="0.6"/><circle cx="1376.7" cy="699.4" r="1.15" opacity="0.7"/><circle cx="1388" cy="699.4" r="1.15" opacity="0.8"/><circle cx="1401.4" cy="699.4" r="1.15" opacity="0.8"/><circle cx="1421.7" cy="699.4" r="1.15" opacity="0.6"/><circle cx="1434.2" cy="699.4" r="1.15" opacity="0.6"/><circle cx="1455.3" cy="699.4" r="1.15" opacity="0.7"/><circle cx="1470.9" cy="699.4" r="1.15" opacity="0.9"/><circle cx="1483.7" cy="699.4" r="1.15" opacity="0.6"/><circle cx="1498.6" cy="699.4" r="1.15" opacity="0.6"/><circle cx="1508.3" cy="699.4" r="1.15" opacity="0.5"/><circle cx="1528" cy="699.4" r="1.15" opacity="0.8"/><circle cx="1550.8" cy="699.4" r="1.15" opacity="0.9"/><circle cx="1564.8" cy="699.4" r="1.15" opacity="0.8"/><circle cx="1589.4" cy="699.4" r="1.15" opacity="0.6"/><circle cx="1610.2" cy="699.4" r="1.15" opacity="0.8"/><circle cx="1635.4" cy="699.4" r="1.15" opacity="0.9"/><circle cx="1648.4" cy="699.4" r="1.15" opacity="0.8"/><circle cx="1658.9" cy="699.4" r="1.15" opacity="0.7"/><circle cx="1674.6" cy="699.4" r="1.15" opacity="0.5"/><circle cx="1690.1" cy="699.4" r="1.15" opacity="0.6"/><circle cx="1707.6" cy="699.4" r="1.15" opacity="0.6"/><circle cx="1719.2" cy="699.4" r="1.15" opacity="0.7"/><circle cx="1736.3" cy="699.4" r="1.15" opacity="0.6"/><circle cx="1756.6" cy="699.4" r="1.15" opacity="0.6"/><circle cx="1767.2" cy="699.4" r="1.15" opacity="0.7"/><circle cx="1783.4" cy="699.4" r="1.15" opacity="0.6"/><circle cx="1802.3" cy="699.4" r="1.15" opacity="0.8"/><circle cx="1820.7" cy="699.4" r="1.15" opacity="0.8"/><circle cx="1830.1" cy="699.4" r="1.15" opacity="0.7"/><circle cx="1845.3" cy="699.4" r="1.15" opacity="0.5"/><circle cx="1861.2" cy="699.4" r="1.15" opacity="0.5"/><circle cx="1878.6" cy="699.4" r="1.15" opacity="0.8"/><circle cx="1895.6" cy="699.4" r="1.15" opacity="0.6"/><circle cx="1908.9" cy="699.4" r="1.15" opacity="0.5"/><circle cx="1923.8" cy="699.4" r="1.15" opacity="0.9"/><circle cx="1942.4" cy="699.4" r="1.15" opacity="0.6"/><circle cx="1962.7" cy="699.4" r="1.15" opacity="0.6"/><circle cx="1979.7" cy="699.4" r="1.15" opacity="0.8"/><circle cx="2004.9" cy="699.4" r="1.15" opacity="0.7"/><circle cx="2023.7" cy="699.4" r="1.15" opacity="0.9"/><circle cx="2045.9" cy="699.4" r="1.15" opacity="0.8"/><circle cx="2065.4" cy="699.4" r="1.15" opacity="0.7"/><circle cx="2081.5" cy="699.4" r="1.15" opacity="0.6"/><circle cx="2104.6" cy="699.4" r="1.15" opacity="0.9"/><circle cx="2120.1" cy="699.4" r="1.15" opacity="0.9"/><circle cx="2129.7" cy="699.4" r="1.15" opacity="0.6"/><circle cx="2147.3" cy="699.4" r="1.15" opacity="0.6"/><circle cx="2162.5" cy="699.4" r="1.15" opacity="0.9"/><circle cx="2174" cy="699.4" r="1.15" opacity="0.6"/><circle cx="2186.9" cy="699.4" r="1.15" opacity="0.8"/><circle cx="2199.9" cy="699.4" r="1.15" opacity="0.5"/></g>
+<path d="M932 704Q1030 650 1128 704Z" fill="#0d2233"/>
+<g transform="rotate(-14 1030 640)">
+<path d="M964 640a66 45 0 1 0 132 0a66 45 0 1 0 -132 0ZM992 635a30 16 0 1 0 60 0a30 16 0 1 0 -60 0Z" fill="url(#ring)" fill-rule="evenodd"/>
+<path d="M1076.7 637.2Q1081.1 643.6 1074.8 649.1M1074.3 649.8Q1074.5 657.2 1065.3 660.2M1064.3 660.7Q1060.2 667.9 1049.8 667.8M1048.4 668.1Q1040.7 673.7 1030.8 670.6M1029.2 670.6Q1019.3 673.7 1011.6 668.1M1010.2 667.8Q999.8 667.9 995.7 660.7M994.7 660.2Q985.5 657.2 985.7 649.8M985.2 649.1Q978.9 643.6 983.3 637.2M983.5 636.4Q981.1 629.3 989 625M989.8 624.4Q991.8 616.9 1001.8 615.5M1003.1 615Q1009.1 608.5 1019.5 610.2M1021 610Q1030 605.5 1039 610M1040.5 610.2Q1050.9 608.5 1056.9 615M1058.2 615.5Q1068.2 616.9 1070.2 624.4M1071 625Q1078.9 629.3 1076.5 636.4" stroke="#2c2c4d" stroke-opacity=".75" stroke-width="2.1" stroke-linecap="round" fill="none"/>
+<path d="M1048 599a66 45 0 0 1 46 30" stroke="#fff3cf" stroke-opacity=".8" stroke-width="2" fill="none" stroke-linecap="round"/>
+</g>
+<ellipse cx="1297" cy="708" rx="74" ry="6.5" fill="#0a1628"/>
+<path d="M1368 708L1700 703" stroke="#0a1628" stroke-width="3.2"/>
+<path d="M1336 432V380" stroke="#e9d3a6" stroke-width="2.6" stroke-linecap="round"/>
+<path d="M1337 392Q1305 404 1293 452" stroke="#e9d3a6" stroke-width="2.4" fill="none"/>
+<path d="M1337 706V432C1296 452 1262 520 1250 706Z" fill="url(#sailg)"/>
+<clipPath id="sailc"><path d="M1337 706V432C1296 452 1262 520 1250 706Z"/></clipPath>
+<g clip-path="url(#sailc)"><path d="M1236 446H1340M1236 459H1340M1236 472H1340M1236 485H1340M1236 498H1340M1236 511H1340M1236 524H1340M1236 537H1340M1236 550H1340M1236 563H1340M1236 576H1340M1236 589H1340M1236 602H1340M1236 615H1340M1236 628H1340M1236 641H1340M1236 654H1340M1236 667H1340M1236 680H1340M1236 693H1340" stroke="#3a3558" stroke-opacity=".34" stroke-width="1"/>
+<path d="M1337 470L1262 580M1337 560L1254 664M1337 650L1290 706" stroke="#fff3cf" stroke-opacity=".55" stroke-width="2"/></g>
+<path d="M1337 432V706" stroke="#fff3cf" stroke-opacity=".75" stroke-width="2.4"/>
+<path d="M1337 462H1368V466.5H1337ZM1338 484L1366 466" fill="#e9d3a6" stroke="#e9d3a6" stroke-width="1.6"/>
+<g transform="translate(0 4)"><path d="M1056 742Q1092 760 1132 738L1124 752Q1092 766 1064 753Z" fill="#0a1628"/>
+<path d="M1090 746V694" stroke="#0a1628" stroke-width="2"/>
+<path d="M1091 742L1087 696Q1118 712 1126 736Z" fill="#14233f"/><path d="M1087 696Q1118 712 1126 736" stroke="#ffd98c" stroke-opacity=".7" stroke-width="1.2" fill="none"/></g>
+<path d="M1296 3300Q1404 1330 1452 1010Q1512 748 1700 756L2200 762V3300Z" fill="#081527"/>
+<g stroke="#081527" fill="none" stroke-linecap="round"><path d="M1516 800Q1518.8 729.6 1530 672" stroke-width="4.5"/><path d="M1530 672Q1505.5 648.6 1480.9 705.2" stroke-width="3.1"/><path d="M1530 672Q1503.1 648.6 1476.1 671.3" stroke-width="3.1"/><path d="M1530 672Q1515.5 648.6 1501.1 647.6" stroke-width="3.1"/><path d="M1530 672Q1528.4 648.6 1526.9 645.1" stroke-width="3.1"/><path d="M1530 672Q1541.2 648.6 1552.5 645.2" stroke-width="3.1"/><path d="M1530 672Q1556.2 648.6 1582.4 668.7" stroke-width="3.1"/><path d="M1530 672Q1555.2 648.6 1580.4 702.8" stroke-width="3.1"/><path d="M1552 792Q1549.6 739.2 1540 696" stroke-width="3.6"/><path d="M1540 696Q1520.4 677.3 1500.8 722.6" stroke-width="2.4"/><path d="M1540 696Q1518.4 677.3 1496.9 695.4" stroke-width="2.4"/><path d="M1540 696Q1528.4 677.3 1516.9 676.5" stroke-width="2.4"/><path d="M1540 696Q1538.7 677.3 1537.5 674.5" stroke-width="2.4"/><path d="M1540 696Q1549 677.3 1558 674.5" stroke-width="2.4"/><path d="M1540 696Q1561 677.3 1581.9 693.4" stroke-width="2.4"/><path d="M1540 696Q1560.2 677.3 1580.3 720.7" stroke-width="2.4"/></g>
+</svg>
+      <svg class="sk sk-cap" data-depth="16" viewBox="0 20 1600 1000" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <g><path d="M902 300H956"/><text class="l" x="966" y="304">BURJ KHALIFA</text></g>
+        <g><path d="M1030 588V530"/><text x="1030" y="518">MUSEUM OF THE FUTURE</text></g>
+        <g><path d="M1337 370V350"/><text x="1337" y="338">BURJ AL ARAB</text></g>
+        <g class="x"><path d="M1170 540V490"/><text x="1170" y="478">DUBAI FRAME</text></g>
+        <g class="x"><path d="M1478 528V508"/><text x="1478" y="496">AIN DUBAI</text></g>
+        <g class="x"><path d="M443 338V318"/><text x="443" y="306">EMIRATES TOWERS</text></g>
+        <g class="x"><path d="M171 436V416"/><text x="171" y="404">CAYAN TOWER</text></g>
+        <g class="uw"><path d="M1696 584V564"/><text x="1696" y="552">ATLANTIS, THE PALM</text></g>
+      </svg>
     </div>
-
-    <!-- Toast Notification Container -->
-    <div id="toast-container" class="toast-container"></div>
-
-    <!-- HEADER / NAVIGATION -->
-    <header class="header">
-        <div class="nav-container">
-            <a href="index.html" class="logo">
-                <img src="logo.png" alt="AGE Logo" class="logo-img">
-                <div class="logo-text-group">
-                    <span class="logo-title">Al Ghassani</span>
-                    <span class="logo-subtitle">Enterprises</span>
-                </div>
-            </a>
-            
-            <nav class="nav-menu" id="nav-menu">
-                <a href="#hero" class="nav-link">Home</a>
-                <a href="#about" class="nav-link">About</a>
-                <a href="#solutions" class="nav-link">Solutions</a>
-                <a href="#industries" class="nav-link">Industries</a>
-                <a href="#founder" class="nav-link">Leadership</a>
-                <a href="#insights" class="nav-link">Insights</a>
-                <a href="#contact" class="nav-link">Contact</a>
-
-                <!-- Mobile Region & Currency Switcher -->
-                <div class="mobile-region-select">
-                    <span class="mobile-region-label">Region & Currency</span>
-                    <div class="mobile-region-buttons">
-                        <button class="mobile-region-btn active" data-region="gcc" onclick="selectRegion('gcc')">🇦🇪 GCC (AED)</button>
-                        <button class="mobile-region-btn" data-region="europe" onclick="selectRegion('europe')">🇪🇺 Europe (EUR)</button>
-                        <button class="mobile-region-btn" data-region="global" onclick="selectRegion('global')">🌐 Global (USD)</button>
-                    </div>
-                </div>
-            </nav>
-
-            <div class="nav-actions">
-                <!-- EMEA Region Selector -->
-                <div class="region-select-wrapper" id="region-select-wrapper">
-                    <button class="region-toggle-btn" id="region-toggle-btn" aria-label="Select Region">
-                        <i data-lucide="globe" class="icon-globe"></i>
-                        <span id="current-region">GCC (AED)</span>
-                        <i data-lucide="chevron-down" class="icon-chevron"></i>
-                    </button>
-                    <div class="region-dropdown" id="region-dropdown">
-                        <button class="region-option active" data-region="gcc" onclick="selectRegion('gcc')">🇦🇪 GCC (AED)</button>
-                        <button class="region-option" data-region="europe" onclick="selectRegion('europe')">🇪🇺 Europe (EUR)</button>
-                        <button class="region-option" data-region="global" onclick="selectRegion('global')">🌐 Global (USD)</button>
-                    </div>
-                </div>
-
-                <button id="theme-toggle" class="theme-toggle" aria-label="Toggle Theme">
-                    <i data-lucide="sun" class="icon-sun"></i>
-                    <i data-lucide="moon" class="icon-moon"></i>
-                </button>
-                <a href="portal.html" class="btn btn-primary btn-nav">Sign In</a>
-                <button class="menu-hamburger" id="menu-hamburger" aria-label="Open Menu">
-                    <span></span>
-                    <span></span>
-                    <span></span>
-                </button>
-            </div>
+  </div>
+  <div class="hero-bottom">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="label up"><i></i>GCC growth advisory · Dubai, UAE</p>
+        <h1><span class="ln"><span>Opening doors.</span></span><span class="ln"><span>Creating opportunity.</span></span><span class="ln"><span>Accelerating <span class="it">growth.</span></span></span></h1>
+        <p class="hero-sub up d2">We help ambitious companies enter, grow and succeed across the GCC through strategic partnerships, executive advisory and market access.</p>
+        <div class="hero-ctas up d3">
+          <a href="#contact" class="btn btn-gold">Request a strategic session <svg viewBox="0 0 14 14" fill="none"><path d="M2 7h10M8 3l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          <a href="profile.html" class="btn btn-ghost">Corporate profile</a>
         </div>
-    </header>
+      </div>
+      <div class="tagline up d3">
+        <span class="label">Dubai · Abu Dhabi · GCC</span>
+        <b>Relationships before transactions.</b>
+        <span class="fund"><i></i>FOUNDER-LED · HEADQUARTERED IN DUBAI</span>
+      </div>
+    </div>
+  </div>
+</header>
 
-    <main>
-        <!-- HERO SECTION -->
-        <section class="hero-section" id="hero">
-            <div class="hero-mesh-glow"></div>
-            <div class="container hero-centered-container">
-                <div class="hero-centered-content">
-                    <div class="badge-premium animate-fade-in">
-                        <i data-lucide="sparkles" class="icon-sparkle"></i>
-                        <span id="hero-badge-region">Elite GCC Growth Advisory</span>
-                    </div>
-                    <h1 class="hero-title">
-                        <span class="hero-line animate-line-1">Opening Doors.</span>
-                        <span class="hero-line animate-line-2">Creating Opportunity.</span>
-                        <span class="hero-line animate-line-3 gradient-text">Accelerating Growth.</span>
-                    </h1>
-                    <p class="hero-subtitle animate-slide-up-delayed" style="font-weight: 500; font-size: 1.25rem; line-height: 1.6; margin: 0 auto 2.5rem; max-width: 750px; color: var(--text-secondary);">
-                        We help ambitious companies enter, grow and succeed across the GCC through strategic partnerships, executive advisory and market access.
-                    </p>
-                    <div class="hero-ctas animate-slide-up-delayed">
-                        <a href="#contact" class="btn btn-primary btn-glow">Request Strategic Session</a>
-                        <a href="profile.html" class="btn btn-secondary">Download Corporate Profile</a>
-                    </div>
-                </div>
+<!-- ======================= SOLUTIONS MARQUEE ======================= -->
+<div class="ticker" aria-label="AGE solutions">
+  <div class="ticker-tag"><i></i><span>AGE<span class="lt">&nbsp;SOLUTIONS</span></span></div>
+  <div class="ticker-view"><div class="ticker-track" id="track"></div></div>
+</div>
 
-                <!-- Horizontal Executive Dashboard Grid -->
-                <div class="hero-metrics-grid animate-fade-in-delayed">
-                    <div class="metric-grid-card glass-card">
-                        <div class="card-glow"></div>
-                        <div class="metric-card-header">
-                            <i data-lucide="network" class="text-cyan"></i>
-                            <span class="pulse-indicator"></span>
-                        </div>
-                        <h3>Regional Network</h3>
-                        <p>High-level GCC connections</p>
-                    </div>
-                    <div class="metric-grid-card glass-card">
-                        <div class="card-glow"></div>
-                        <div class="metric-card-header">
-                            <i data-lucide="folder-git" class="text-magenta"></i>
-                            <span class="pulse-indicator"></span>
-                        </div>
-                        <h3>Growing Portfolio</h3>
-                        <p>Accelerating elite assets</p>
-                    </div>
-                    <div class="metric-grid-card glass-card">
-                        <div class="card-glow"></div>
-                        <div class="metric-card-header">
-                            <i data-lucide="award" class="text-gold"></i>
-                            <span class="pulse-indicator"></span>
-                        </div>
-                        <h3>Executive Advisory</h3>
-                        <p>Founder-led steering</p>
-                    </div>
-                    <div class="metric-grid-card glass-card">
-                        <div class="card-glow"></div>
-                        <div class="metric-card-header">
-                            <i data-lucide="handshake" class="text-cyan"></i>
-                            <span class="pulse-indicator"></span>
-                        </div>
-                        <h3>Strategic Partnerships</h3>
-                        <p>Joint-venture allocations</p>
-                    </div>
-                    <div class="metric-grid-card glass-card">
-                        <div class="card-glow"></div>
-                        <div class="metric-card-header">
-                            <i data-lucide="shield-check" class="text-magenta"></i>
-                            <span class="pulse-indicator"></span>
-                        </div>
-                        <h3>Confidential Engagements</h3>
-                        <p>Insulated corporate channels</p>
-                    </div>
-                    <div class="metric-grid-card glass-card">
-                        <div class="card-glow"></div>
-                        <div class="metric-card-header">
-                            <i data-lucide="briefcase" class="text-gold"></i>
-                            <span class="pulse-indicator"></span>
-                        </div>
-                        <h3>Boutique Execution</h3>
-                        <p>Governance alignment</p>
-                    </div>
-                </div>
-            </div>
-        </section>
+<main>
+<!-- ======================= APPROACH + NUMBERS ======================= -->
+<section class="sec" id="approach">
+  <div class="wrap intro">
+    <div>
+      <p class="label rv"><i></i>Our approach</p>
+      <p class="big rv" data-d="1">Relationships build trust, trust creates opportunity, and opportunity <span class="it">accelerates growth.</span> <span class="m">AGE is a boutique strategic growth firm for companies entering and scaling across the GCC.</span></p>
+    </div>
+    <div class="nums">
+      <div class="num rv"><b><span data-count="8">0</span></b><span>productized advisory solutions, from market entry to AI</span></div>
+      <div class="num rv" data-d="1"><b><span data-count="10">0</span></b><span>sectors advised across the GCC</span></div>
+      <div class="num rv" data-d="2"><b><span data-count="7">0</span></b><span>emirates covered from our Dubai headquarters</span></div>
+      <div class="num rv" data-d="3"><b><span data-count="4">0</span></b><span>steps from first evaluation to accelerated scale</span></div>
+    </div>
+  </div>
+</section>
 
-        <!-- THE MODEL SECTION (ABOUT) -->
-        <section class="about-section reveal-on-scroll" id="about">
-            <div class="container">
-                <div class="section-header text-center">
-                    <span class="section-subtitle">Our Operating Paradigm</span>
-                    <h2 class="section-title">The Strategic Growth & Partner Alignment Model</h2>
-                    <p class="section-desc">
-                        Al Ghassani Enterprises operates as an elite boutique strategic growth firm. We support organizations in navigating GCC government ecosystems, facilitating strategic introductions, and helping access new markets or investment channels where appropriate.
-                    </p>
-                </div>
-
-                <!-- Pathway has been relocated to its own section below Solutions -->
-            </div>
-        </section>
-
-        <!-- GCC NETWORK MAP & ANIMATED RELATIONSHIP ECOSYSTEM -->
-        <section class="gcc-network-section reveal-on-scroll" id="gcc-network" style="border-top: 1px solid rgba(255, 255, 255, 0.03); padding: 8rem 0; position: relative;">
-            <div class="container">
-                <div class="section-header text-center" style="margin-bottom: 4rem;">
-                    <span class="section-subtitle">Sovereign Footprint & Ecosystem</span>
-                    <h2 class="section-title" style="font-size: 2.6rem; margin-bottom: 1.5rem;">The GCC Strategic Ecosystem</h2>
-                    <p class="section-desc" style="max-width: 650px; margin: 0 auto; color: var(--text-secondary); line-height: 1.75;">
-                        Integrating institutional capital, government nodes, and corporate ecosystems across the Gulf's key financial hubs.
-                    </p>
-                </div>
-
-                <!-- Regional Opportunity Explorer -->
-                <div class="opportunity-explorer-wrapper glass-card reveal-on-scroll" style="margin-bottom: 3.5rem; padding: 2.5rem;">
-                    <h4 style="font-family: var(--font-heading); font-size: 1.2rem; font-weight: 700; margin-bottom: 1.5rem; color: var(--text-primary); text-transform: uppercase; letter-spacing: 0.05em; display: flex; align-items: center; gap: 0.5rem;">
-                        <i data-lucide="compass" class="text-gold" style="width: 20px; height: 20px;"></i>
-                        Regional Opportunity Explorer
-                    </h4>
-                    <div class="explorer-layout">
-                        <div class="explorer-tabs" id="explorer-tabs-container">
-                            <button class="explorer-tab active" data-target="enter-uae">Enter UAE</button>
-                            <button class="explorer-tab" data-target="raise-capital">Raise Capital</button>
-                            <button class="explorer-tab" data-target="find-partners">Find Strategic Partners</button>
-                            <button class="explorer-tab" data-target="implement-ai">Implement AI</button>
-                        </div>
-                        <div class="explorer-display glass-card-nested" id="explorer-display-box">
-                            <h5 id="explorer-display-title">Strategic Market Access</h5>
-                            <p id="explorer-display-text">Click an objective to highlight regional nodes and explore how AGE supports your target outcomes.</p>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="gcc-network-grid">
-                    <!-- Left: Interactive GCC Map -->
-                    <div class="map-panel-card glass-card">
-                        <h4 class="panel-title"><i data-lucide="map" class="text-cyan" style="vertical-align: middle; margin-right: 0.5rem; width: 18px; height: 18px;"></i> Geographic Footprint</h4>
-                        <div class="map-container" style="position: relative; margin-top: 1.5rem;">
-                            <svg viewBox="0 0 500 400" class="gcc-svg-map">
-                                <line x1="50" y1="50" x2="450" y2="50" stroke="rgba(255,255,255,0.02)" stroke-width="1" />
-                                <line x1="50" y1="150" x2="450" y2="150" stroke="rgba(255,255,255,0.02)" stroke-width="1" />
-                                <line x1="50" y1="250" x2="450" y2="250" stroke="rgba(255,255,255,0.02)" stroke-width="1" />
-                                <line x1="50" y1="350" x2="450" y2="350" stroke="rgba(255,255,255,0.02)" stroke-width="1" />
-                                <line x1="100" y1="50" x2="100" y2="350" stroke="rgba(255,255,255,0.02)" stroke-width="1" />
-                                <line x1="200" y1="50" x2="200" y2="350" stroke="rgba(255,255,255,0.02)" stroke-width="1" />
-                                <line x1="300" y1="50" x2="300" y2="350" stroke="rgba(255,255,255,0.02)" stroke-width="1" />
-                                <line x1="400" y1="50" x2="400" y2="350" stroke="rgba(255,255,255,0.02)" stroke-width="1" />
-
-                                <path d="M 120 80 L 150 40 L 220 20 L 260 60 L 290 50 L 320 90 L 370 110 L 400 140 L 390 180 L 320 210 L 280 190 L 220 210 L 160 160 Z" 
-                                      fill="none" stroke="rgba(200, 160, 77, 0.15)" stroke-width="1.5" stroke-dasharray="4,4" />
-                                                  <!-- UAE Outline Path (Scaled Up) -->
-                                <path d="M 50 250 L 110 270 L 160 310 L 220 320 L 280 320 L 350 280 L 390 240 L 440 120 L 430 70 L 420 85 L 395 110 L 380 120 L 365 125 L 340 145 L 260 185 L 150 210 L 90 220 Z" 
-                                      class="uae-outline-path" fill="rgba(200, 160, 77, 0.04)" stroke="var(--color-gold)" stroke-width="1.8" stroke-linecap="round" />
-
-                                <!-- Connection lines between the seven emirates -->
-                                <line x1="250" y1="190" x2="335" y2="145" stroke="var(--color-gold)" stroke-width="1.5" />
-                                <line x1="335" y1="145" x2="365" y2="125" stroke="var(--color-gold)" stroke-width="1.2" stroke-dasharray="2,2" />
-                                <line x1="365" y1="125" x2="380" y2="115" stroke="var(--color-gold)" stroke-width="1" stroke-dasharray="2,2" />
-                                <line x1="380" y1="115" x2="395" y2="105" stroke="var(--color-gold)" stroke-width="1" stroke-dasharray="2,2" />
-                                <line x1="395" y1="105" x2="420" y2="80" stroke="var(--color-gold)" stroke-width="1.2" stroke-dasharray="2,2" />
-                                <line x1="420" y1="80" x2="435" y2="135" stroke="var(--color-gold)" stroke-width="1.2" stroke-dasharray="2,2" />
-                                <line x1="435" y1="135" x2="365" y2="125" stroke="var(--color-gold)" stroke-width="1" stroke-dasharray="2,2" />
-                                <line x1="250" y1="190" x2="435" y2="135" stroke="rgba(200, 160, 77, 0.2)" stroke-width="1" stroke-dasharray="2,2" />
-
-                                <!-- Abu Dhabi -->
-                                <g class="map-node" data-node="abudhabi" transform="translate(250,190)" style="cursor: pointer;">
-                                    <circle r="12" fill="rgba(200, 160, 77, 0.15)" class="node-pulse" />
-                                    <circle r="5.5" fill="var(--color-gold)" />
-                                </g>
-                                <!-- Dubai -->
-                                <g class="map-node active" data-node="dubai" transform="translate(335,145)" style="cursor: pointer;">
-                                    <circle r="16" fill="rgba(200, 160, 77, 0.25)" class="node-pulse" />
-                                    <circle r="7" fill="var(--color-gold)" />
-                                </g>
-                                <!-- Sharjah -->
-                                <g class="map-node" data-node="sharjah" transform="translate(365,125)" style="cursor: pointer;">
-                                    <circle r="9" fill="rgba(200, 160, 77, 0.12)" class="node-pulse" />
-                                    <circle r="4" fill="var(--color-gold)" />
-                                </g>
-                                <!-- Ajman -->
-                                <g class="map-node" data-node="ajman" transform="translate(380,115)" style="cursor: pointer;">
-                                    <circle r="8" fill="rgba(200, 160, 77, 0.12)" class="node-pulse" />
-                                    <circle r="3.5" fill="var(--color-gold)" />
-                                </g>
-                                <!-- Umm Al Quwain -->
-                                <g class="map-node" data-node="uaq" transform="translate(395,105)" style="cursor: pointer;">
-                                    <circle r="8" fill="rgba(200, 160, 77, 0.12)" class="node-pulse" />
-                                    <circle r="3.5" fill="var(--color-gold)" />
-                                </g>
-                                <!-- Ras Al Khaimah -->
-                                <g class="map-node" data-node="rak" transform="translate(420,80)" style="cursor: pointer;">
-                                    <circle r="9" fill="rgba(200, 160, 77, 0.12)" class="node-pulse" />
-                                    <circle r="4" fill="var(--color-gold)" />
-                                </g>
-                                <!-- Fujairah -->
-                                <g class="map-node" data-node="fujairah" transform="translate(435,135)" style="cursor: pointer;">
-                                    <circle r="9" fill="rgba(200, 160, 77, 0.12)" class="node-pulse" />
-                                    <circle r="4" fill="var(--color-gold)" />
-                                </g>
-                            </svg>
-                            
-                            <div id="map-node-details" class="map-details-overlay glass-card-nested" style="position: absolute; bottom: 15px; left: 15px; right: 15px; padding: 1.2rem; background: rgba(14, 21, 37, 0.95); border: 1px solid rgba(255, 255, 255, 0.05); border-radius: var(--radius-sm); pointer-events: none; transition: opacity var(--transition-normal); z-index: 10;">
-                                <h4 id="map-details-title" style="font-family: var(--font-heading); margin-bottom: 0.4rem; color: var(--text-primary); font-size: 1.1rem; font-weight: 700;">Dubai, UAE (Corporate Hub)</h4>
-                                <p id="map-details-text" style="font-size: 0.82rem; line-height: 1.5; color: var(--text-secondary); margin-bottom: 0.6rem;">Operational headquarters for GCC introductions. Direct sandbox licensing, market entry frameworks, and strategic advisory connections.</p>
-                                <span class="badge-tier elevated" id="map-details-badge" style="font-size: 0.7rem; padding: 0.2rem 0.5rem; letter-spacing: 0.08em; display: inline-block;">Primary HQ</span>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Right: Animated Relationship Network -->
-                    <div class="network-panel-card glass-card" style="display: flex; flex-direction: column;">
-                        <h4 class="panel-title"><i data-lucide="share-2" class="text-cyan" style="vertical-align: middle; margin-right: 0.5rem; width: 18px; height: 18px;"></i> Animated Ecosystem</h4>
-                        <div style="position: relative; flex: 1; min-height: 350px; margin-top: 1.5rem;">
-                            <canvas id="network-canvas" style="width: 100%; height: 100%; display: block; border-radius: var(--radius-sm); border: 1px solid rgba(255, 255, 255, 0.03); background: rgba(0, 0, 0, 0.15);"></canvas>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- SOLUTIONS SECTION -->
-        <section class="solutions-section reveal-on-scroll" id="solutions">
-            <div class="container">
-                <div class="section-header text-center">
-                    <span class="section-subtitle">Flagship Products</span>
-                    <h2 class="section-title">Our Solutions</h2>
-                    <p class="section-desc">
-                        We design productized advisory services tailored to accelerate corporate growth, secure market access, and drive operational value across the GCC.
-                    </p>
-                </div>
-
-                <div class="solutions-container">
-                    <!-- Solution 1 -->
-                    <div class="feature-card glass-card">
-                        <div class="feature-icon-wrapper cyan-glow">
-                            <i data-lucide="rocket" class="feature-icon"></i>
-                        </div>
-                        <h3>AGE Launch™</h3>
-                        <span class="rec-label" style="color: var(--color-cyan); margin-bottom: 0.8rem; display: block; font-weight: 600;">Market Entry</span>
-                        <p>Streamlined market entry strategies for international firms expanding into the GCC. We support organizations in navigating ADGM/DIFC compliance, licensing, and corporate setups.</p>
-                    </div>
-
-                    <!-- Solution 2 -->
-                    <div class="feature-card glass-card">
-                        <div class="feature-icon-wrapper gold-glow">
-                            <i data-lucide="link-2" class="feature-icon"></i>
-                        </div>
-                        <h3>AGE Connect™</h3>
-                        <span class="rec-label" style="color: var(--color-gold); margin-bottom: 0.8rem; display: block; font-weight: 600;">Strategic Introductions</span>
-                        <p>Facilitating elite, trust-based introductions to regional corporate boards, family offices, and key GCC stakeholders to unlock mutual commercial value.</p>
-                    </div>
-
-                    <!-- Solution 3 -->
-                    <div class="feature-card glass-card">
-                        <div class="feature-icon-wrapper magenta-glow">
-                            <i data-lucide="trending-up" class="feature-icon"></i>
-                        </div>
-                        <h3>AGE Scale™</h3>
-                        <span class="rec-label" style="color: var(--color-magenta); margin-bottom: 0.8rem; display: block; font-weight: 600;">Business Growth</span>
-                        <p>Hands-on business acceleration programs to build robust B2B pipelines, identify regional partners, and grow client acquisition metrics.</p>
-                    </div>
-
-                    <!-- Solution 4 -->
-                    <div class="feature-card glass-card">
-                        <div class="feature-icon-wrapper cyan-glow">
-                            <i data-lucide="cpu" class="feature-icon"></i>
-                        </div>
-                        <h3>AGE AI™</h3>
-                        <span class="rec-label" style="color: var(--color-cyan); margin-bottom: 0.8rem; display: block; font-weight: 600;">AI Transformation</span>
-                        <p>Strategic technology consulting to integrate advanced AI models, automate back-office inefficiencies, and modernize digital corporate workflows.</p>
-                    </div>
-
-                    <!-- Solution 5 -->
-                    <div class="feature-card glass-card">
-                        <div class="feature-icon-wrapper gold-glow">
-                            <i data-lucide="briefcase" class="feature-icon"></i>
-                        </div>
-                        <h3>AGE Capital™</h3>
-                        <span class="rec-label" style="color: var(--color-gold); margin-bottom: 0.8rem; display: block; font-weight: 600;">Investment Readiness</span>
-                        <p>Auditing corporate files, structuring joint-venture allocations, and preparing organizations for capital raises and regional investment opportunities.</p>
-                    </div>
-
-                    <!-- Solution 6 -->
-                    <div class="feature-card glass-card">
-                        <div class="feature-icon-wrapper magenta-glow">
-                            <i data-lucide="globe-2" class="feature-icon"></i>
-                        </div>
-                        <h3>AGE Trade™</h3>
-                        <span class="rec-label" style="color: var(--color-magenta); margin-bottom: 0.8rem; display: block; font-weight: 600;">Export & Import (Global Trade)</span>
-                        <p>Facilitating international trade routes, customs vectors, and global import/export supply chain operations across key GCC maritime and air trade hubs.</p>
-                    </div>
-
-                    <!-- Solution 7 -->
-                    <div class="feature-card glass-card">
-                        <div class="feature-icon-wrapper cyan-glow">
-                            <i data-lucide="award" class="feature-icon"></i>
-                        </div>
-                        <h3>AGE Sports™</h3>
-                        <span class="rec-label" style="color: var(--color-cyan); margin-bottom: 0.8rem; display: block; font-weight: 600;">Soccer Academy & Placements</span>
-                        <p>Orchestrating institutional youth academy setups, high-level sports development platforms, and professional player placement networks across Middle East sports clubs.</p>
-                    </div>
-
-                    <!-- Solution 8 -->
-                    <div class="feature-card glass-card">
-                        <div class="feature-icon-wrapper gold-glow">
-                            <i data-lucide="coffee" class="feature-icon"></i>
-                        </div>
-                        <h3>AGE Hospitality™</h3>
-                        <span class="rec-label" style="color: var(--color-gold); margin-bottom: 0.8rem; display: block; font-weight: 600;">Food & Beverage Logistics</span>
-                        <p>Navigating municipal regulatory clearance, supply logistics, franchise matching, and local distributor alignment for premium global F&B brands entering the GCC.</p>
-                    </div>
-                </div>
-        </section>
-
-        <!-- PATHWAY SECTION -->
-        <section class="pathway-section reveal-on-scroll" id="pathway" style="border-top: 1px solid rgba(255, 255, 255, 0.03); padding: 8rem 0; position: relative;">
-            <div class="container">
-                <div class="section-header text-center" style="margin-bottom: 4rem;">
-                    <span class="section-subtitle">Integration Sequence</span>
-                    <h2 class="section-title">Your Growth Journey: The Strategic Pathway</h2>
-                    <p class="section-desc">
-                        A structured, high-touch alignment pipeline designed to onboard, integrate, and scale global enterprises within the GCC regulatory sphere.
-                    </p>
-                </div>
-                
-                <div class="pathway-grid">
-                    <div class="pathway-step glass-card">
-                        <div class="step-num">01</div>
-                        <h5>Strategic Evaluation</h5>
-                        <p>We assess your growth directives, evaluate market readiness, and identify critical blockers.</p>
-                    </div>
-                    <div class="pathway-arrow"><i data-lucide="arrow-right"></i></div>
-                    <div class="pathway-step glass-card">
-                        <div class="step-num">02</div>
-                        <h5>Advisory Design</h5>
-                        <p>We structure custom advisory terms, G&A allocations, success fees, or JV frameworks.</p>
-                    </div>
-                    <div class="pathway-arrow"><i data-lucide="arrow-right"></i></div>
-                    <div class="pathway-step glass-card">
-                        <div class="step-num">03</div>
-                        <h5>Playmaker Assist</h5>
-                        <p>We facilitate strategic introductions to GCC investors, corporate boards, and regional distributors where appropriate.</p>
-                    </div>
-                    <div class="pathway-arrow"><i data-lucide="arrow-right"></i></div>
-                    <div class="pathway-step glass-card">
-                        <div class="step-num">04</div>
-                        <h5>Accelerated Scale</h5>
-                        <p>We execute expansion programs, secure major accounts, and lock in growth outcomes.</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- FOUNDER'S CORNER SECTION -->
-        <section class="founder-section reveal-on-scroll" id="founder">
-            <div class="container" style="max-width: 850px; margin: 0 auto; text-align: center;">
-                <div class="badge-premium animate-fade-in" style="display: inline-flex; margin-bottom: 1.5rem;">
-                    <i data-lucide="shield" class="icon-sparkle"></i>
-                    <span>Chairman's Statement</span>
-                </div>
-                <h2 class="section-title" style="margin-bottom: 2rem;">Message from <br><span class="gradient-text">Our Founder & Chairman</span></h2>
-                
-                <p class="section-desc-light" style="font-size: 1.15rem; line-height: 1.8; margin-bottom: 2.5rem; color: var(--text-secondary); text-align: center; max-width: 800px; margin-left: auto; margin-right: auto;">
-                    Yahya Al Ghassani provides strategic backing, regulatory orchestration, and high-valency relationships to global firms establishing their footprints in the GCC. By aligning corporate growth directly with regional economic visions, AGE bridges access into high-barrier corporate nodes.
-                </p>
-                
-                <!-- Dynamic Quote Box (Centered) -->
-                <div class="founder-quote-box glass-card-nested animate-glow" style="margin-bottom: 0; padding: 3.5rem 2.5rem; text-align: center; border-radius: var(--radius-md); border: 1px solid rgba(255,255,255,0.04); background: rgba(255,255,255,0.015);">
-                    <i data-lucide="quote" class="quote-icon text-cyan" style="margin: 0 auto 1.5rem; display: block; width: 32px; height: 32px;"></i>
-                    <p class="founder-quote-text" id="founder-quote" style="font-style: italic; font-size: 1.3rem; line-height: 1.8; color: var(--text-primary); margin-bottom: 1.8rem; font-family: var(--font-heading);">
-                        "In a landscape of rapid transformation, execution is the only true currency. We do not offer generic slides; we build warm, direct paths to key decision-makers and regional sponsors, aligning your growth directly with the GCC's long-term economic visions."
-                    </p>
-                    <span class="founder-signature" style="display: block; color: var(--color-gold); font-weight: 600; font-size: 1rem; letter-spacing: 0.05em; text-transform: uppercase;">— Yahya Al Ghassani, Founder & Chairman</span>
-                    
-                    <div style="display: flex; justify-content: center; gap: 1rem; color: var(--text-muted); margin-top: 1.5rem;">
-                        <a href="https://www.linkedin.com/company/135205377/" target="_blank" style="color: inherit;"><i data-lucide="linkedin" style="width: 18px; height: 18px; stroke-width: 1.5px;"></i></a>
-                        <a href="mailto:info@alghassani.com" style="color: inherit;"><i data-lucide="mail" style="width: 18px; height: 18px; stroke-width: 1.5px;"></i></a>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- SELECTED INDUSTRIES SECTION -->
-        <section class="industries-section reveal-on-scroll" id="industries">
-            <div class="container">
-                <div class="section-header text-center">
-                    <span class="section-subtitle">Sectors of Excellence</span>
-                    <h2 class="section-title">Selected Industries</h2>
-                    <p class="section-desc">
-                        We advise and accelerate growth for enterprises operating in critical high-growth sectors across the GCC.
-                    </p>
-                </div>
-
-                <div class="industries-grid">
-                    <div class="industry-card glass-card">
-                        <i data-lucide="cpu" class="text-cyan"></i>
-                        <span>Technology</span>
-                    </div>
-                    <div class="industry-card glass-card">
-                        <i data-lucide="landmark" class="text-gold"></i>
-                        <span>Government</span>
-                    </div>
-                    <div class="industry-card glass-card">
-                        <i data-lucide="activity" class="text-magenta"></i>
-                        <span>Healthcare</span>
-                    </div>
-                    <div class="industry-card glass-card">
-                        <i data-lucide="trophy" class="text-cyan"></i>
-                        <span>Sports</span>
-                    </div>
-                    <div class="industry-card glass-card">
-                        <i data-lucide="building" class="text-gold"></i>
-                        <span>Hospitality</span>
-                    </div>
-                    <div class="industry-card glass-card">
-                        <i data-lucide="zap" class="text-magenta"></i>
-                        <span>Energy</span>
-                    </div>
-                    <div class="industry-card glass-card">
-                        <i data-lucide="graduation-cap" class="text-cyan"></i>
-                        <span>Education</span>
-                    </div>
-                    <div class="industry-card glass-card">
-                        <i data-lucide="home" class="text-gold"></i>
-                        <span>Real Estate</span>
-                    </div>
-                    <div class="industry-card glass-card">
-                        <i data-lucide="users" class="text-magenta"></i>
-                        <span>Family Businesses</span>
-                    </div>
-                    <div class="industry-card glass-card">
-                        <i data-lucide="briefcase" class="text-cyan"></i>
-                        <span>Financial Services</span>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-
-
-        <!-- CLIENT PORTAL DETAILS DIALOG / MODAL -->
-        <div id="partner-modal" class="modal">
-            <div class="modal-content glass-card">
-                <button class="modal-close" onclick="closePartnerModal()"><i data-lucide="x"></i></button>
-                <div class="modal-header">
-                    <span class="modal-tag tag-magenta" id="modal-sector">Technology</span>
-                    <h3 id="modal-partner-name">Client Name</h3>
-                </div>
-                <div class="modal-body">
-                    <p class="modal-desc" id="modal-desc">Detailed corporate profile...</p>
-                    
-                    <h4 class="modal-section-title">Strategic Growth Matrix</h4>
-                    <div class="synergy-flow-visualization">
-                        <div class="flow-node parent-node">
-                            <span class="node-label">Al Ghassani HQ</span>
-                        </div>
-                        <div class="flow-connector animate-flow">
-                            <div class="flow-dot"></div>
-                        </div>
-                        <div class="flow-node child-node" id="modal-node-name">
-                            <span class="node-label">Client Corp</span>
-                        </div>
-                    </div>
-
-                    <div class="modal-stats-grid">
-                        <div class="modal-stat">
-                            <span class="m-stat-lbl">Advisory G&A Offset</span>
-                            <span class="m-stat-val text-cyan" id="modal-savings">G&A -34%</span>
-                        </div>
-                        <div class="modal-stat">
-                            <span class="m-stat-lbl">Matchmade Deal Pipeline</span>
-                            <span class="m-stat-val text-magenta" id="modal-referrals">+$450K</span>
-                        </div>
-                        <div class="modal-stat">
-                            <span class="m-stat-lbl">Strategic Network Value</span>
-                            <span class="m-stat-val text-gold" id="modal-ip">Enabled</span>
-                        </div>
-                    </div>
-
-                    <div class="modal-synergy-list">
-                        <h5>Active Advisory Alignments</h5>
-                        <ul id="modal-alignments-list">
-                            <li><i data-lucide="link" class="text-cyan"></i> Shared corporate legal templates</li>
-                            <li><i data-lucide="link" class="text-cyan"></i> Direct matchmaking assist</li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
+<!-- ======================= OBJECTIVE TABS ======================= -->
+<section class="sec thesis" id="objectives">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <p class="label rv"><i></i>Your objective</p>
+        <h2 class="rv" data-d="1">What brings you <span class="it">to the Gulf?</span></h2>
+      </div>
+      <p class="rv" data-d="2">Choose an objective to see how AGE supports it, where in the UAE the work happens and which solution leads the engagement.</p>
+    </div>
+    <div class="tabs-wrap rv" data-d="1">
+      <div class="tablist" role="tablist" aria-label="Client objectives">
+        <button class="tab" role="tab" id="t0" aria-controls="p0" aria-selected="true" tabindex="0"><span class="no">01</span><span class="t">Enter the UAE</span><span class="ar"><svg viewBox="0 0 12 12" fill="none"><path d="M2 6h8M7 3l3 3-3 3" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button>
+        <button class="tab" role="tab" id="t1" aria-controls="p1" aria-selected="false" tabindex="-1"><span class="no">02</span><span class="t">Raise capital</span><span class="ar"><svg viewBox="0 0 12 12" fill="none"><path d="M2 6h8M7 3l3 3-3 3" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button>
+        <button class="tab" role="tab" id="t2" aria-controls="p2" aria-selected="false" tabindex="-1"><span class="no">03</span><span class="t">Find strategic partners</span><span class="ar"><svg viewBox="0 0 12 12" fill="none"><path d="M2 6h8M7 3l3 3-3 3" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button>
+        <button class="tab" role="tab" id="t3" aria-controls="p3" aria-selected="false" tabindex="-1"><span class="no">04</span><span class="t">Implement AI</span><span class="ar"><svg viewBox="0 0 12 12" fill="none"><path d="M2 6h8M7 3l3 3-3 3" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button>
+      </div>
+      <div>
+        <div class="panel show" role="tabpanel" id="p0" aria-labelledby="t0">
+          <svg class="chart" viewBox="0 0 600 150" aria-hidden="true"><path d="M0 112h600" stroke="rgba(243,237,224,.1)"/><path class="draw" d="M42 112Q85 30 128 112Q171 30 214 112Q257 30 300 112Q343 30 386 112Q429 30 472 112Q515 30 558 112" fill="none" stroke="#C9A227" stroke-width="1.6" stroke-linecap="round"/><g fill="#081729" stroke="#C9A227" stroke-width="1.4"><circle cx="42" cy="112" r="5"/><circle cx="128" cy="112" r="5"/><circle cx="214" cy="112" r="5"/><circle cx="300" cy="112" r="5"/><circle cx="386" cy="112" r="5"/><circle cx="472" cy="112" r="5"/></g><circle cx="558" cy="112" r="7" fill="#C9A227"/></svg>
+          <h3>Market entry across all seven emirates.</h3>
+          <p>Al Ghassani Enterprises guides you through entity structuring, securing corporate partnerships and obtaining regulatory setups across all seven emirates. We streamline licensing pathways with local authorities to launch your footprint.</p>
+          <ul><li>Entity structuring and licensing pathways with local authorities</li><li>ADGM and DIFC compliance and corporate setup</li><li>Corporate partnerships that give you a footprint from day one</li></ul>
+          <div class="meta"><span class="chip"><b>Solution</b>AGE Launch™</span><span class="chip"><b>Where</b>All seven emirates</span></div>
         </div>
-
-        <!-- CASE STUDIES & INSIGHTS SECTION -->
-        <section class="insights-section reveal-on-scroll" id="insights" style="border-top: 1px solid rgba(255, 255, 255, 0.03); padding: 8rem 0; position: relative;">
-            <div class="container">
-                <div class="section-header text-center" style="margin-bottom: 4rem; display: flex; flex-direction: column; align-items: center; gap: 1rem;">
-                    <span class="section-subtitle">Measurable Outcomes</span>
-                    <h2 class="section-title">Case Studies & Insights</h2>
-                    <p class="section-desc" style="max-width: 600px; margin: 0 auto; color: var(--text-secondary);">
-                        Proven strategic growth, market entry, and capital readiness advisory outcomes across key GCC jurisdictions.
-                    </p>
-                </div>
-                
-                <div class="portfolio-grid" id="insights-grid">
-                    <!-- Case Study 1 -->
-                    <div class="portfolio-card glass-card" style="position: relative; overflow: hidden; border-radius: var(--radius-md);">
-                        <div class="card-accent accent-cyan"></div>
-                        <div class="portfolio-header">
-                            <span class="badge-tier equity">Case Study</span>
-                            <span class="status-text">PARTNERSHIP</span>
-                        </div>
-                        <h3 style="font-family: var(--font-heading); font-size: 1.6rem; font-weight: 700; margin-bottom: 1.2rem; color: var(--text-primary);">Red Bull Winger Endorsement</h3>
-                        <p style="font-size: 0.85rem; color: var(--text-secondary); line-height: 1.6; margin-bottom: 1rem;">
-                            <strong>Problem:</strong> UAE national football players required structured commercial representation to scale international media campaigns and access elite European high-performance training centers.
-                        </p>
-                        <p style="font-size: 0.85rem; color: var(--text-secondary); line-height: 1.6; margin-bottom: 1rem;">
-                            <strong>Solution:</strong> Deployed AGE Sports™ to coordinate commercial terms, structure media rights, and manage training camp logistics in Salzburg, Austria.
-                        </p>
-                        <p style="font-size: 0.85rem; color: var(--color-gold); line-height: 1.6; font-weight: 600;">
-                            <strong>Outcome:</strong> Completed high-valency brand campaigns, expanding athlete media exposure by 120% and securing premium sports-science alignments.
-                        </p>
-                    </div>
-
-                    <!-- Case Study 2 -->
-                    <div class="portfolio-card glass-card" style="position: relative; overflow: hidden; border-radius: var(--radius-md);">
-                        <div class="card-accent accent-gold"></div>
-                        <div class="portfolio-header">
-                            <span class="badge-tier elevated">Case Study</span>
-                            <span class="status-text">GTM & ACCESS</span>
-                        </div>
-                        <h3 style="font-family: var(--font-heading); font-size: 1.6rem; font-weight: 700; margin-bottom: 1.2rem; color: var(--text-primary);">Dubai GameExpo Sports Tech</h3>
-                        <p style="font-size: 0.85rem; color: var(--text-secondary); line-height: 1.6; margin-bottom: 1rem;">
-                            <strong>Problem:</strong> Global sports-tech developers sought direct entry channels to align brand activations with elite regional athletic figures and youth gaming ecosystems.
-                        </p>
-                        <p style="font-size: 0.85rem; color: var(--text-secondary); line-height: 1.6; margin-bottom: 1rem;">
-                            <strong>Solution:</strong> Activated AGE Connect™ to secure high-profile athlete representation, community gaming tournaments, and public school sports tours.
-                        </p>
-                        <p style="font-size: 0.85rem; color: var(--color-gold); line-height: 1.6; font-weight: 600;">
-                            <strong>Outcome:</strong> Successfully launched the interactive esports pipeline at GameExpo Dubai, increasing youth community engagement by 85%.
-                        </p>
-                    </div>
-
-                    <!-- Case Study 3 -->
-                    <div class="portfolio-card glass-card" style="position: relative; overflow: hidden; border-radius: var(--radius-md);">
-                        <div class="card-accent accent-cyan"></div>
-                        <div class="portfolio-header">
-                            <span class="badge-tier equity">Case Study</span>
-                            <span class="status-text">PHILANTHROPY</span>
-                        </div>
-                        <h3 style="font-family: var(--font-heading); font-size: 1.6rem; font-weight: 700; margin-bottom: 1.2rem; color: var(--text-primary);">AGE Charity Initiative</h3>
-                        <p style="font-size: 0.85rem; color: var(--text-secondary); line-height: 1.6; margin-bottom: 1rem;">
-                            <strong>Problem:</strong> Families of children with special needs (determination) and severe medical conditions like pediatric cancer and diabetes faced critical wellness gaps and high treatment costs.
-                        </p>
-                        <p style="font-size: 0.85rem; color: var(--text-secondary); line-height: 1.6; margin-bottom: 1rem;">
-                            <strong>Solution:</strong> Established AGE Charity to route corporate funding and athletic mentorship networks directly to specialized oncology units and inclusive wellness clinics.
-                        </p>
-                        <p style="font-size: 0.85rem; color: var(--color-gold); line-height: 1.6; font-weight: 600;">
-                            <strong>Outcome:</strong> Funded medical care cycles for over 2,500 children and sponsored specialized sports gear and inclusive camps for youth of determination.
-                        </p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-
-
-
-        <!-- CLIENT PORTAL PREVIEW SECTION -->
-        <section class="portal-preview-section reveal-on-scroll" id="portal-preview" style="border-top: 1px solid rgba(255, 255, 255, 0.03); padding: 8rem 0; position: relative;">
-            <div class="container grid-two-cols" style="align-items: center; gap: 4rem;">
-                <div class="portal-preview-content">
-                    <div class="badge-premium animate-fade-in" style="display: inline-flex; margin-bottom: 1.5rem;">
-                        <i data-lucide="lock" class="icon-sparkle"></i>
-                        <span>Secure Executive Workspace</span>
-                    </div>
-                    <h2 class="section-title">The Client Portal</h2>
-                    <p class="section-desc-light" style="font-size: 1.05rem; line-height: 1.75; margin-bottom: 2rem; color: var(--text-secondary);">
-                        Monitor G&A allocations, active introductions, sports placement pathways, and sovereign advisory milestones through a secure, encrypted dashboard. AGE acts as a dynamic digital platform, giving you real-time visibility into your GCC expansion pipeline.
-                    </p>
-                    
-                    <ul style="list-style: none; padding: 0; margin: 0 0 2.5rem; display: flex; flex-direction: column; gap: 1.2rem;">
-                        <li style="display: flex; align-items: center; gap: 0.8rem; font-size: 0.95rem; color: var(--text-primary);">
-                            <i data-lucide="shield-check" class="text-cyan" style="width: 20px; height: 20px; stroke-width: 1.5px;"></i> End-to-End Encrypted Data Vault
-                        </li>
-                        <li style="display: flex; align-items: center; gap: 0.8rem; font-size: 0.95rem; color: var(--text-primary);">
-                            <i data-lucide="activity" class="text-cyan" style="width: 20px; height: 20px; stroke-width: 1.5px;"></i> Live Regulatory & Introduction Tracker
-                        </li>
-                        <li style="display: flex; align-items: center; gap: 0.8rem; font-size: 0.95rem; color: var(--text-primary);">
-                            <i data-lucide="bar-chart-3" class="text-cyan" style="width: 20px; height: 20px; stroke-width: 1.5px;"></i> Dynamic Capital Velocity Metrics
-                        </li>
-                    </ul>
-                    
-                    <a href="portal.html" class="btn btn-primary btn-glow" style="display: inline-flex; align-items: center; gap: 0.8rem;">
-                        <span>Establish Workspace Connection</span>
-                        <i data-lucide="arrow-right" style="width: 18px; height: 18px; stroke-width: 1.5px;"></i>
-                    </a>
-                </div>
-                
-                <!-- Mock Dashboard Preview Card -->
-                <div class="portal-mock-card glass-card" style="padding: 2.2rem; position: relative; overflow: hidden; border: 1px solid rgba(255, 255, 255, 0.05); display: flex; flex-direction: column; gap: 1.5rem; background: rgba(14, 21, 37, 0.6); backdrop-filter: blur(20px); border-radius: var(--radius-md);">
-                    <div class="card-glow"></div>
-                    <div class="mock-card-header" style="display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid rgba(255, 255, 255, 0.03); padding-bottom: 1.2rem;">
-                        <div style="display: flex; align-items: center; gap: 0.8rem;">
-                            <img src="logo.png" alt="AGE" style="height: 28px; width: 28px; object-fit: contain;">
-                            <span style="font-family: var(--font-heading); font-weight: 700; color: var(--text-primary); font-size: 0.95rem; letter-spacing: 0.05em;">WORKSPACE CONTROL</span>
-                        </div>
-                        <span class="badge-tier elevated" style="font-size: 0.65rem; background: rgba(16, 185, 129, 0.08); border-color: rgba(16, 185, 129, 0.25); color: var(--color-green); display: flex; align-items: center; gap: 0.4rem; padding: 0.2rem 0.6rem; border-radius: 20px;">
-                            <span style="display:inline-block; width: 6px; height: 6px; border-radius: 50%; background: var(--color-green);"></span> SECURED CONNECTION
-                        </span>
-                    </div>
-                    
-                    <!-- Mini Charts / Pipeline Stats -->
-                    <div class="mock-metrics-row" style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 1rem;">
-                        <div class="glass-card-nested" style="padding: 1.2rem; border-radius: var(--radius-sm);">
-                            <span style="font-size: 0.75rem; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.05em; display: block; margin-bottom: 0.3rem;">Deal Velocity</span>
-                            <span style="font-size: 1.3rem; font-weight: 700; color: var(--text-primary); font-family: var(--font-heading);">+24.8% <span style="font-size: 0.8rem; color: var(--color-green); font-weight: 500;">↑</span></span>
-                        </div>
-                        <div class="glass-card-nested" style="padding: 1.2rem; border-radius: var(--radius-sm);">
-                            <span style="font-size: 0.75rem; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.05em; display: block; margin-bottom: 0.3rem;">Active Operations</span>
-                            <span style="font-size: 1.1rem; font-weight: 700; color: var(--text-primary); font-family: var(--font-heading); display: block;">3 Core Sectors</span>
-                            <span style="font-size: 0.72rem; color: var(--text-muted); display: block; margin-top: 0.15rem;">Dubai • Abu Dhabi • Global Trade</span>
-                        </div>
-                    </div>
-                    
-                    <!-- Glowing Mini Line Chart -->
-                    <div class="mock-chart-container glass-card-nested" style="padding: 1.5rem 1rem 0.5rem; position: relative; border-radius: var(--radius-sm);">
-                        <span style="font-size: 0.75rem; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.05em; position: absolute; top: 12px; left: 15px;">Capital Velocity Index</span>
-                        <svg viewBox="0 0 350 120" style="width: 100%; height: 100px; display: block; overflow: visible;">
-                            <defs>
-                                <linearGradient id="chartGlow" x1="0" y1="0" x2="0" y2="1">
-                                    <stop offset="0%" stop-color="var(--color-gold)" stop-opacity="0.25" />
-                                    <stop offset="100%" stop-color="var(--color-gold)" stop-opacity="0" />
-                                </linearGradient>
-                            </defs>
-                            <path id="portal-chart-path" d="M 0 100 Q 60 70 120 85 T 240 40 T 350 10" 
-                                  fill="none" stroke="var(--color-gold)" stroke-width="2.5" stroke-linecap="round" />
-                            <path d="M 0 100 Q 60 70 120 85 T 240 40 T 350 10 L 350 120 L 0 120 Z" 
-                                  fill="url(#chartGlow)" />
-                            
-                            <!-- Pulsing final marker node -->
-                            <circle cx="350" cy="10" r="5" fill="var(--color-gold)" />
-                            <circle cx="350" cy="10" r="10" fill="var(--color-gold)" opacity="0.3" class="node-pulse" />
-                        </svg>
-                    </div>
-                    
-                    <!-- Active Pipeline Feeds -->
-                    <div class="mock-feed" style="display: flex; flex-direction: column; gap: 0.8rem;">
-                        <div style="display: flex; justify-content: space-between; font-size: 0.75rem; color: var(--text-muted); border-bottom: 1px solid rgba(255,255,255,0.02); padding-bottom: 0.4rem;">
-                            <span>ACTIVE ADVISORY PHASES</span>
-                            <span>STATUS</span>
-                        </div>
-                        <div style="display: flex; justify-content: space-between; align-items: center; font-size: 0.8rem;">
-                            <div style="display: flex; align-items: center; gap: 0.5rem; color: var(--text-primary);">
-                                <span style="width: 6px; height: 6px; border-radius: 50%; background: var(--color-gold);"></span>
-                                <span>Export & Import — Global Trade Node</span>
-                            </div>
-                            <span style="font-size: 0.75rem; color: var(--color-gold); font-weight: 600;">IN PROGRESS</span>
-                        </div>
-                        <div style="display: flex; justify-content: space-between; align-items: center; font-size: 0.8rem;">
-                            <div style="display: flex; align-items: center; gap: 0.5rem; color: var(--text-primary);">
-                                <span style="width: 6px; height: 6px; border-radius: 50%; background: var(--color-green);"></span>
-                                <span>Sovereign Introductions — UAE Hub</span>
-                            </div>
-                            <span style="font-size: 0.75rem; color: var(--color-green); font-weight: 600;">ACTIVE</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-
-        <!-- PARTNERSHIP INQUIRY SECTION (CONTACT FORM) -->
-        <section class="contact-section reveal-on-scroll" id="contact">
-            <div class="container grid-two-cols">
-                <div class="contact-info">
-                    <span class="section-subtitle">Secure Expansion Node</span>
-                    <h2 class="section-title">Inquire for Strategic Advisory</h2>
-                    <p class="section-desc">
-                        We accept a highly curated roster of corporate partners and expansion clients annually. If your organization seeks strategic GCC growth, complete the evaluation request below.
-                    </p>
-
-                    <div class="contact-methods" style="margin-top: 2.5rem; display: flex; flex-direction: column; gap: 1.5rem;">
-                        <div class="contact-method-item" style="display: flex; align-items: flex-start; gap: 1rem;">
-                            <div class="method-icon-box" style="width: 44px; height: 44px; border-radius: var(--radius-sm); background: rgba(223, 186, 115, 0.08); border: 1px solid rgba(223, 186, 115, 0.2); display: flex; align-items: center; justify-content: center; flex-shrink: 0;">
-                                <i data-lucide="shield-check" class="text-gold" style="width: 20px; height: 20px;"></i>
-                            </div>
-                            <div>
-                                <h5 style="color: var(--text-primary); font-size: 1rem; margin-bottom: 0.2rem; font-family: var(--font-heading);">Executive Governance</h5>
-                                <p style="color: var(--text-secondary); font-size: 0.85rem; margin: 0;">All inquiries routed through Chairman's Office.</p>
-                            </div>
-                        </div>
-                        <div class="contact-method-item" style="display: flex; align-items: flex-start; gap: 1rem;">
-                            <div class="method-icon-box" style="width: 44px; height: 44px; border-radius: var(--radius-sm); background: rgba(0, 173, 181, 0.08); border: 1px solid rgba(0, 173, 181, 0.2); display: flex; align-items: center; justify-content: center; flex-shrink: 0;">
-                                <i data-lucide="mail" class="text-cyan" style="width: 20px; height: 20px;"></i>
-                            </div>
-                            <div>
-                                <h5 style="color: var(--text-primary); font-size: 1rem; margin-bottom: 0.2rem; font-family: var(--font-heading);">Confidential Channel</h5>
-                                <a href="mailto:info@alghassani.com" style="color: var(--color-gold); font-size: 0.85rem; text-decoration: none;">info@alghassani.com</a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Interactive Form -->
-                <div class="contact-form-pane">
-                    <div class="glass-card form-card">
-                        <div class="card-glow"></div>
-                        <form id="inquiry-form" onsubmit="handleInquirySubmit(event)">
-                            <div class="form-row">
-                                <div class="form-group">
-                                    <label for="contact-name">Your Full Name</label>
-                                    <input type="text" id="contact-name" required placeholder="Dr. Sarah Jenkins" class="custom-input">
-                                </div>
-                                <div class="form-group">
-                                    <label for="contact-role">Corporate Title</label>
-                                    <input type="text" id="contact-role" required placeholder="Managing Director" class="custom-input">
-                                </div>
-                            </div>
-
-                            <div class="form-row">
-                                <div class="form-group">
-                                    <label for="contact-email">Secure Corporate Email</label>
-                                    <input type="email" id="contact-email" required placeholder="s.jenkins@yourcompany.com" class="custom-input">
-                                </div>
-                                <div class="form-group">
-                                    <label for="contact-phone">Direct Contact Number</label>
-                                    <input type="tel" id="contact-phone" placeholder="+971 50 123 4567" class="custom-input">
-                                </div>
-                            </div>
-
-                            <div class="form-group">
-                                <label for="contact-company">Enterprise Name</label>
-                                <input type="text" id="contact-company" required placeholder="Nexus Analytics Inc." class="custom-input">
-                            </div>
-
-                            <div class="form-group">
-                                <label for="contact-message">Growth Directives & Current Friction Areas</label>
-                                <textarea id="contact-message" rows="4" placeholder="Briefly describe your expansion bottlenecks (e.g. GCC market access, regulatory hurdles, executive sponsorships) and how you wish to collaborate." class="custom-textarea"></textarea>
-                            </div>
-
-                            <button type="submit" class="btn btn-primary btn-block">Request Strategic Session</button>
-                        </form>
-                    </div>
-                </div>
-            </div>
-        </section>
-    </main>
-
-    <!-- FOOTER -->
-    <footer class="footer">
-        <div class="container footer-grid">
-            <div class="footer-brand">
-                <a href="index.html" class="logo" style="margin-bottom: 1.5rem; display: flex;">
-                    <img src="logo.png" alt="AGE Logo" class="logo-img small-logo" style="margin-right: 0.8rem;">
-                </a>
-                <p class="footer-bio" style="font-size: 0.85rem; line-height: 1.6; color: var(--text-secondary); margin-bottom: 1rem;">
-                    Opening Doors. Creating Opportunity. Accelerating Growth.
-                </p>
-                <p class="footer-subbio" style="font-size: 0.8rem; color: var(--text-muted);">
-                    Elite strategic growth firm advising global corporations, sovereign entities, and institutional boards across the GCC.
-                </p>
-            </div>
-
-            <div class="footer-links-group">
-                <h5>Presence & Operations</h5>
-                <ul style="list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 0.8rem;">
-                    <li style="font-size: 0.85rem; color: var(--text-secondary); display: flex; align-items: center; gap: 0.5rem;">
-                        <i data-lucide="map-pin" style="width: 14px; height: 14px; color: var(--color-gold); stroke-width: 1.5px;"></i> Dubai, UAE
-                    </li>
-                    <li style="font-size: 0.85rem; color: var(--text-secondary); display: flex; align-items: center; gap: 0.5rem;">
-                        <i data-lucide="map-pin" style="width: 14px; height: 14px; color: var(--color-gold); stroke-width: 1.5px;"></i> Abu Dhabi, UAE
-                    </li>
-                    <li style="font-size: 0.85rem; color: var(--text-secondary); display: flex; align-items: center; gap: 0.5rem;">
-                        <i data-lucide="globe" style="width: 14px; height: 14px; color: var(--color-gold); stroke-width: 1.5px;"></i> Export & Import (Global Trade)
-                    </li>
-                </ul>
-            </div>
-
-            <div class="footer-links-group">
-                <h5>Solutions</h5>
-                <ul>
-                    <li><a href="#solutions">AGE Launch™ (Market Entry)</a></li>
-                    <li><a href="#solutions">AGE Connect™ (Introductions)</a></li>
-                    <li><a href="#solutions">AGE Scale™ (Acceleration)</a></li>
-                    <li><a href="#solutions">AGE AI™ (Transformation)</a></li>
-                    <li><a href="#solutions">AGE Capital™ (JV Structuring)</a></li>
-                    <li><a href="#solutions">AGE Trade™ (Logistics)</a></li>
-                    <li><a href="#solutions">AGE Sports™ (Soccer Academy)</a></li>
-                    <li><a href="#solutions">AGE Hospitality™ (Food & Beverage)</a></li>
-                </ul>
-            </div>
-
-            <div class="footer-links-group">
-                <h5>Engagement & Legal</h5>
-                <ul>
-                    <li><a href="portal.html">Client Workspace</a></li>
-                    <li><a href="presentation.html">Slide Deck</a></li>
-                    <li><a href="profile.html">Corporate Profile</a></li>
-                    <li><a href="#contact">Strategic Assessment</a></li>
-                    <li><a href="https://www.linkedin.com/company/135205377" target="_blank">LinkedIn Profile</a></li>
-                    <li><a href="mailto:info@alghassani.com">Secure Email</a></li>
-                </ul>
-            </div>
+        <div class="panel" role="tabpanel" id="p1" aria-labelledby="t1" hidden>
+          <svg class="chart" viewBox="0 0 600 150" aria-hidden="true"><g fill="none" stroke="#C9A227" stroke-width="1.6" stroke-linecap="round"><path class="draw" d="M46 28C300 28 300 75 540 75"/><path class="draw" d="M46 75H540"/><path class="draw" d="M46 122C300 122 300 75 540 75"/></g><g fill="#081729" stroke="#C9A227" stroke-width="1.4"><circle cx="42" cy="28" r="5"/><circle cx="42" cy="75" r="5"/><circle cx="42" cy="122" r="5"/></g><circle cx="548" cy="75" r="16" fill="none" stroke="rgba(201,162,39,.4)"/><circle cx="548" cy="75" r="7" fill="#C9A227"/></svg>
+          <h3>Institutional and family-office capital.</h3>
+          <p>We map your growth funding requirements to major UAE capital nodes, aligning with sovereign-backed allocations, institutional funds and multi-family offices in Dubai and Abu Dhabi.</p>
+          <ul><li>Auditing corporate files ahead of a raise</li><li>Structuring joint-venture allocations</li><li>Preparing your organization for regional investment opportunities</li></ul>
+          <div class="meta"><span class="chip"><b>Solution</b>AGE Capital™</span><span class="chip"><b>Where</b>Dubai · Abu Dhabi</span></div>
         </div>
-
-        <div class="footer-bottom text-center" style="margin-top: 4rem; padding-top: 2rem; border-top: 1px solid rgba(255,255,255,0.03);">
-            <p>&copy; 2026 Al Ghassani Enterprises Group Ltd. All rights reserved. Registered under DIFC Holdings Regulations, Dubai, UAE. Advisory services aligned with DIFC, ADGM and UAE corporate regulatory guidelines.</p>
+        <div class="panel" role="tabpanel" id="p2" aria-labelledby="t2" hidden>
+          <svg class="chart" viewBox="0 0 600 150" aria-hidden="true"><g fill="none" stroke="#C9A227" stroke-width="1.6" stroke-linecap="round"><path class="draw" d="M40 75H206"/><path class="draw" d="M206 75a58 58 0 1 0 116 0a58 58 0 1 0-116 0"/><path class="draw" d="M394 75a58 58 0 1 0-116 0a58 58 0 1 0 116 0"/><path class="draw" d="M394 75H560"/></g><circle cx="300" cy="75" r="7" fill="#C9A227"/><g fill="#081729" stroke="#C9A227" stroke-width="1.4"><circle cx="40" cy="75" r="5"/><circle cx="560" cy="75" r="5"/></g></svg>
+          <h3>Partners, joint ventures and endorsements.</h3>
+          <p>Leverage Yahya Al Ghassani's local relationships to secure distribution networks, high-value joint ventures and major brand endorsements across the seven emirates.</p>
+          <ul><li>Trust-based introductions to corporate boards and family offices</li><li>Regional distributors and joint-venture partners</li><li>Sports and event sponsorships</li></ul>
+          <div class="meta"><span class="chip"><b>Solution</b>AGE Connect™</span><span class="chip"><b>Where</b>All seven emirates</span></div>
         </div>
-    </footer>
+        <div class="panel" role="tabpanel" id="p3" aria-labelledby="t3" hidden>
+          <svg class="chart" viewBox="0 0 600 150" aria-hidden="true"><g fill="rgba(243,237,224,.22)"><circle cx="40" cy="30" r="3"/><circle cx="114" cy="30" r="3"/><circle cx="188" cy="30" r="3"/><circle cx="262" cy="30" r="3"/><circle cx="336" cy="30" r="3"/><circle cx="410" cy="30" r="3"/><circle cx="484" cy="30" r="3"/><circle cx="558" cy="30" r="3"/><circle cx="40" cy="75" r="3"/><circle cx="114" cy="75" r="3"/><circle cx="188" cy="75" r="3"/><circle cx="262" cy="75" r="3"/><circle cx="336" cy="75" r="3"/><circle cx="410" cy="75" r="3"/><circle cx="484" cy="75" r="3"/><circle cx="558" cy="75" r="3"/><circle cx="40" cy="120" r="3"/><circle cx="114" cy="120" r="3"/><circle cx="188" cy="120" r="3"/><circle cx="262" cy="120" r="3"/><circle cx="336" cy="120" r="3"/><circle cx="410" cy="120" r="3"/><circle cx="484" cy="120" r="3"/><circle cx="558" cy="120" r="3"/></g><path class="draw" d="M40 120L114 75L188 120L262 75L336 30L410 75L484 30L558 30" fill="none" stroke="#C9A227" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><g fill="#C9A227"><circle cx="40" cy="120" r="4.5"/><circle cx="114" cy="75" r="4.5"/><circle cx="188" cy="120" r="4.5"/><circle cx="262" cy="75" r="4.5"/><circle cx="336" cy="30" r="4.5"/><circle cx="410" cy="75" r="4.5"/><circle cx="484" cy="30" r="4.5"/><circle cx="558" cy="30" r="7"/></g></svg>
+          <h3>Enterprise AI, put to work.</h3>
+          <p>Accelerate operational efficiency by deploying customized large language model middleware, smart compliance auditing pipelines and automated transactional validation modules in Dubai and Abu Dhabi.</p>
+          <ul><li>Integrating advanced AI models into existing workflows</li><li>Automating back-office inefficiencies</li><li>Modernizing digital corporate workflows</li></ul>
+          <div class="meta"><span class="chip"><b>Solution</b>AGE AI™</span><span class="chip"><b>Where</b>Dubai · Abu Dhabi</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
 
-    <!-- View Mode Switcher FAB (Visible on Mobile/Tablet viewports) -->
-    <button class="device-switcher-fab" id="device-switcher-fab" aria-label="Toggle View Mode" title="Switch View Mode">
-        <span class="fab-content">
-            <i data-lucide="monitor" id="switcher-icon-pc"></i>
-            <i data-lucide="smartphone" id="switcher-icon-mobile" style="display: none;"></i>
-            <span id="switcher-text">Desktop View</span>
-        </span>
-    </button>
+<!-- ======================= SOLUTIONS ======================= -->
+<section class="sec" id="solutions">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <p class="label rv"><i></i>Flagship products</p>
+        <h2 class="rv" data-d="1">Eight ways we <span class="it">open doors.</span></h2>
+      </div>
+      <p class="rv" data-d="2">Productized advisory services tailored to accelerate corporate growth, secure market access and drive operational value across the GCC.</p>
+    </div>
+    <div class="sols rv" data-d="1">
+      <article class="sol"><span class="no">01</span><svg viewBox="0 0 34 34" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 17h16M15 11l6 6-6 6M21 5h8v24h-8"/></svg><h3>AGE Launch<sup>™</sup></h3><div class="tag">Market entry</div><p>Streamlined market entry strategies for international firms expanding into the GCC, including ADGM and DIFC compliance, licensing and corporate setups.</p></article>
+      <article class="sol"><span class="no">02</span><svg viewBox="0 0 34 34" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9.5" cy="17" r="5.5"/><circle cx="24.5" cy="17" r="5.5"/><path d="M15 17h4"/></svg><h3>AGE Connect<sup>™</sup></h3><div class="tag">Strategic introductions</div><p>Trust-based introductions to regional corporate boards, family offices and key GCC stakeholders to unlock mutual commercial value.</p></article>
+      <article class="sol"><span class="no">03</span><svg viewBox="0 0 34 34" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 29h26M8 29v-7M14 29V17M20 29V12M26 29V6"/></svg><h3>AGE Scale<sup>™</sup></h3><div class="tag">Business growth</div><p>Hands-on business acceleration programs to build robust B2B pipelines, identify regional partners and grow client acquisition.</p></article>
+      <article class="sol"><span class="no">04</span><svg viewBox="0 0 34 34" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="17" cy="17" r="4"/><path d="M17 5v8M17 21v8M5 17h8M21 17h8M8.5 8.5l5.6 5.6M19.9 19.9l5.6 5.6M25.5 8.5l-5.6 5.6M14.1 19.9l-5.6 5.6"/></svg><h3>AGE AI<sup>™</sup></h3><div class="tag">AI transformation</div><p>Strategic technology consulting to integrate advanced AI models, automate back-office inefficiencies and modernize digital corporate workflows.</p></article>
+      <article class="sol"><span class="no">05</span><svg viewBox="0 0 34 34" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="17" cy="9.5" rx="10" ry="4"/><path d="M7 9.5v7.5c0 2.2 4.5 4 10 4s10-1.8 10-4V9.5M7 17v7.5c0 2.2 4.5 4 10 4s10-1.8 10-4V17"/></svg><h3>AGE Capital<sup>™</sup></h3><div class="tag">Investment readiness</div><p>Auditing corporate files, structuring joint-venture allocations and preparing organizations for capital raises and regional investment opportunities.</p></article>
+      <article class="sol"><span class="no">06</span><svg viewBox="0 0 34 34" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h24l-5-5M29 22H5l5 5"/></svg><h3>AGE Trade<sup>™</sup></h3><div class="tag">Export &amp; import</div><p>Facilitating international trade routes and global import and export supply chain operations across key GCC maritime and air trade hubs.</p></article>
+      <article class="sol"><span class="no">07</span><svg viewBox="0 0 34 34" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="17" cy="17" r="12"/><path d="M17 11.5l5.2 3.8-2 6.2h-6.4l-2-6.2zM17 5v6.5M22.2 15.3l6-2M20.2 21.5l3.6 5M13.8 21.5l-3.6 5M11.8 15.3l-6-2"/></svg><h3>AGE Sports<sup>™</sup></h3><div class="tag">Soccer academy &amp; placements</div><p>Institutional youth academy setups, sports development platforms and professional player placement networks across Middle East sports clubs.</p></article>
+      <article class="sol"><span class="no">08</span><svg viewBox="0 0 34 34" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 25h26M7 25a10 10 0 0 1 20 0M6 29h22"/><circle cx="17" cy="12" r="1.7"/></svg><h3>AGE Hospitality<sup>™</sup></h3><div class="tag">Food &amp; beverage logistics</div><p>Municipal regulatory clearance, supply logistics, franchise matching and local distributor alignment for premium global F&amp;B brands entering the GCC.</p></article>
+    </div>
+  </div>
+</section>
 
-    <!-- JS Link -->
-    <script src="main.js?v=2.0.0"></script>
-    <script src="visitor-notifier.js"></script>
+<!-- ======================= PATHWAY ======================= -->
+<section class="sec band" id="pathway">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <p class="label rv"><i></i>How we work</p>
+        <h2 class="rv" data-d="1">The strategic <span class="it">pathway.</span></h2>
+      </div>
+      <p class="rv" data-d="2">A structured, high-touch pathway designed to onboard, integrate and scale global enterprises within the GCC regulatory sphere.</p>
+    </div>
+    <ol class="path">
+      <li class="rv"><b>01</b><h3>Strategic evaluation</h3><p>We assess your growth directives, evaluate market readiness and identify critical blockers.</p></li>
+      <li class="rv" data-d="1"><b>02</b><h3>Advisory design</h3><p>We structure custom advisory terms, G&amp;A allocations, success fees or JV frameworks.</p></li>
+      <li class="rv" data-d="2"><b>03</b><h3>Playmaker assist</h3><p>We facilitate strategic introductions to GCC investors, corporate boards and regional distributors where appropriate.</p></li>
+      <li class="rv" data-d="3"><b>04</b><h3>Accelerated scale</h3><p>We execute expansion programs, secure major accounts and lock in growth outcomes.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- ======================= SECTORS ======================= -->
+<section class="sec" id="sectors">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <p class="label rv"><i></i>Selected industries</p>
+        <h2 class="rv" data-d="1">Sectors we <span class="it">advise.</span></h2>
+      </div>
+      <p class="rv" data-d="2">We advise and accelerate growth for enterprises operating in critical high-growth sectors across the GCC.</p>
+    </div>
+    <div class="wall sectors rv" data-d="1">
+      <div class="co"><span class="nm">Technology</span><div class="info"><span>01 / 10</span></div></div>
+      <div class="co"><span class="nm">Government</span><div class="info"><span>02 / 10</span></div></div>
+      <div class="co"><span class="nm">Healthcare</span><div class="info"><span>03 / 10</span></div></div>
+      <div class="co"><span class="nm">Sports</span><div class="info"><span>04 / 10</span></div></div>
+      <div class="co"><span class="nm">Hospitality</span><div class="info"><span>05 / 10</span></div></div>
+      <div class="co"><span class="nm">Energy</span><div class="info"><span>06 / 10</span></div></div>
+      <div class="co"><span class="nm">Education</span><div class="info"><span>07 / 10</span></div></div>
+      <div class="co"><span class="nm">Real Estate</span><div class="info"><span>08 / 10</span></div></div>
+      <div class="co"><span class="nm">Family Businesses</span><div class="info"><span>09 / 10</span></div></div>
+      <div class="co"><span class="nm">Financial Services</span><div class="info"><span>10 / 10</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= FOUNDER ======================= -->
+<section class="sec tight" id="founder">
+  <div class="wrap founder">
+    <article class="person rv">
+      <div class="portrait"><svg viewBox="0 0 200 200" fill="none" aria-hidden="true"><circle cx="100" cy="100" r="70" stroke="rgba(201,162,39,.5)" stroke-dasharray="2 6"/><circle cx="100" cy="100" r="88" stroke="rgba(243,237,224,.12)"/><path d="M30 100a70 70 0 0 1 70-70" stroke="#C9A227" stroke-width="1.6" stroke-linecap="round"/><circle cx="100" cy="30" r="3.5" fill="#C9A227"/></svg><span>YA</span></div>
+      <div class="body"><h3>Yahya Al Ghassani</h3><div class="role">Founder &amp; Chairman</div><p>Strategic relationships, executive engagement and long-term corporate vision.</p></div>
+    </article>
+    <div class="bio">
+      <p class="label rv"><i></i>Message from our founder</p>
+      <h2 class="rv" data-d="1">Vision, trust and the <span class="it">right pass.</span></h2>
+      <p class="lead rv" data-d="1">Yahya Al Ghassani is the Founder and Chairman of AGE, a strategic growth platform dedicated to helping organizations navigate cross-border expansion and secure high-value commercial alignments across the GCC.</p>
+      <p class="rv" data-d="2">Recognized for his distinguished football career, Yahya developed a reputation for vision, teamwork and leadership under pressure. Those same principles now guide AGE's approach to business: connecting organizations with the right partners, investors, institutions and decision-makers to accelerate growth and create long-term value.</p>
+      <blockquote class="quote rv" data-d="2">
+        <p>“Great teams win through vision, trust, and the right passes at the right time. Al Ghassani Enterprises applies that same philosophy to business, connecting the right people, at the right moment, to create lasting growth.”</p>
+        <cite>Yahya Al Ghassani · Founder &amp; Chairman</cite>
+      </blockquote>
+      <div class="meta rv" data-d="2"><span class="chip">Relationships before transactions</span><span class="chip">Integrity in every engagement</span><span class="chip">Long-term value creation</span><span class="chip">Excellence through execution</span><span class="chip">Confidentiality and trust</span><span class="chip">Innovation with purpose</span></div>
+      <a href="profile.html" class="textlink rv" data-d="3">Read the corporate profile <svg viewBox="0 0 14 14" fill="none"><path d="M2 7h10M8 3l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= CASE STUDIES ======================= -->
+<section class="sec band" id="insights">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <p class="label rv"><i></i>Case studies</p>
+        <h2 class="rv" data-d="1">Outcomes, not <span class="it">slides.</span></h2>
+      </div>
+      <p class="rv" data-d="2">Strategic growth, market entry and partnership outcomes across key GCC jurisdictions.</p>
+    </div>
+    <div class="cases">
+      <article class="case rv">
+        <span class="chip">Partnership</span>
+        <h3>Red Bull Winger Endorsement</h3>
+        <dl>
+          <div><dt>Problem</dt><dd>UAE national football players required structured commercial representation to scale international media campaigns and access elite European high-performance training centers.</dd></div>
+          <div><dt>Solution</dt><dd>Deployed AGE Sports™ to coordinate commercial terms, structure media rights and manage training camp logistics in Salzburg, Austria.</dd></div>
+          <div><dt>Outcome</dt><dd>Completed brand campaigns that expanded athlete media exposure by 120% and secured premium sports-science alignments.</dd></div>
+        </dl>
+      </article>
+      <article class="case rv" data-d="1">
+        <span class="chip">GTM &amp; access</span>
+        <h3>Dubai GameExpo Sports Tech</h3>
+        <dl>
+          <div><dt>Problem</dt><dd>Global sports-tech developers sought direct entry channels to align brand activations with elite regional athletic figures and youth gaming ecosystems.</dd></div>
+          <div><dt>Solution</dt><dd>Activated AGE Connect™ to secure high-profile athlete representation, community gaming tournaments and public school sports tours.</dd></div>
+          <div><dt>Outcome</dt><dd>Launched the interactive esports pipeline at GameExpo Dubai, increasing youth community engagement by 85%.</dd></div>
+        </dl>
+      </article>
+      <article class="case rv" data-d="2">
+        <span class="chip">Philanthropy</span>
+        <h3>AGE Charity Initiative</h3>
+        <dl>
+          <div><dt>Problem</dt><dd>Families of children of determination and children with severe medical conditions such as pediatric cancer and diabetes faced critical wellness gaps and high treatment costs.</dd></div>
+          <div><dt>Solution</dt><dd>Established AGE Charity to route corporate funding and athletic mentorship networks directly to specialized oncology units and inclusive wellness clinics.</dd></div>
+          <div><dt>Outcome</dt><dd>Funded medical care cycles for over 2,500 children and sponsored specialized sports gear and inclusive camps for youth of determination.</dd></div>
+        </dl>
+      </article>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- ======================= CONTACT ======================= -->
+<section class="sec apply" id="contact">
+  <div class="wrap apply-grid">
+    <div>
+      <p class="label rv"><i></i>Inquire for strategic advisory</p>
+      <h2 class="rv" data-d="1">Request a strategic <span class="it">session.</span></h2>
+      <p class="rv" data-d="2" style="color:var(--muted);max-width:480px;margin:24px 0 0">We accept a highly curated roster of corporate partners and expansion clients annually. If your organization seeks strategic GCC growth, complete the evaluation request.</p>
+      <ol class="steps rv" data-d="2">
+        <li><b>01</b><span><strong>Routed to the Chairman's Office</strong>All inquiries are routed through the Chairman's Office.</span></li>
+        <li><b>02</b><span><strong>Strategic evaluation</strong>We assess your growth directives, evaluate market readiness and identify critical blockers.</span></li>
+        <li><b>03</b><span><strong>Advisory design</strong>We structure custom advisory terms, G&amp;A allocations, success fees or JV frameworks.</span></li>
+      </ol>
+      <p class="channel rv" data-d="3"><span>Confidential channel</span><a href="mailto:info@alghassani.com">info@alghassani.com</a></p>
+    </div>
+    <form class="form rv" data-d="1" id="inquiry-form">
+      <div class="row2">
+        <div class="field"><label for="contact-name">Full name</label><input id="contact-name" name="name" type="text" autocomplete="name" placeholder="Your full name" required></div>
+        <div class="field"><label for="contact-role">Corporate title</label><input id="contact-role" name="role" type="text" autocomplete="organization-title" placeholder="e.g. Managing Director"></div>
+      </div>
+      <div class="row2">
+        <div class="field"><label for="contact-email">Corporate email</label><input id="contact-email" name="email" type="email" autocomplete="email" placeholder="name@company.com" required></div>
+        <div class="field"><label for="contact-phone">Direct number</label><input id="contact-phone" name="phone" type="tel" autocomplete="tel" placeholder="+971"></div>
+      </div>
+      <div class="field"><label for="contact-company">Enterprise name</label><input id="contact-company" name="company" type="text" autocomplete="organization" placeholder="Your company" required></div>
+      <div class="field"><label for="contact-message">Growth directives &amp; current friction areas</label><textarea id="contact-message" name="message" rows="4" placeholder="What are you trying to achieve in the GCC, and what is in the way?"></textarea></div>
+      <button class="btn btn-gold" type="submit">Request strategic session <svg viewBox="0 0 14 14" fill="none"><path d="M2 7h10M8 3l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+      <div class="form-note" id="formNote" role="status" aria-live="polite"></div>
+    </form>
+  </div>
+</section>
+
+<!-- ======================= FOOTER ======================= -->
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <a href="#top" class="logo" aria-label="Al Ghassani Enterprises home"><img src="age-mark.png" alt="" width="188" height="112" loading="lazy">Al Ghassani <span>Enterprises</span></a>
+        <p>Opening doors. Creating opportunity. Accelerating growth. A strategic growth firm advising global corporations, sovereign entities and institutional boards across the GCC.</p>
+      </div>
+      <div>
+        <h4>Solutions</h4>
+        <ul><li><a href="#solutions">AGE Launch™</a></li><li><a href="#solutions">AGE Connect™</a></li><li><a href="#solutions">AGE Scale™</a></li><li><a href="#solutions">AGE AI™</a></li><li><a href="#solutions">AGE Capital™</a></li><li><a href="#solutions">AGE Trade™</a></li><li><a href="#solutions">AGE Sports™</a></li><li><a href="#solutions">AGE Hospitality™</a></li></ul>
+      </div>
+      <div>
+        <h4>Presence</h4>
+        <ul><li>Dubai, UAE</li><li>Abu Dhabi, UAE</li><li>Export &amp; Import (Global Trade)</li></ul>
+      </div>
+      <div>
+        <h4>Engagement</h4>
+        <ul><li><a href="portal.html">Client Workspace</a></li><li><a href="presentation.html">Slide Deck</a></li><li><a href="profile.html">Corporate Profile</a></li><li><a href="https://www.linkedin.com/company/135205377" target="_blank" rel="noopener">LinkedIn</a></li><li><a href="mailto:info@alghassani.com">info@alghassani.com</a></li></ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span class="label legal">© <span id="yr">2026</span> Al Ghassani Enterprises Group Ltd. All rights reserved. Registered under DIFC Holdings Regulations, Dubai, UAE. Advisory services aligned with DIFC, ADGM and UAE corporate regulatory guidelines.</span>
+      <span class="label">Dubai · Abu Dhabi</span>
+    </div>
+  </div>
+</footer>
+
+<script src="home.js?v=3.0.0"></script>
+<script src="visitor-notifier.js"></script>
 </body>
 </html>
