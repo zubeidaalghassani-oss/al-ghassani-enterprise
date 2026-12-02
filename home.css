@@ -281,28 +281,18 @@ textarea{font:inherit;color:inherit}
 .sec.tight{padding-top:0}
 .sec.band{background:var(--bg-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
 
-/* ---------- hero: layered Dubai skyline ---------- */
+/* ---------- hero: Dubai skyline photograph ---------- */
 .hero{background:#081729}
-.sky{position:absolute;inset:-3%;z-index:-2;will-change:transform}
-.sky-kb{position:absolute;inset:0;transform-origin:62% 62%;animation:kb 32s ease-in-out infinite alternate;will-change:transform}
+.sky{position:absolute;inset:-1% -1% -7% -7%;z-index:-2;will-change:transform}
+.sky picture{display:block;width:100%;height:100%}
+.sky img{width:100%;height:100%;object-fit:cover;object-position:100% 0%;transform-origin:68% 12%;animation:kb 28s ease-in-out infinite alternate;filter:saturate(.94) contrast(1.03)}
 @keyframes kb{from{transform:scale(1)}to{transform:scale(1.05)}}
-.sk{position:absolute;inset:0;width:100%;height:100%;display:block;will-change:transform}
-.sk .beacon{animation:beacon 2.6s steps(2,jump-none) infinite}
-@keyframes beacon{50%{opacity:.15}}
-.sk-cap text{font-family:var(--fm);font-weight:500;letter-spacing:.14em;fill:rgba(243,237,224,.86);text-anchor:middle}
-.sk-cap path{stroke:rgba(243,237,224,.5);fill:none;vector-effect:non-scaling-stroke;stroke-width:1}
-.sk-cap text.l{text-anchor:start}
-.sk-cap .uw{display:none}.sk-cap.wide .uw{display:inline}
-.sk-cap.few .x{display:none}
-.sk-cap g{opacity:0;transition:opacity 1.2s var(--ease) 1.5s}
-.loaded .sk-cap g{opacity:1}
-.loaded .sk-cap g:nth-child(2){transition-delay:1.62s}.loaded .sk-cap g:nth-child(3){transition-delay:1.74s}
-.loaded .sk-cap g:nth-child(4){transition-delay:1.86s}.loaded .sk-cap g:nth-child(5){transition-delay:1.98s}
-.loaded .sk-cap g:nth-child(6){transition-delay:2.1s}.loaded .sk-cap g:nth-child(7){transition-delay:2.22s}
-.loaded .sk-cap g:nth-child(8){transition-delay:2.34s}
+.sun{position:absolute;left:91%;top:44%;width:28vw;aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;z-index:-1;pointer-events:none;
+  background:radial-gradient(circle,rgba(255,214,140,.5),rgba(201,162,39,.14) 32%,transparent 64%);mix-blend-mode:screen;animation:sun 7s ease-in-out infinite}
+@keyframes sun{0%,100%{opacity:.6;transform:translate(-50%,-50%) scale(.96)}50%{opacity:.95;transform:translate(-50%,-50%) scale(1.05)}}
 .hero::after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;
-  background:linear-gradient(0deg,var(--bg) 0%,rgba(8,23,41,.78) 14%,rgba(8,23,41,.2) 40%,rgba(8,23,41,0) 62%,rgba(8,23,41,.38) 100%),
-             linear-gradient(90deg,rgba(8,23,41,.78) 0%,rgba(8,23,41,.5) 30%,transparent 58%)}
+  background:linear-gradient(0deg,var(--bg) 0%,rgba(8,23,41,.86) 16%,rgba(8,23,41,.38) 42%,rgba(8,23,41,0) 64%,rgba(8,23,41,.55) 100%),
+             linear-gradient(90deg,rgba(8,23,41,.72) 0%,rgba(8,23,41,.4) 34%,transparent 62%)}
 .hero h1{font-size:clamp(44px,5vw,82px)}
 .hero h1 .ln:nth-child(3) > span{transition-delay:.28s}
 .hero h1 .it,.sec h2 .it,.intro .big .it{font-weight:500;font-size:1.14em;letter-spacing:-.02em}
@@ -402,10 +392,11 @@ textarea{font:inherit;color:inherit}
   .wall.sectors{grid-template-columns:repeat(3,1fr)}
 }
 @media (max-width:760px){
-  .hero::after{background:linear-gradient(0deg,var(--bg) 0%,rgba(8,23,41,.9) 26%,rgba(8,23,41,.6) 46%,rgba(8,23,41,0) 62%,rgba(8,23,41,.4) 100%)}
+  .hero::after{background:linear-gradient(0deg,var(--bg) 0%,rgba(8,23,41,.92) 24%,rgba(8,23,41,.62) 44%,rgba(8,23,41,0) 60%,rgba(8,23,41,.5) 100%)}
+  .sun{width:90vw;left:98%;top:41%}
   .hero h1{font-size:clamp(30px,9.1vw,54px)}
   .hero-ctas .btn{flex:1 1 auto;white-space:nowrap}
-  .hero-bottom{position:relative;padding-top:max(52svh,380px)}
+  .hero-bottom{position:relative;padding-top:max(54svh,400px)}
   .tagline{display:none}
   .sols{grid-template-columns:1fr}
   .sol{min-height:0}
@@ -421,6 +412,14 @@ textarea{font:inherit;color:inherit}
   .wall.sectors .co span.nm{transform:translateY(-6px)}
   .logo{font-size:16px}
 }
-@media (prefers-reduced-motion:reduce){
-  .sk-cap g{opacity:1}
+@media (max-aspect-ratio:4/5){
+  .sky{inset:-1% -3% -3% -3%}
+  .sky img{object-position:42% 14%;transform-origin:22% 14%}
+}
+/* wide screens: show the whole photograph at the right and blend its left edge into a matching sky-and-water gradient */
+@media (min-aspect-ratio:16/9){
+  .sky{background:linear-gradient(180deg,#05163f 0%,#0b2150 10%,#1d2e5d 20%,#323b62 30%,#373a5a 40%,#3a3d59 45.5%,#282f4c 50%,#172440 60%,#0b1a37 70%,#00102c 80%,#000c24 90%,#000519 100%)}
+  .sky picture{width:auto;height:100%;aspect-ratio:2048/1360;margin-left:auto;
+    -webkit-mask:linear-gradient(90deg,transparent 0,#000 24%) no-repeat;mask:linear-gradient(90deg,transparent 0,#000 24%) no-repeat}
+  .sun{left:auto;right:calc(8svh - 14vw);top:43%}
 }
