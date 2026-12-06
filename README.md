@@ -1,36 +1,36 @@
-# Al Ghassani Enterprises: "Orbit to Dubai" design
+# Al Ghassani Enterprises: "Space station to the Burj Khalifa" design
 
-This branch (`redesign/orbit-to-dubai`) is a new homepage design for [alghassani.com](https://alghassani.com). It opens with a film that descends from geostationary orbit to the Dubai skyline, and the visitor's scroll is the playhead: scroll down and the camera falls toward Dubai, scroll up and it climbs back to orbit.
+This branch (`redesign/orbit-to-dubai-photoreal`) is a homepage design for [alghassani.com](https://alghassani.com). It opens with a photoreal film that falls from the International Space Station to the Burj Khalifa at dusk, and the visitor's scroll is the playhead: scroll down and the camera descends, scroll up and it climbs back to orbit.
 
-It branches from `redesign/northbank-dubai-photorealistic` and keeps that design's content and sections below the film. The live site deploys from `main` only, so nothing here is live until it is merged.
+It branches from `redesign/orbit-to-dubai`, which has the same page with a film rendered from satellite imagery, and keeps that design's content and sections below the film. The live site deploys from `main` only, so nothing here is live until it is merged.
 
-![Title frame: Earth from geostationary orbit with the AGE headline](docs/screenshots/01-orbit.jpg)
+![Title frame: the space station above the Gulf with the AGE headline](docs/screenshots/01-space-station.jpg)
 
 ## The descent
 
 | | |
 |---|---|
-| ![The Gulf from 4,300 km](docs/screenshots/02-the-gulf.jpg) | ![The Emirates from 470 km](docs/screenshots/03-the-emirates.jpg) |
-| **01 · The Gulf.** The Arabian Peninsula fills the frame and the first chapter caption arrives. | **02 · The Emirates.** The UAE coast, from Abu Dhabi to the Musandam peninsula. |
-| ![Dubai from 57 km](docs/screenshots/04-dubai.jpg) | ![Dropping through cloud above the skyline](docs/screenshots/05-through-the-clouds.jpg) |
-| **03 · Dubai.** Palm Jumeirah, the World islands and the city grid. | The camera drops through a cloud layer lit by the sunset. |
+| ![The coast of the Emirates from about 200 km](docs/screenshots/02-the-gulf.jpg) | ![Dubai from 40 km](docs/screenshots/03-dubai.jpg) |
+| **01 · The Gulf.** The camera has passed the station and the coast of the Emirates fills the frame. | **02 · Dubai.** Palm Jumeirah, The World islands, the Creek and the city grid at golden hour. |
+| ![Diving toward Downtown](docs/screenshots/04-the-dive.jpg) | ![Above Downtown at sunset](docs/screenshots/05-downtown.jpg) |
+| The camera dives through thin cloud and tilts up as the tower rises into view. | **03 · Downtown.** The Burj Khalifa, Burj Lake and The Dubai Mall at sunset. |
 
-![Arrival: the Dubai skyline at golden hour with the call to action](docs/screenshots/06-arrival.jpg)
+![Arrival: the Burj Khalifa lit at dusk with the call to action](docs/screenshots/06-arrival.jpg)
 
-**04 · Arrival.** The film ends on the skyline photograph and the main call to action.
+**04 · Arrival.** Sunset turns to blue hour, the city lights come on, and the film ends on the tower with the main call to action.
 
-On phones the film has its own portrait framing:
+On phones the film is a portrait crop of the same footage:
 
-![Four phone screenshots: orbit, the Gulf, Dubai and arrival](docs/screenshots/07-phone.jpg)
+![Four phone screenshots: the space station, Dubai, Downtown and arrival](docs/screenshots/07-phone.jpg)
 
 ## Main features
 
 - **Scroll is the playhead.** The film never plays on its own. `orbit.js` turns scroll position into a film time, eases the playhead toward it and seeks the video frame by frame, so the descent stops when the visitor stops and reverses when they scroll back.
-- **Real satellite imagery.** The 18 second zoom is rendered from Sentinel-2 imagery of the actual Gulf coast, so the Palm Jumeirah and the Dubai street grid in the film are the real ones. The night side of the globe shows real city lights.
-- **Flight instruments.** A live altitude readout (35,786 km down to the water), the camera's latitude and longitude, a timecode, and a logarithmic altitude rail that marks geostationary orbit, GPS, the space station, the edge of space, airliner height and the Burj Khalifa.
-- **Four chapters.** The Gulf, the Emirates, Dubai and Arrival each bring a headline in on the film's own timing, using copy from the existing site.
-- **Desktop and phone films.** A 16:9 film in two sizes and a separate 9:16 film for phones, chosen by screen shape and size.
-- **Fallbacks.** Six stills stand in for the film while it loads or on a data-saver connection. With reduced motion or without JavaScript the page shows the static skyline hero instead.
+- **Photoreal film with real geography.** The film is AI-generated: four keyframe stills and three clips between them, made on OpenArt (Nano Banana Pro and Veo 3.1). The two views from altitude were generated from real satellite views of the Gulf coast, so Palm Jumeirah, The World islands and the Creek sit where they really are.
+- **Flight instruments.** An altitude readout (408 km down to 500 m), the position of the Burj Khalifa, a timecode, and a logarithmic altitude rail that marks the space station, the edge of space, the stratosphere, airliner height and the top of the Burj Khalifa.
+- **Four chapters.** The Gulf, Dubai, Downtown and Arrival each bring a headline in on the film's own timing, using copy from the existing site.
+- **Desktop and phone films.** A 16:9 film in two sizes and a 9:16 crop for phones, chosen by screen shape and size.
+- **Fallbacks.** Six stills stand in for the film while it loads or on a data-saver connection. With reduced motion or without JavaScript the page shows a static hero on the film's last frame.
 
 ![Static hero shown with reduced motion or without JavaScript](docs/screenshots/08-static-fallback.jpg)
 
@@ -46,13 +46,14 @@ Then open <http://localhost:8080>. The contact form posts to the live form servi
 
 ## How the film is made
 
-The scripts are in `tools/orbit-film/` and need Python 3 with NumPy and Pillow, plus ffmpeg.
+The scripts and the prompts are in `tools/orbit-film/`. They need Python 3 with NumPy and Pillow, plus ffmpeg. The generation itself was done on OpenArt.
 
-1. `fetch_sat.py <sat_dir>` downloads the imagery: a whole-world mosaic and eight nested patches centred on Dubai, each half the width of the one before (about 30 MB).
-2. `render.py <sat_dir> <frames_dir>` ray-traces a textured globe from a camera that starts at geostationary altitude and descends on a logarithmic curve, with a low afternoon sun, atmosphere and stars. Set `PORTRAIT=1` for the phone framing. It writes 432 frames.
-3. `final_leg.py <last_frame> <skyline_image> <frames_dir> 432` adds 120 frames that drop through cloud and come out on the skyline photograph.
-4. `build_assets.sh <frames_landscape> <frames_portrait> assets/orbit` encodes the three videos and the stills. The videos have a keyframe every four frames and no B-frames, which is what makes frame-accurate scrubbing cheap.
-5. `telemetry.py` prints the altitude and position table that `orbit.js` uses for the instruments.
+1. `fetch_sat.py <sat_dir>` downloads Sentinel-2 imagery: a whole-world mosaic and eight nested patches centred on Dubai.
+2. `photoreal/ref.py <sat_dir> <ref_dir>` renders the real ground straight down from 408 km and 40 km, centred on the Burj Khalifa. These are the reference views.
+3. Four keyframe stills are generated from the references and the prompts in `photoreal/PROMPTS.md`: the space station, the Dubai coast, Downtown at sunset and the Burj Khalifa at dusk.
+4. Three 8 second clips are generated, each from one keyframe to the next.
+5. `photoreal/assemble.py <film_dir> <clip1_frames> <clip2_frames> <clip3_frames>` joins the clips where they meet, dissolves the joins and drops the frames where the generator holds still. The result is 468 frames, 19.5 seconds.
+6. `photoreal/build_assets.sh <film_dir> <last_keyframe.png> assets/orbit` encodes the three videos and cuts the stills. The videos have a keyframe every eight frames and no B-frames, which keeps seeking cheap.
 
 ## Files
 
@@ -60,15 +61,14 @@ The scripts are in `tools/orbit-film/` and need Python 3 with NumPy and Pillow, 
 |---|---|
 | `index.html` | The homepage, with the film stage in place of the old hero |
 | `orbit.css`, `orbit.js` | The film stage, the instruments and the scroll scrubber |
-| `home.css`, `home.js` | The rest of the page, unchanged apart from one guard for the old hero |
-| `assets/orbit/` | The films (`descent-1600.mp4` 14 MB, `descent-960.mp4` 6 MB, `descent-portrait-720.mp4`) and twelve stills |
-| `tools/orbit-film/` | The scripts that render and encode the film |
+| `home.css`, `home.js` | The rest of the page |
+| `assets/orbit/` | The films (`iss-1600.mp4` 17 MB, `iss-960.mp4` 8 MB, `iss-portrait.mp4` 9 MB), twelve stills and the static hero |
+| `tools/orbit-film/` | The reference renderer, the prompts and the scripts that join and encode the film |
 | `docs/screenshots/` | The screenshots in this README |
 
 ## Credits and things to know
 
-- Satellite imagery: [Sentinel-2 cloudless](https://s2maps.eu) by EOX IT Services GmbH (contains modified Copernicus Sentinel data 2016), licensed CC BY 4.0. The licence requires this credit, so it also appears in the corner of the film and in the page footer. Night lights: NASA Black Marble.
-- The imagery is from 2016, so recent construction is missing from the satellite view.
-- The skyline photograph and the founder portrait are AI-generated. The skyline is a composite that places Dubai's landmarks side by side, not a real viewpoint.
-- The altitude and position readouts are the render camera's true values during the zoom. The last five seconds, from the cloud layer to the skyline, are an artistic transition, and the readouts there are interpolated.
+- The film, the static hero and the founder portrait are AI-generated. The film is an artist's impression: details of buildings, streets and the space station are invented by the model and will not all match the real ones.
+- The altitude readout is approximate. It is interpolated between the heights the four keyframes were composed for, because a generated film has no real camera to read.
+- The reference views were rendered from [Sentinel-2 cloudless](https://s2maps.eu) by EOX IT Services GmbH (contains modified Copernicus Sentinel data 2016), licensed CC BY 4.0. The page footer carries this credit.
 - The scroll-film technique follows the scroll-scrubbed films in the [Brandmotion](https://brandmotion.dev) catalogue. No Brandmotion source code is used.

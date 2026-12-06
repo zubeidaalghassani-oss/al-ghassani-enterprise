@@ -1,10 +1,11 @@
 /* =========================================================
-   AL GHASSANI ENTERPRISES — "Orbit to Dubai" film hero
-   A scroll-scrubbed descent from geostationary orbit to the Dubai
-   skyline. The scroll bar is the playhead: orbit.js maps scroll
-   position to video.currentTime. Technique after Brandmotion's
-   scroll-film builds (all-intra video, blob preload, coalesced seeks).
-   Loads after home.css and only overrides what the film needs.
+   AL GHASSANI ENTERPRISES — "Space station to the Burj Khalifa" film hero
+   A scroll-scrubbed descent from the International Space Station to
+   the Burj Khalifa at dusk. The scroll bar is the playhead: orbit.js
+   maps scroll position to video.currentTime. Technique after
+   Brandmotion's scroll-film builds (dense keyframes, blob preload,
+   coalesced seeks). Loads after home.css and only overrides what the
+   film needs.
    ========================================================= */
 :root{
   --space:#02060d;            /* the black behind the film */
@@ -29,7 +30,7 @@ html.film-js{scroll-behavior:auto}   /* smooth anchor jumps would fight the scru
 .stills img{opacity:0;will-change:opacity}
 .stills img.base{opacity:1}
 .s-sky{display:block}
-.s-sky img{object-position:100% 0%}
+.s-sky img{object-position:50% 30%}
 .s-earth{display:none}
 .film-js .s-sky{display:none}
 .film-js .s-earth{display:block}
@@ -38,9 +39,9 @@ html.film-js{scroll-behavior:auto}   /* smooth anchor jumps would fight the scru
 .shade{position:absolute;inset:0;z-index:-1;pointer-events:none;
   background:
     linear-gradient(0deg,rgba(2,6,13,.9) 0%,rgba(2,6,13,.55) 22%,rgba(2,6,13,0) 52%,rgba(2,6,13,0) 80%,rgba(2,6,13,.55) 100%),
-    linear-gradient(90deg,rgba(2,6,13,.78) 0%,rgba(2,6,13,.36) 36%,rgba(2,6,13,0) 64%),
-    linear-gradient(270deg,rgba(2,6,13,.62) 0%,rgba(2,6,13,.3) 16%,rgba(2,6,13,0) 34%),
-    radial-gradient(120% 90% at 50% 50%,transparent 55%,rgba(2,6,13,.5) 100%)}
+    linear-gradient(90deg,rgba(2,6,13,.7) 0%,rgba(2,6,13,.3) 34%,rgba(2,6,13,0) 60%),
+    linear-gradient(270deg,rgba(2,6,13,.5) 0%,rgba(2,6,13,.22) 15%,rgba(2,6,13,0) 30%),
+    radial-gradient(120% 90% at 50% 50%,transparent 60%,rgba(2,6,13,.36) 100%)}
 .stage::after{content:"";position:absolute;left:0;right:0;bottom:0;height:22%;z-index:-1;pointer-events:none;
   background:linear-gradient(0deg,var(--bg),transparent);opacity:var(--land,0)}   /* blends the last frame into the page */
 
@@ -76,7 +77,7 @@ html.film-js{scroll-behavior:auto}   /* smooth anchor jumps would fight the scru
 .hud-pos{margin-top:18px;font-variant-numeric:tabular-nums;color:var(--hud)}
 .hud-pos .k{margin-bottom:6px}
 
-/* altitude rail: a log scale from geostationary orbit to the ground */
+/* altitude rail: a log scale from the space station's orbit down to the tower */
 .rail{position:absolute;right:var(--edge);top:clamp(96px,15vh,150px);bottom:clamp(96px,15vh,150px);width:120px}
 .rail::before{content:"";position:absolute;right:0;top:0;bottom:0;width:1px;background:linear-gradient(180deg,rgba(243,237,224,.5),rgba(243,237,224,.14))}
 .rail .tick{position:absolute;right:0;transform:translateY(-50%);display:flex;align-items:center;gap:8px;white-space:nowrap;font-size:9.5px;letter-spacing:.14em;color:var(--hud-dim);transition:color .4s}

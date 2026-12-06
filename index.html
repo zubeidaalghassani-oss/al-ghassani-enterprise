@@ -16,10 +16,10 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,500;1,600&family=IBM+Plex+Mono:wght@400;500&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="preload" as="image" href="assets/orbit/still-l-0.jpg" media="(min-aspect-ratio: 4/5)">
-<link rel="preload" as="image" href="assets/orbit/still-p-0.jpg" media="(max-aspect-ratio: 4/5)">
+<link rel="preload" as="image" href="assets/orbit/iss-l-0.jpg" media="(min-aspect-ratio: 4/5)">
+<link rel="preload" as="image" href="assets/orbit/iss-p-0.jpg" media="(max-aspect-ratio: 4/5)">
 <link rel="stylesheet" href="home.css?v=3.2.0">
-<link rel="stylesheet" href="orbit.css?v=1.0.0">
+<link rel="stylesheet" href="orbit.css?v=2.0.0">
 <script>if(!matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('film-js')</script>
 <noscript><style>.up,.rv{opacity:1;transform:none}.card h1 .ln > span{transform:none}</style></noscript>
 </head>
@@ -41,20 +41,21 @@
 </nav>
 
 <!-- ======================= FILM HERO: ORBIT TO DUBAI ======================= -->
-<!-- A scroll-scrubbed descent from geostationary orbit to the Dubai skyline. The zoom is rendered from
-     real satellite imagery (Sentinel-2 cloudless by EOX, NASA Black Marble); orbit.js maps scroll to film time.
-     Without JavaScript, or with reduced motion, this is a static hero on the skyline photograph. -->
+<!-- A scroll-scrubbed descent from the International Space Station to the Burj Khalifa. The film is
+     AI-generated (photoreal keyframes and Veo clips made on OpenArt, guided by real satellite views of the
+     Gulf coast); orbit.js maps scroll to film time. Without the film (reduced motion, no JavaScript) the
+     stage is a static hero on the film's last frame. -->
 <header class="film" id="top">
   <div class="stage" id="stage">
     <div class="media">
       <picture class="s-sky">
-        <source media="(max-aspect-ratio: 4/5)" srcset="assets/dubai-skyline-portrait.jpg" width="1140" height="2016">
-        <img src="assets/dubai-skyline.jpg" alt="The Dubai skyline at golden hour across the water, with the Burj Khalifa, Museum of the Future, Dubai Frame, Burj Al Arab and Ain Dubai" width="2048" height="1360" loading="lazy">
+        <source media="(max-aspect-ratio: 4/5)" srcset="assets/orbit/arrival-p.jpg" width="864" height="1536">
+        <img src="assets/orbit/arrival-l.jpg" alt="The Burj Khalifa lit at dusk above Downtown Dubai, with the Gulf and an orange afterglow on the horizon" width="2048" height="1143" loading="lazy">
       </picture>
       <div class="stills s-earth" id="stills">
         <picture>
-          <source media="(max-aspect-ratio: 4/5)" srcset="assets/orbit/still-p-0.jpg" width="720" height="1280">
-          <img class="base" src="assets/orbit/still-l-0.jpg" alt="Earth seen from orbit above Africa and Arabia. As you scroll, the view descends to the Gulf, the Emirates, the Dubai coast and finally the Dubai skyline at sunset." width="1600" height="900">
+          <source media="(max-aspect-ratio: 4/5)" srcset="assets/orbit/iss-p-0.jpg" width="608" height="1080">
+          <img class="base" src="assets/orbit/iss-l-0.jpg" alt="The International Space Station above the Gulf and the coast of the Emirates. As you scroll, the view falls to Dubai, then to Downtown, and ends on the Burj Khalifa at dusk." width="1600" height="900">
         </picture>
       </div>
       <video id="filmVideo" muted playsinline webkit-playsinline preload="none" disablepictureinpicture disableremoteplayback tabindex="-1" aria-hidden="true"></video>
@@ -63,7 +64,7 @@
     <div class="bar" id="filmBar" aria-hidden="true"></div>
 
     <!-- title -->
-    <div class="card card-title" data-t0="-9" data-t1="1.5">
+    <div class="card card-title" data-t0="-9" data-t1="0.8">
       <div class="wrap">
         <p class="label up"><i></i>GCC growth advisory · Dubai, UAE</p>
         <h1><span class="ln"><span>Opening doors.</span></span><span class="ln"><span>Creating opportunity.</span></span><span class="ln"><span>Accelerating <span class="it">growth.</span></span></span></h1>
@@ -76,28 +77,28 @@
     </div>
 
     <!-- chapters, timed in film seconds -->
-    <div class="card chap" data-t0="4.0" data-t1="7.6">
+    <div class="card chap" data-t0="1.3" data-t1="3.1">
       <div class="wrap">
         <p class="no">01 · The Gulf</p>
         <h2>Six markets. One region <span class="it">in motion.</span></h2>
-        <p>The GCC seen whole: Saudi Arabia, the UAE, Qatar, Kuwait, Bahrain and Oman.</p>
+        <p>From Saudi Arabia, the UAE and Qatar to Kuwait, Bahrain and Oman.</p>
       </div>
     </div>
-    <div class="card chap" data-t0="8.8" data-t1="11.8">
+    <div class="card chap" data-t0="4.3" data-t1="7.5">
       <div class="wrap">
-        <p class="no">02 · The Emirates</p>
+        <p class="no">02 · Dubai</p>
         <h2>Seven emirates, covered from <span class="it">one headquarters.</span></h2>
         <p>Entity structuring, licensing pathways and corporate partnerships across all seven.</p>
       </div>
     </div>
-    <div class="card chap" data-t0="13.0" data-t1="16.8">
+    <div class="card chap" data-t0="11.0" data-t1="14.4">
       <div class="wrap">
-        <p class="no">03 · Dubai</p>
+        <p class="no">03 · Downtown</p>
         <h2>Relationships before <span class="it">transactions.</span></h2>
         <p>Founder-led and headquartered in Dubai, with trust-based introductions to boards, family offices and decision-makers.</p>
       </div>
     </div>
-    <div class="card chap card-arrival" data-t0="21.3" data-t1="99">
+    <div class="card chap card-arrival" data-t0="17.5" data-t1="99">
       <div class="wrap">
         <p class="no">04 · Arrival</p>
         <h2>Enter, grow and succeed <span class="it">across the GCC.</span></h2>
@@ -112,14 +113,14 @@
     <div class="hud" aria-hidden="true">
       <div class="hud-alt">
         <span class="k">Altitude</span>
-        <b id="hudAlt">35,786</b><span class="u" id="hudUnit">km</span>
-        <div class="hud-pos"><span class="k">Position</span><span id="hudPos">11.430° N · 26.933° E</span></div>
+        <b id="hudAlt">408</b><span class="u" id="hudUnit">km</span>
+        <div class="hud-pos"><span class="k">Position</span><span id="hudPos">25.197° N · 55.274° E</span></div>
       </div>
       <div class="rail" id="rail"><span class="mark" id="railMark"></span></div>
       <div class="hud-foot">
         <span class="tc" id="hudT">T+ 00:00.0</span>
         <span class="cue"><i></i>Scroll to descend</span>
-        <span class="src"><span class="load" id="hudLoad"></span> Imagery: Sentinel-2 cloudless by EOX (contains modified Copernicus Sentinel data 2016), NASA</span>
+        <span class="src"><span class="load" id="hudLoad"></span> AI-generated film, an artist's impression. Readouts are approximate.</span>
       </div>
     </div>
     <a class="skip" href="#arrive">Skip the descent</a>
@@ -370,7 +371,7 @@
       <div>
         <a href="#top" class="logo" aria-label="Al Ghassani Enterprises home"><img src="age-mark.png" alt="" width="188" height="112" loading="lazy">Al Ghassani <span>Enterprises</span></a>
         <p>Opening doors. Creating opportunity. Accelerating growth. A strategic growth firm advising global corporations, sovereign entities and institutional boards across the GCC.</p>
-        <p class="credit">Opening film rendered from <a href="https://s2maps.eu" target="_blank" rel="noopener">Sentinel-2 cloudless</a> by EOX IT Services GmbH (contains modified Copernicus Sentinel data 2016), CC BY 4.0, and NASA Black Marble.</p>
+        <p class="credit">The opening film is AI-generated and is an artist's impression. Its geography was guided by <a href="https://s2maps.eu" target="_blank" rel="noopener">Sentinel-2 cloudless</a> by EOX IT Services GmbH (contains modified Copernicus Sentinel data 2016), CC BY 4.0.</p>
       </div>
       <div>
         <h4>Solutions</h4>
@@ -393,7 +394,7 @@
 </footer>
 
 <script src="home.js?v=3.3.0"></script>
-<script src="orbit.js?v=1.0.0"></script>
+<script src="orbit.js?v=2.0.0"></script>
 <script src="visitor-notifier.js"></script>
 </body>
 </html>
