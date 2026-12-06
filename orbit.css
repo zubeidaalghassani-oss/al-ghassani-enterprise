@@ -1,0 +1,136 @@
+/* =========================================================
+   AL GHASSANI ENTERPRISES — "Orbit to Dubai" film hero
+   A scroll-scrubbed descent from geostationary orbit to the Dubai
+   skyline. The scroll bar is the playhead: orbit.js maps scroll
+   position to video.currentTime. Technique after Brandmotion's
+   scroll-film builds (all-intra video, blob preload, coalesced seeks).
+   Loads after home.css and only overrides what the film needs.
+   ========================================================= */
+:root{
+  --space:#02060d;            /* the black behind the film */
+  --hud:rgba(243,237,224,.72);
+  --hud-dim:rgba(243,237,224,.42);
+  --film-len:680vh;           /* how much scroll the whole descent takes */
+  --edge:max(var(--pad), calc((100vw - var(--max)) / 2 + var(--pad)));   /* the page column's edge, for the instruments */
+}
+html.film-js{scroll-behavior:auto}   /* smooth anchor jumps would fight the scrubber */
+
+/* ---------- stage ---------- */
+.film{position:relative;background:var(--space)}
+.stage{position:relative;height:max(100svh,720px);overflow:hidden;isolation:isolate;background:var(--space)}
+.film-js .film{height:var(--film-len)}
+.film-js .stage{position:sticky;top:0;height:100vh;height:100svh}
+
+.media,.media img,.media video,.stills{position:absolute;inset:0;width:100%;height:100%}
+.media{z-index:-2}
+.media img,.media video{object-fit:cover;object-position:50% 50%}
+.media video{opacity:0;transition:opacity .6s linear;pointer-events:none}
+.media video.on{opacity:1}
+.stills img{opacity:0;will-change:opacity}
+.stills img.base{opacity:1}
+.s-sky{display:block}
+.s-sky img{object-position:100% 0%}
+.s-earth{display:none}
+.film-js .s-sky{display:none}
+.film-js .s-earth{display:block}
+
+/* grade: darken the edges and the lower left, where the type sits */
+.shade{position:absolute;inset:0;z-index:-1;pointer-events:none;
+  background:
+    linear-gradient(0deg,rgba(2,6,13,.9) 0%,rgba(2,6,13,.55) 22%,rgba(2,6,13,0) 52%,rgba(2,6,13,0) 80%,rgba(2,6,13,.55) 100%),
+    linear-gradient(90deg,rgba(2,6,13,.78) 0%,rgba(2,6,13,.36) 36%,rgba(2,6,13,0) 64%),
+    linear-gradient(270deg,rgba(2,6,13,.62) 0%,rgba(2,6,13,.3) 16%,rgba(2,6,13,0) 34%),
+    radial-gradient(120% 90% at 50% 50%,transparent 55%,rgba(2,6,13,.5) 100%)}
+.stage::after{content:"";position:absolute;left:0;right:0;bottom:0;height:22%;z-index:-1;pointer-events:none;
+  background:linear-gradient(0deg,var(--bg),transparent);opacity:var(--land,0)}   /* blends the last frame into the page */
+
+/* ---------- cards: the title, three chapters and the arrival ---------- */
+.card{position:absolute;left:0;right:0;bottom:clamp(74px,12vh,128px);z-index:2}
+.film-js .card{opacity:0;visibility:hidden;will-change:opacity,transform}
+.film-js .card.live{visibility:visible}
+.chap{display:none}   /* without the film only the title card shows */
+.film-js .chap{display:block}
+.card h1,.card h2{margin:0;font:500 clamp(44px,5vw,82px)/.98 var(--fd);letter-spacing:-.045em;max-width:13.5em;text-wrap:balance}
+.card h1 .ln{display:block;overflow:hidden;padding-bottom:.06em}
+.card h1 .ln > span{display:block;transform:translateY(105%);transition:transform 1.4s var(--ease)}
+.card h1 .ln:nth-child(2) > span{transition-delay:.14s}
+.card h1 .ln:nth-child(3) > span{transition-delay:.28s}
+.loaded .card h1 .ln > span{transform:none}
+.card .it{color:var(--gold);font-weight:500;font-size:1.14em;letter-spacing:-.02em}
+.card .hero-sub{max-width:500px}
+.chap .no{display:flex;align-items:center;gap:14px;margin:0 0 20px;font:500 11px/1 var(--fm);letter-spacing:.18em;text-transform:uppercase;color:var(--gold-2)}
+.chap .no::after{content:"";width:64px;height:1px;background:linear-gradient(90deg,var(--gold),transparent)}
+.chap h2{font-size:clamp(40px,4.6vw,76px);max-width:12em}
+.chap p{margin:22px 0 0;max-width:440px;color:rgba(243,237,224,.78);font-size:16.5px}
+.card-arrival .hero-ctas{margin-top:30px}
+.chap.card-arrival h2{max-width:11em}
+
+/* ---------- HUD ---------- */
+.hud{display:none;position:absolute;inset:0;z-index:1;pointer-events:none;font:500 11px/1.3 var(--fm);letter-spacing:.14em;text-transform:uppercase;color:var(--hud);text-shadow:0 1px 14px rgba(2,6,13,.9),0 0 3px rgba(2,6,13,.6);opacity:0;transition:opacity 1.2s var(--ease) .9s}
+.film-js .hud{display:block}
+.film-js .loaded .hud{opacity:1}
+.hud .k{display:block;color:var(--hud-dim);font-size:10px;letter-spacing:.2em;margin-bottom:8px}
+.hud-alt{position:absolute;right:calc(var(--edge) + 148px);top:clamp(96px,15vh,150px);text-align:right}
+.hud-alt b{font:400 clamp(30px,3.1vw,46px)/1 var(--fm);letter-spacing:-.02em;color:var(--ink);font-variant-numeric:tabular-nums}
+.hud-alt .u{margin-left:8px;color:var(--gold-2)}
+.hud-pos{margin-top:18px;font-variant-numeric:tabular-nums;color:var(--hud)}
+.hud-pos .k{margin-bottom:6px}
+
+/* altitude rail: a log scale from geostationary orbit to the ground */
+.rail{position:absolute;right:var(--edge);top:clamp(96px,15vh,150px);bottom:clamp(96px,15vh,150px);width:120px}
+.rail::before{content:"";position:absolute;right:0;top:0;bottom:0;width:1px;background:linear-gradient(180deg,rgba(243,237,224,.5),rgba(243,237,224,.14))}
+.rail .tick{position:absolute;right:0;transform:translateY(-50%);display:flex;align-items:center;gap:8px;white-space:nowrap;font-size:9.5px;letter-spacing:.14em;color:var(--hud-dim);transition:color .4s}
+.rail .tick::after{content:"";width:9px;height:1px;background:currentColor}
+.rail .tick.passed{color:var(--gold-2)}
+.rail .mark{position:absolute;right:-4px;top:0;width:9px;height:9px;margin-top:-4.5px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 4px rgba(201,162,39,.18),0 0 18px var(--gold);will-change:transform}
+
+.hud-foot{position:absolute;left:var(--edge);right:var(--edge);bottom:clamp(20px,3.4vh,34px);display:flex;align-items:center;justify-content:space-between;gap:20px;font-size:10px;color:var(--hud-dim)}
+.hud-foot .tc{font-variant-numeric:tabular-nums;color:var(--hud);min-width:12ch}
+.hud-foot .cue{display:inline-flex;align-items:center;gap:12px;color:var(--hud);transition:opacity .6s}
+.hud-foot .cue i{position:relative;width:1px;height:26px;background:rgba(243,237,224,.25);overflow:hidden}
+.hud-foot .cue i::after{content:"";position:absolute;left:0;top:-50%;width:1px;height:50%;background:var(--gold-2);animation:cue 1.8s var(--ease) infinite}
+@keyframes cue{to{top:110%}}
+.film.moving .cue{opacity:0}
+.hud-foot .src{text-align:right;letter-spacing:.1em;text-transform:none;font-size:9.5px;max-width:42ch;line-height:1.5}
+.hud-foot .load{color:var(--gold-2)}
+
+/* progress hairline along the top of the stage */
+.bar{position:absolute;left:0;top:0;height:2px;width:100%;z-index:3;transform-origin:0 50%;transform:scaleX(0);background:linear-gradient(90deg,var(--gold),var(--gold-2));opacity:.9;will-change:transform}
+
+.skip{position:absolute;left:var(--edge);bottom:clamp(20px,3.4vh,34px);z-index:4;font:500 10px/1 var(--fm);letter-spacing:.16em;text-transform:uppercase;color:var(--ink);background:rgba(8,23,41,.9);border:1px solid var(--line-2);border-radius:999px;padding:12px 16px;opacity:0;pointer-events:none}
+.skip:focus-visible{opacity:1;pointer-events:auto}
+
+/* the nav stays clear while the film is playing */
+.film-on .nav::before{opacity:0}
+.film-on .nav.open::before{opacity:1}
+
+/* ---------- touchdown strip under the film ---------- */
+.ticker{background:var(--bg-2)}
+.foot .credit{margin-top:14px;font-size:12px;color:var(--faint);max-width:340px}
+.foot .credit a{text-decoration:underline;text-underline-offset:3px}
+
+/* ---------- small screens ---------- */
+@media (max-width:900px){
+  .rail{display:none}
+  .hud-alt{right:var(--edge)}
+  .hud-foot .src{display:none}
+}
+@media (max-width:760px){
+  :root{--film-len:600vh}
+  .stage{height:auto;min-height:max(100svh,700px)}
+  .film-js .stage{min-height:0}
+  .card{bottom:clamp(64px,10vh,96px)}
+  .card h1{font-size:clamp(30px,9.1vw,54px)}
+  .chap h2{font-size:clamp(32px,9.4vw,52px)}
+  .chap p,.card .hero-sub{font-size:15px}
+  .hud-alt{top:92px}
+  .hud-alt b{font-size:28px}
+  .hud-pos{margin-top:12px;font-size:9.5px}
+  .shade{background:
+    linear-gradient(0deg,rgba(2,6,13,.94) 0%,rgba(2,6,13,.7) 30%,rgba(2,6,13,0) 58%,rgba(2,6,13,0) 78%,rgba(2,6,13,.6) 100%)}
+  html:not(.film-js) .card{position:relative;padding-top:max(54svh,400px);bottom:auto;padding-bottom:40px}
+}
+@media (prefers-reduced-motion:reduce){
+  .card h1 .ln > span{transform:none}
+  .hud{display:none}
+}

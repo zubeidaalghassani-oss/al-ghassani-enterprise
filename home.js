@@ -26,7 +26,7 @@
   /* ---- hero: pointer + scroll parallax on the skyline photograph ---- */
   const sky = $('#sky'), hero = $('.hero');
   let tx = 0, ty = 0, cx = 0, cy = 0, heroOn = true;
-  if (!reduce) {
+  if (!reduce && sky && hero) {   // the photo hero only; the film hero is driven by orbit.js
     hero.addEventListener('pointermove', e => { if (e.pointerType === 'touch') return; tx = e.clientX / innerWidth - .5; ty = e.clientY / innerHeight - .5; });
     hero.addEventListener('pointerleave', () => { tx = ty = 0; });
     new IntersectionObserver(([e]) => { heroOn = e.isIntersecting; if (heroOn) requestAnimationFrame(heroLoop); }).observe(hero);
