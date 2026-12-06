@@ -20,20 +20,23 @@
   const smooth = x => { x = clamp(x); return x * x * (3 - 2 * x); };
 
   /* ---- the film ---- */
-  const FPS = 24, FRAMES = 468, DUR = FRAMES / FPS;   // three 8 s clips, joined on their shared frames and retimed to drop the holds
+  const FPS = 24, FRAMES = 473, DUR = FRAMES / FPS;   // three 8 s clips, joined on their shared frames and retimed to drop the holds
   const HOLD = 0.9;                                    // the last tenth of the scroll rests on the tower
   const STILLS = 6;                                    // evenly spaced stills, shown until the film has loaded
   const portrait = matchMedia('(max-aspect-ratio: 4/5)').matches;
   const conn = navigator.connection || {};
   const lite = !!conn.saveData || /(^|-)2g$/.test(conn.effectiveType || '');
   const small = Math.min(innerWidth, screen.width || innerWidth) <= 1000 || (navigator.deviceMemory && navigator.deviceMemory <= 2);
-  const SRC = portrait ? 'assets/orbit/iss-portrait.mp4' : small ? 'assets/orbit/iss-960.mp4' : 'assets/orbit/iss-1600.mp4';
-  const stillSrc = i => `assets/orbit/iss-${portrait ? 'p' : 'l'}-${i}.jpg`;
+  const CUT = 2;                                       // raise when the film files change, so browsers fetch the new cut
+  const SRC = (portrait ? 'assets/orbit/iss-portrait.mp4' : small ? 'assets/orbit/iss-960.mp4' : 'assets/orbit/iss-1600.mp4') + '?c=' + CUT;
+  const stillSrc = i => `assets/orbit/iss-${portrait ? 'p' : 'l'}-${i}.jpg` + (i ? '?c=' + CUT : '');   // the first still is preloaded by the page under its plain name
 
   /* The instruments. The film is generated, so there is no real camera to read: the altitude is
-     interpolated (in log space, eased within each clip) between the heights the four keyframes were
-     composed for, and the position is the Burj Khalifa, which the camera falls straight toward. */
-  const KEYS = [[0, 408], [6.4, 40], [12.9, 1.1], [19.5, 0.5]];   // film second, altitude in km
+     interpolated (in log space, eased within each passage) between the heights the keyframes were
+     composed for, plus two points read off the picture: the airliner's cruising level, where the A380
+     passes, and the foot of the cloud deck. The position is the Burj Khalifa, which the camera falls
+     straight toward. */
+  const KEYS = [[0, 408], [6.4, 40], [8.75, 11], [9.9, 2.2], [13.1, 1.1], [19.7, 0.5]];   // film second, altitude in km
   const LAT = 25.1972, LON = 55.2744;
   const altAt = t => {
     t = clamp(t, 0, KEYS[KEYS.length - 1][0]);

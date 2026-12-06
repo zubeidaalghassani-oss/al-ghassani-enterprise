@@ -8,7 +8,8 @@ hold, so frames are retimed: where almost nothing moves, frames are dropped (dow
 and where the camera is moving every frame is kept.
 
 usage: assemble.py <out_dir> <clip1_frames> <clip2_frames> <clip3_frames>
-writes <out_dir>/l/f%04d.jpg (1920x1080), <out_dir>/p/f%04d.jpg (608x1080) and <out_dir>/timing.json
+writes <out_dir>/l/f%04d.jpg (1920x1080); transition.py, flyby.py and finish.py take it from there
+(it also writes a first <out_dir>/p and timing.json, which finish.py replaces)
 """
 import sys, os, json, glob
 import numpy as np

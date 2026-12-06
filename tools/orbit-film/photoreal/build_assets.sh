@@ -1,6 +1,6 @@
 #!/bin/sh
 # Encode the joined film for the scroll scrubber and cut the stills.
-# usage: build_assets.sh <film_dir from assemble.py> <last_keyframe.png> <assets/orbit dir>
+# usage: build_assets.sh <film_dir, after finish.py> <last_keyframe.png> <assets/orbit dir>
 # A keyframe every 8 frames and no B-frames keep seeks cheap, which is what scrubbing needs.
 set -e
 F="$1"; K="$2"; O="$3"; mkdir -p "$O"
