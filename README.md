@@ -1,47 +1,39 @@
-# Al Ghassani Enterprises: the live website
+# Al Ghassani Enterprises: "Space station to the Burj Khalifa" design
 
-This branch (`main`) is the website that is live at [alghassani.com](https://alghassani.com). It is the site for Al Ghassani Enterprises (AGE), a growth advisory firm in Dubai: a homepage, a client workspace, a printable corporate profile and a slide deck.
+This branch (`redesign/orbit-to-dubai-photoreal`) is a homepage design for [alghassani.com](https://alghassani.com). It opens with a photoreal film that falls from the International Space Station to the Burj Khalifa at dusk, and the visitor's scroll is the playhead: scroll down and the camera descends, scroll up and it climbs back to orbit.
 
-Every push to `main` is published straight to the live site by GitHub Pages, so a change here is a change to the public site. The redesigns live on their own branches (listed at the end) and are not live.
+It branches from `redesign/orbit-to-dubai`, which has the same page with a film rendered from satellite imagery, and keeps that design's content and sections below the film. The live site deploys from `main` only, so nothing here is live until it is merged.
 
-![Homepage hero in the light theme](docs/screenshots/01-home-hero.jpg)
+![Title frame: the space station above the Gulf with the AGE headline](docs/screenshots/01-space-station.jpg)
 
-## The homepage
-
-| | |
-|---|---|
-| ![The same hero in the dark theme](docs/screenshots/02-dark-theme.jpg) | ![GCC Strategic Ecosystem: objective explorer, map and animated network](docs/screenshots/03-gcc-ecosystem.jpg) |
-| **Light and dark themes.** The sun and moon button in the header switches theme, and the choice is remembered. Public pages open in light, the client workspace in dark. | **GCC Strategic Ecosystem.** Four objectives (enter the UAE, raise capital, find partners, implement AI), a map of AGE's footprint and an animated network of capabilities. Picking an objective highlights the matching points. Shown in the dark theme. |
-| ![Our Solutions: the AGE product cards](docs/screenshots/04-solutions.jpg) | ![The four step Strategic Pathway](docs/screenshots/05-pathway.jpg) |
-| **Eight solutions.** AGE Launch, Connect, Scale, AI, Capital, Trade, Sports and Hospitality, each with a one line promise. | **The Strategic Pathway.** Four steps from first evaluation to accelerated scale. |
-| ![Case Studies and Insights cards](docs/screenshots/06-case-studies.jpg) | ![The inquiry form](docs/screenshots/07-contact.jpg) |
-| **Case studies and insights.** Cards are read from a Google Sheet, so they can be edited without touching the code. Three built-in cards show if the sheet cannot be reached. | **Inquiry form.** Requests are sent to the Chairman's Office by email through the Web3Forms service. |
-
-On phones the page becomes a single column with a menu drawer:
-
-![Four phone screenshots: hero, solutions, case studies and the inquiry form](docs/screenshots/11-phone.jpg)
-
-## The other pages
+## The descent
 
 | | |
 |---|---|
-| ![Corporate profile page](docs/screenshots/09-corporate-profile.jpg) | ![Slide four of the corporate presentation](docs/screenshots/10-presentation.jpg) |
-| **Corporate profile** (`profile.html`). A document-style company profile with an "Export Profile as PDF" button that opens the print dialog. | **Corporate presentation** (`presentation.html`). A seven slide deck with arrow navigation and a "Download PDF Deck" button that opens the print dialog. |
+| ![The coast of the Emirates from about 200 km](docs/screenshots/02-the-gulf.jpg) | ![Dubai from 40 km](docs/screenshots/03-dubai.jpg) |
+| **01 · The Gulf.** The camera has passed the station and the coast of the Emirates fills the frame. | **02 · Dubai.** Palm Jumeirah, The World islands, the Creek and the city grid at golden hour. |
+| ![A navy Airbus A380 with the AGE logo crossing above Dubai, trailing four contrails](docs/screenshots/04-airliner.jpg) | ![Above Downtown at sunset](docs/screenshots/05-downtown.jpg) |
+| **Airliner level.** At 11 km an Airbus A380 in AGE colours crosses the frame, trailing four contrails. Then the camera falls through a thin cloud deck. | **03 · Downtown.** The Burj Khalifa, Burj Lake and The Dubai Mall at sunset. |
 
-![Client workspace lock screen](docs/screenshots/08-client-workspace.jpg)
+![Arrival: the Burj Khalifa lit at dusk with the call to action](docs/screenshots/06-arrival.jpg)
 
-**Client workspace** (`portal.html`), reached from "Sign In". It is a demonstration dashboard, not a real login: an overview, a growth assessment with eight sliders and a score, a deal pipeline, a document vault and a table of site traffic. See the note about it under "Things to know".
+**04 · Arrival.** Sunset turns to blue hour, the city lights come on, and the film ends on the tower with the main call to action.
+
+On phones the film is a portrait crop of the same footage:
+
+![Four phone screenshots: the space station, Dubai, Downtown and arrival](docs/screenshots/07-phone.jpg)
 
 ## Main features
 
-- **Region and currency.** The header selector switches between GCC (AED), Europe (EUR) and Global (USD) and updates the hero badge and the figures on the page.
-- **Theme switch.** Light and dark themes, remembered between visits.
-- **Objective explorer.** The four objectives drive the text panel, the map and the animated network together.
-- **Editable case studies.** The cards come from the "Insights" tab of a Google Sheet, with a built-in fallback.
-- **Inquiry form.** Sent through Web3Forms to info@alghassani.com.
-- **Visitor log.** `visitor-notifier.js` records each page view (page, time, approximate city and country, network, referrer and device) in the visitor's own browser, and the client workspace has a traffic table that reads it. Email and Discord alerts for each visit are built in, but they only send once a key is set, and this branch does not set one.
-- **Mobile view preview.** On a computer, a floating "Mobile View" button previews the phone layout.
-- **Brand kit.** `brand/` holds a business card, a letterhead and LinkedIn graphics, and `age_design_system.md` documents the colours, type and spacing.
+- **Scroll is the playhead.** The film never plays on its own. `orbit.js` turns scroll position into a film time, eases the playhead toward it and seeks the video frame by frame, so the descent stops when the visitor stops and reverses when they scroll back.
+- **Photoreal film with real geography.** The film is AI-generated: four keyframe stills and three clips between them, made on OpenArt (Nano Banana Pro and Veo 3.1), plus one still of the airliner. The two views from altitude were generated from real satellite views of the Gulf coast, so Palm Jumeirah, The World islands and the Creek sit where they really are.
+- **An A380 in company colours.** As the readout reaches airliner height, a navy Airbus A380 with the gold AGE logo on its side and tail crosses the frame with four contrails. The aircraft is one generated still, cut out and flown through the film by `flyby.py`, which also draws the contrails.
+- **Flight instruments.** An altitude readout (408 km down to 500 m), the position of the Burj Khalifa, a timecode, and a logarithmic altitude rail that marks the space station, the edge of space, the stratosphere, airliner height and the top of the Burj Khalifa.
+- **Four chapters.** The Gulf, Dubai, Downtown and Arrival each bring a headline in on the film's own timing, using copy from the existing site.
+- **Desktop and phone films.** A 16:9 film in two sizes and a 9:16 crop for phones, chosen by screen shape and size.
+- **Fallbacks.** Six stills stand in for the film while it loads or on a data-saver connection. With reduced motion or without JavaScript the page shows a static hero on the film's last frame.
+
+![Static hero shown with reduced motion or without JavaScript](docs/screenshots/08-static-fallback.jpg)
 
 ## Run it locally
 
@@ -51,37 +43,37 @@ The site is static, with no build step:
 python3 -m http.server 8080 --bind 127.0.0.1
 ```
 
-Then open <http://localhost:8080>. The icons and fonts load from the internet. The inquiry form posts to the live form service even when run locally, so a test submission reaches the real inbox.
+Then open <http://localhost:8080>. The contact form posts to the live form service even when run locally.
+
+## How the film is made
+
+The scripts and the prompts are in `tools/orbit-film/`. They need Python 3 with NumPy and Pillow, plus ffmpeg. The generation itself was done on OpenArt.
+
+1. `fetch_sat.py <sat_dir>` downloads Sentinel-2 imagery: a whole-world mosaic and eight nested patches centred on Dubai.
+2. `photoreal/ref.py <sat_dir> <ref_dir>` renders the real ground straight down from 408 km and 40 km, centred on the Burj Khalifa. These are the reference views.
+3. Four keyframe stills are generated from the references and the prompts in `photoreal/PROMPTS.md`: the space station, the Dubai coast, Downtown at sunset and the Burj Khalifa at dusk. A fifth still is the A380, generated with the AGE logo as its reference.
+4. Three 8 second clips are generated, each from one keyframe to the next.
+5. `photoreal/assemble.py <film_dir> <clip1_frames> <clip2_frames> <clip3_frames>` joins the clips where they meet, dissolves the joins and drops the frames where the generator holds still.
+6. `photoreal/transition.py <film_dir>/l <film2_dir>/l` rebuilds the one passage where the generator cross-faded between two views instead of flying between them: a single camera move through a thin cloud deck.
+7. `photoreal/cutout.py <airliner_still.png> <cutout.png>` lifts the A380 off its flat background, and `photoreal/flyby.py <film2_dir>/l <cutout.png> photoreal/plane/a380-navy.json` flies it through the film with its contrails.
+8. `photoreal/finish.py <film2_dir> 6.375 13.125` trims the generator's letterbox lines and cuts the phone film. The result is 473 frames, 19.7 seconds.
+9. `photoreal/build_assets.sh <film2_dir> <last_keyframe.png> assets/orbit` encodes the three videos and cuts the stills. The videos have a keyframe every eight frames and no B-frames, which keeps seeking cheap.
 
 ## Files
 
 | Path | What it is |
 |---|---|
-| `index.html` | The homepage |
-| `portal.html` | The client workspace demonstration |
-| `profile.html` | The printable corporate profile |
-| `presentation.html` | The seven slide deck |
-| `index.css`, `main.js` | Styles and behaviour shared by all four pages |
-| `visitor-notifier.js` | The visitor log, traffic reports and form notifications |
-| `brand/`, `age_design_system.md` | Brand kit and design guidelines |
-| `age_digital_assets/`, `age_digital_assets.zip` | An older packaged copy of the site and brand files |
-| `.github/workflows/deploy.yml`, `CNAME` | Publishing to GitHub Pages at alghassani.com |
+| `index.html` | The homepage, with the film stage in place of the old hero |
+| `orbit.css`, `orbit.js` | The film stage, the instruments and the scroll scrubber |
+| `home.css`, `home.js` | The rest of the page |
+| `assets/orbit/` | The films (`iss-1600.mp4` 17 MB, `iss-960.mp4` 8 MB, `iss-portrait.mp4` 9 MB), twelve stills and the static hero |
+| `tools/orbit-film/` | The reference renderer, the prompts and the scripts that join and encode the film |
 | `docs/screenshots/` | The screenshots in this README |
 
-## Things to know
+## Credits and things to know
 
-- **Pushing is publishing.** Everything in this branch is served by the live site, including this README and the screenshots.
-- **The client workspace does not unlock.** On `portal.html` the script stops with an error because `main.js` looks for an element named `res-expansion-status` that the page does not have. The lock screen above stays up and "Establish Connection" does nothing. The other three pages are not affected.
-- **Two panels are hard to read in the light theme.** In the GCC Strategic Ecosystem section the map's detail card shows dark text on a dark card and the animated network sits on a grey panel. Both read correctly in the dark theme, which is why that screenshot uses it.
-- **The inquiry form reports success even when sending fails.** If the form service cannot be reached, the visitor still sees "Advisory Request Processed" and the request may never arrive.
-- **Figures are illustrative.** The workspace numbers and the region figures are written into the page, not drawn from live data.
-- **Visitor data.** Each page view asks ipapi.co for the visitor's approximate location from their IP address, including when the site is run locally.
-
-## Other branches
-
-| Branch | What it is |
-|---|---|
-| `redesign/northbank-dubai-drawn` | New homepage layout with an illustrated Dubai skyline |
-| `redesign/northbank-dubai-photorealistic` | The same layout with a photographic skyline and the current founder portrait |
-| `redesign/northbank-dubai-merged` | An earlier snapshot of the photographic version, kept for history |
-| `redesign/orbit-to-dubai` | The photographic version with a scroll film that descends from orbit to Dubai |
+- The film, the static hero and the founder portrait are AI-generated. The film is an artist's impression: details of buildings, streets and the space station are invented by the model and will not all match the real ones.
+- The altitude readout is approximate. It is interpolated between the heights the keyframes were composed for, because a generated film has no real camera to read.
+- The A380 in AGE colours is an illustration, not a photograph of a real aircraft.
+- The reference views were rendered from [Sentinel-2 cloudless](https://s2maps.eu) by EOX IT Services GmbH (contains modified Copernicus Sentinel data 2016), licensed CC BY 4.0. The page footer carries this credit.
+- The scroll-film technique follows the scroll-scrubbed films in the [Brandmotion](https://brandmotion.dev) catalogue. No Brandmotion source code is used.
