@@ -341,9 +341,9 @@ textarea{font:inherit;color:inherit}
 
 /* ---------- founder ---------- */
 .founder{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(36px,6vw,96px);align-items:start}
-.founder .person{position:sticky;top:110px}
+.founder .person{position:sticky;top:110px;max-width:max(300px,calc((100vh - 280px)*.746))}
 .founder .person:hover{transform:none}
-.founder .portrait{aspect-ratio:1/1.02}
+.founder .portrait{aspect-ratio:1000/1340}
 .founder .portrait span{font-size:clamp(72px,8vw,112px);font-weight:500}
 .founder .bio p{color:var(--muted);margin:0 0 18px;max-width:620px}
 .founder .bio p.lead{color:var(--ink);font-size:clamp(19px,1.6vw,22px);line-height:1.45;margin-top:28px}
